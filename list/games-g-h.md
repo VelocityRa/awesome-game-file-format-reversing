@@ -256,6 +256,7 @@
 
 - [RanseiLink](https://github.com/Deijin27/RanseiLink) - ROM editor for Pokémon Conquest (Nintendo DS). See also [RL-Animate](https://github.com/Deijin27/RL-Animate) by the same author, a companion previewer for sprite animations exported by RanseiLink.
 - [conquest-data](https://github.com/CatTrinket/conquest-data) - Collection of one-off scripts for ripping data from Pokémon Conquest, documenting information not otherwise available.
+- [conquest-hexpat](https://github.com/Deijin27/conquest-hexpat) - ImHex patterns for the file formats of Pokémon Conquest.
 
 ##### Pokémon e-Reader
 
@@ -327,6 +328,7 @@
 - [JC.ARC.Tool](https://github.com/Ekey/JC.ARC.Tool) (archived) - Tool for extracting ARC archives from the Just Cause series.
 - [GenZ-Save-File-Editor](https://github.com/GrimChan/GenZ-Save-File-Editor) - Save file editor for Generation Zero, reading and writing the game's original save data format.
 - [deca](https://github.com/kk49/deca) - Python tool for exploring, extracting and modding Avalanche APEX engine files, mainly Generation Zero and theHunter: Call of the Wild.
+- [apex-resource-index](https://github.com/EonZeNx/apex-resource-index) - Resource index for Avalanche Studio Group games and Apex Engine files: tools, formats and information.
 
 ##### Mad Max
 
@@ -519,7 +521,9 @@
 
 #### Growtopia
 
+- [Growtopia-Things](https://github.com/badewen/Growtopia-Things) - C++ deserializers for Growtopia world data and the `items.dat` item database.
 - [py-deltaparser](https://github.com/cernodile/py-deltaparser) - Python tool for extracting Growtopia's item database (`items.dat`) format. (Archived.)
+- [gtworld-r](https://github.com/CLOEI/gtworld-r) - Rust library for parsing and serialising Growtopia world tile data, using the items.dat parser (`gtitem-r`).
 
 #### GSC Game World
 
@@ -595,6 +599,7 @@
 #### Supergiant Games (Hades, Pyre, Transistor)
 
 - [deppth](https://github.com/quaerus/deppth) - Python CLI and library to decompress, extract, and pack the package files of Transistor, Pyre, and Hades, including sprite sheets (LZF for Transistor/Pyre, LZ4 for Hades).
+- [CG3H](https://github.com/Enderclem0/CG3H) - Extracts, edits and repacks Hades II 3D models and textures (mesh edits, new meshes, bone weights in Blender, textures, animation curves) into non-destructive Hell2Modding packages.
 
 #### Haggard Games
 
@@ -706,6 +711,7 @@
 - [opensa3](https://github.com/dantarion/opensa3) - Project SA (Project Smash Attacks), a moveset editor for Super Smash Bros. Brawl covering file types BrawlBox doesn't handle well; includes OpenSA3Lib (C# library) and the Tabuu editor application.
 - [pybrawlmodule](https://github.com/dantarion/pybrawlmodule) - Python REL decompiler/recompiler for modifying Super Smash Bros. Brawl relocatable module files.
 - [slippi-js](https://github.com/project-slippi/slippi-js) - JavaScript/TypeScript library for parsing Slippi `.slp` replay files and computing game stats from Super Smash Bros. Melee.
+- [slippi-wiki](https://github.com/project-slippi/slippi-wiki) - Documentation of the Slippi ecosystem including the `.slp` replay file specification (UBJSON-based) and the Dolphin comm file spec for Super Smash Bros. Melee.
 - [Smush-Research](https://github.com/KillzXGaming/Smush-Research) - Format documentation for Super Smash Bros. Ultimate's Nutexb texture format (smush container).
 - [EffectLibrary](https://github.com/KillzXGaming/EffectLibrary) - Library for loading and saving Super Smash Bros. Ultimate's `.eff` particle-effect files, based on research from ultimate-research's eff_lib.
 - [Ultimate-Smasher](https://github.com/Ret-HZ/Ultimate-Smasher) (archived) - Save editor for Super Smash Bros. Ultimate, written in Python.
@@ -867,6 +873,7 @@
 - [HelldiversWwiseHandler](https://github.com/CosmicDreamsOfCode/HelldiversWwiseHandler) - Tool for extracting and handling Wwise audio streams from Helldivers 2.
 - [hd2-audio-modder](https://github.com/RaidingForPants/hd2-audio-modder) - Audio and text modder for Helldivers 2 that edits Wwise audio and text data in the game's archives, with vgmstream preview.
 - [HD2_PM_ParticleModder](https://github.com/USKUMMEL/HD2_PM_ParticleModder) - Windows editor for Helldivers 2 `.particle` files and Slim archive resources: edits colour, opacity and intensity data, inspects linked textures and writes mod patches.
+- [helldivers](https://github.com/Zekfad/helldivers) - ImHex patterns for the Bitsquid (Stingray) package, exploded-package and save formats of Helldivers, with package utilities.
 
 #### Flagship Studios (Hellgate: London)
 

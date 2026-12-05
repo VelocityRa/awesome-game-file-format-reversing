@@ -32,14 +32,14 @@
   - See also the author's [SoulTools-1](https://github.com/smb123w64gb/SoulTools-1) (Soulcalibur Dreamcast model, motion, and OLK/PKG package tools with Blender importers), [SoulTools-3](https://github.com/smb123w64gb/SoulTools-3) (Soulcalibur III: PKG/NPAC packages, animation and hit-data dumpers), and [SoulTools-4](https://github.com/smb123w64gb/SoulTools-4) (Soulcalibur IV: SPD extract/inject, PKG, and PSP NTPP/NMD patterns).
 - [Tekken5_Tools](https://github.com/smb123w64gb/Tekken5_Tools) - Tekken 5 modding tools for PS2, System 2x6 arcade, PSP, and PS3: file-table extractors, NUDP model converter, PSP decryption and injection, and ImHex patterns.
   - See also [TekkenTT_tools](https://github.com/smb123w64gb/TekkenTT_tools) (Tekken Tag Tournament: PKG extract/make, NLZ1 decompression, executable patterns) and [Tekken4_Tools](https://github.com/smb123w64gb/Tekken4_Tools) (Tekken 4 file-table extractor).
-- [Tek3Ex](https://github.com/xan1242/Tek3Ex) - Unpacks and repacks Tekken 3's `TEKKEN3.BNS` BinStream file by reading the LBA table from the game executable (autodetected, with a manual mode); repacking requires the same number of files.
+- [Tek3Ex](https://github.com/xan1242/Tek3Ex) (archived) - Unpacks and repacks Tekken 3's `TEKKEN3.BNS` BinStream file by reading the LBA table from the game executable (autodetected, with a manual mode); repacking requires the same number of files.
 - [BinarySerializer.Klonoa](https://github.com/BinarySerializer/BinarySerializer.Klonoa) - Serializer for Klonoa games.
 - [TalesOfFantasy (Noesis)](https://himeworks.com/noesis-plugins/) - Noesis plugins for Tales series.
 - [ARC](https://github.com/Bigchillghost/ARC) - Animation Recipe Cracker for Bandai Namco games.
 - [MBTL.BIN.Tool](https://github.com/Ekey/MBTL.BIN.Tool) - Tool for extracting BIN archives from MELTY BLOOD: TYPE LUMINA.
 - [RRUnpacker](https://github.com/Nenkai/RRUnpacker) - Unpacker for Ridge Racer PSP/6/7/PS Vita and Go Vacation .DAT files. Supports extraction of all files including custom compressed ones.
 - [BBFSUnpacker](https://github.com/Nenkai/BBFSUnpacker) - Extraction tool for Ridge Racer Drifttopia files.
-- [R4Extract](https://github.com/xan1242/R4Extract) - Extracts Ridge Racer Type 4's `R4.BIN` into separate files per sector (packing not implemented).
+- [R4Extract](https://github.com/xan1242/R4Extract) (archived) - Extracts Ridge Racer Type 4's `R4.BIN` into separate files per sector (packing not implemented).
 - [ggst_collision_editor_rs](https://github.com/WistfulHopes/ggst_collision_editor_rs) - Collision editor for Guilty Gear Strive.
   - See also [GGSTCollisionEditor](https://github.com/WistfulHopes/GGSTCollisionEditor), the author's earlier WinUI 3/C# hitbox editor for Guilty Gear -Strive- PAC files (edits, adds and removes boxes on existing sprites; archived).
 - [noclip.website (Klonoa)](https://github.com/magcius/noclip.website/tree/main/src/rres) - In-browser Klonoa viewer.
@@ -166,6 +166,7 @@
 
 - [dstsmodel](https://github.com/wwylele/dstsmodel) - Rust tool that parses Digimon Story Time Stranger model files and converts them to Collada.
 - [Time-Stranger-Mod-Studio](https://github.com/ElderLich/Time-Stranger-Mod-Studio) - Windows editor for Digimon Story: Time Stranger data (MBE/CSV tables, skills, buffs, evolutions, portraits and dot sprites) with Reloaded II mod export.
+- [Time-Stranger-Formats](https://github.com/ElderLich/Time-Stranger-Formats) - C++20 parser and Python backend for Digimon Story: Time Stranger geometry (`.geom` meshes, skeletons, materials) with Blender adapters and binary format notes; maintained derivative of Named-Blade's dsts-formats parser.
 
 ##### Digimon World Re:Digitize (Decode)
 
@@ -236,6 +237,10 @@
 #### Battle Raper
 
 - [mxs_battle_raper_pc](https://github.com/coreynguyen/mxs_battle_raper_pc) - MaxScript for importing `.xm`/`.xa` 3D models and textures from Battle Raper (PC).
+
+#### BattleTanx
+
+- [BattleTanx-Studio](https://github.com/TheGh0stShip/BattleTanx-Studio) - Desktop map and content editor for BattleTanx and BattleTanx: Global Assault (N64 and PlayStation) that loads maps from your own cartridge or disc and authors scenarios, objective graphs, triggers, pickups and bot roles.
 
 #### Big Boat Interactive (Battlezone: Combat Commander)
 
@@ -459,6 +464,7 @@
 - [CASCExtractor](https://github.com/Kanma/CASCExtractor) - Command-line tool to extract files from Blizzard CASC storages.
 - [node-blizzard-casc](https://github.com/Kruithne/node-blizzard-casc) - Utility for interacting with the CASC CDN servers used to distribute Blizzard Entertainment game content. See also the same author's [node-blte](https://github.com/Kruithne/node-blte), a Node.js reader for the BLTE format found within CASC storage, and [node-jenkins96](https://github.com/Kruithne/node-jenkins96), an implementation of the Jenkins96 hashing algorithm used for CASC file lookups.
 - [Wargus](https://github.com/Wargus/wargus) - Warcraft II mod for the Stratagus engine (see [Stratagus](https://github.com/Wargus/stratagus)) with an importer and scripts that extract and convert the game data of Warcraft II: Tides of Darkness, Beyond the Dark Portal and Aleonas Tales.
+- [cascette-rs](https://github.com/wowemulation-dev/cascette-rs) - Rust implementation of Blizzard's NGDP content distribution system (TACT content delivery and CASC local storage) used by World of Warcraft, Diablo IV and Overwatch, with WebAssembly support.
 
 ##### Rock n' Roll Racing
 
@@ -562,6 +568,7 @@
 - [BLPConverter](https://github.com/Kanma/BLPConverter) - Command-line tool to convert Blizzard BLP image files to PNG or TGA.
 - [W3ModelViewer](https://github.com/Darithos/W3ModelViewer) - Windows desktop viewer and exporter for Warcraft III models, covering both classic (SD) and Reforged (HD) formats.
 - [wc3studio](https://github.com/zxclushkin/wc3studio) - Python CLI and Qt/OpenGL GUI for browsing, extracting, converting and animating Warcraft III assets: MPQ archives, MDX models, BLP textures, SLK/TXT data tables and FDF interface files, with OBJ and glTF export including skins and animation.
+- [Warcraft_MRF_Blender](https://github.com/wiselencave/Warcraft_MRF_Blender) - Blender add-on for importing and exporting Warcraft III `.mrf` files (the baked cloth simulation data of Arthas' cloak in the Frozen Throne final cinematic), with a reverse-engineered format specification (`mrf_info.md`, `mrf_spec.md`).
 - [wc3-file-formats](https://github.com/Luashine/wc3-file-formats) - Work-in-progress documentation of Warcraft III's proprietary file formats and their versions, with Kaitai Struct definitions and a JSON converter under development.
 - [wc3files](https://github.com/Bekhouche/wc3files) - Python library for reading and writing Warcraft III files: maps (`.w3x`), object data (`.w3o`), regions (`.w3r`) and `.w3g` replays, and compiling `war3map.j` scripts.
 
@@ -596,6 +603,7 @@
 - [Riiablo](https://github.com/collinsmith/riiablo) - Rebuild of Diablo II from scratch using Java and LibGDX, using 100% original Diablo II assets (MPQ archives).
 - [diablo2](https://github.com/blacha/diablo2) - Monorepo of Diablo II tools and libraries.
   - Packages: `bintools` (Diablo II Classic `.bin` file binary parsers), `mpq` (MPQ archive reader/extractor), `map` (Docker-based map generation API for Classic and Resurrected), `huffman` (network data decompressor), `packets`/`sniffer` (Classic network protocol parser and packet sniffer), `memory` (Resurrected memory reader).
+- [d2rr-toolkit](https://github.com/tormod23/d2rr-toolkit) - Python library and CLI that parses and rewrites Diablo II: Resurrected "Reimagined" mod character (`.d2s`) and shared stash (`.d2i`) save files bit by bit, reads game data from the local CASC archive, and backs up saves before every write. Targets the Reimagined mod, not the unmodded game.
 - [vector-lsp](https://github.com/eezstreet/vector-lsp) - Language Server Protocol (LSP) server for Diablo II and Diablo II: Resurrected's structured, delimited data files (tab-delimited .txt, CSV).
   - Features: Real-time diagnostics, hover documentation, go-to-definition, and an extensible plugin system for IDE-supported editing of D2/D2R data tables.
 - [d2rdoc](https://github.com/eezstreet/d2rdoc) - Augmented version of Blizzard's official Diablo II: Resurrected modding documentation, covering the data file formats introduced in the 3.0 "Reign of the Warlock" expansion.
@@ -654,6 +662,7 @@
   - Tools: Blender plugin for automating directional sprite rendering, a GIF compiler for building `.dcc` animation frames, a quest-icon frame generator, and a PNG-to-D2-palette (and back) converter supporting GIMP-style text palettes.
 - [hg502](https://github.com/artcom-net/hg502) - GUI application that parses Diablo II character saves (`.d2s`) and PlugY stash files (`.d2x`/`.sss`) to track progress on the Holy Grail 502 item-collection challenge.
 - [d2lib](https://github.com/artcom-net/d2lib) - Python library for parsing Diablo II character save (`.d2s`) and PlugY personal/shared stash (`.d2x`/`.sss`) files, exposing character attributes, skills, and item data.
+- [reimagined-level-editor](https://github.com/D2R-Reimagined/reimagined-level-editor) - Windows (.NET) level editor for Diablo II: Resurrected that edits HD preset JSON and DS1 gameplay data together, with a WPF 3D viewport, tileset palette, collision painting and exit placement.
 
 ###### Diablo III
 
@@ -666,6 +675,10 @@
 ###### Diablo Immortal
 
 - [DIModelViewer](https://github.com/Darithos/DIModelViewer) - Viewer and exporter for Diablo Immortal models, the same idea as D3ModelViewer/W3ModelViewer applied to Diablo Immortal's engine.
+
+###### Diablo IV
+
+- [D4AssetBrowser](https://github.com/trappuss/D4AssetBrowser) - C++17/Qt6 asset browser and 3D wardrobe studio for Diablo IV that reads the installed game's CASC storage directly, decodes textures and exports appearances, armour sets, weapons, mounts and pets as animated `.glb`.
 
 ##### Hearthstone
 
@@ -965,6 +978,8 @@
 - [RE6-ARC-Tool](https://github.com/Dimcirui/RE6-ARC-Tool) - GUI unpacker, previewer and repacker for Resident Evil 6 (PC) `.arc` archives with TEX preview and TEX/DDS write-back.
 - [RE4_BIN_TOOLS_ANDROID](https://github.com/Kenzo271097/RE4_BIN_TOOLS_ANDROID_v1_2) - Android app that extracts Resident Evil 4 (PS2) `.BIN` models to OBJ/MTL/SMD, with vertex and bone weights, and repacks edited OBJ or SMD models.
 - [RECV_Editor](https://github.com/MaikelChan/RECV_Editor) - C# tool to extract and edit texts and other localizable data from Resident Evil: Code Veronica (PS2), with documentation of the RDX format.
+- [Godot-RE4GC-Importer](https://github.com/maxutka3006/Godot-RE4GC-Importer) - Godot 4 importer for Resident Evil 4 (GameCube, debug build G4BE08) that reads the game's own archives (rooms, events, models, textures, motion, sound) into Godot scenes and resources.
+- [OG-Res-Bio-Evil-Workshop](https://github.com/X-Seti/OG-Res-Bio-Evil-Workshop) - PyQt6 editor and room viewer for Resident Evil 1, 2 and 3 (PS1 and PC) that opens `.rdt` room files with their cameras, items and collision boundaries.
 
 ##### Dino Crisis
 
@@ -1027,6 +1042,8 @@
 - [PaxMHFZQuestEditor](https://github.com/Paxlord/PaxMHFZQuestEditor) - Quest editor for Monster Hunter Frontier Z.
 - [Pax-Mhfz-Loader](https://github.com/Paxlord/Pax-Mhfz-Loader) - General-purpose mod loader for Monster Hunter Frontier Z.
 - [ReFrontier](https://github.com/Houmgaor/ReFrontier) - CLI toolset for Monster Hunter Frontier Online that unpacks, decrypts and decompresses game files for editing, then compresses, encrypts and repacks them.
+- [Monster-Hunter-Frontier-Patterns](https://github.com/var-username/Monster-Hunter-Frontier-Patterns) - ImHex patterns documenting the structure of Monster Hunter Frontier data files.
+- [mhf-patterns](https://github.com/mhf-utils/mhf-patterns) - Collection of ImHex `.hexpat` patterns for the binary data structures of Monster Hunter Frontier, for modding and data exploration.
 
 ##### Devil May Cry
 
@@ -1411,6 +1428,7 @@
 - [crimson-rs](https://github.com/potter420/crimson-rs) - Rust/Python library for Crimson Desert data: extracts and parses `.paz` archives and parses, edits and writes back `iteminfo` `.pabgb` tables.
 - [mod-workbench](https://github.com/NattKh/mod-workbench) - Standalone Rust (egui) editor for Crimson Desert data tables: browses and edits every parseable `pabgb` table with type-aware widgets and deploys mods as PAZ overlays.
 - [PAZ-Unpacker](https://github.com/kukdh1/PAZ-Unpacker) - Windows tool that reads Black Desert Online `.PAZ` archives and their meta files (KR client, after the 2016.05 key change) to build a virtual filesystem for extraction.
+- [CrimsonDesertTools](https://github.com/MrIkso/CrimsonDesertTools) - Toolset for analysing and extracting resources from Crimson Desert, including unpacking and repacking `.paz` archives and parsing the `.papgt` index.
 
 #### Flying Shine (Cross†Channel)
 

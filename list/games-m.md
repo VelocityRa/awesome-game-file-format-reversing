@@ -237,6 +237,7 @@
 ##### Civilization
 
 - [Civilization (SNES) Static Recomp](https://github.com/Junior-Jones/Civilization-SNES-Static-Recomp) - Static recompilation of the SNES port of Sid Meier's Civilization into a native Windows executable; no ROM included.
+- [civ7-save-parser](https://github.com/pydt/civ7-save-parser) - Node.js parser for Civilization VII `.Civ7Save` files, usable as a module.
 
 ##### X-COM (UFO Defense / Terror from the Deep)
 

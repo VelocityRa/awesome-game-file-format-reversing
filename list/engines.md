@@ -30,6 +30,7 @@
 - [Dagor Engine](https://github.com/GaijinEntertainment/DagorEngine) - Open-source release of the Dagor Engine (War Thunder, Enlisted) including parts of the toolchain.
 - [dagor-file-formats](https://github.com/AlexKimov/dagor-file-formats) - Community reverse-engineering research and format templates for the Dagor Engine.
 - [wt-unpack](https://github.com/patodois/wt-unpack) - Rust tools for reading War Thunder game data from your own install: vromfs archives, BLK, DXP textures and GRP models, with glTF export of models, level scenes and sounds.
+- [Dagor-Asset-Explorer](https://github.com/quentin-dh/Dagor-Asset-Explorer) - Python asset explorer and exporter for Dagor engine games (War Thunder, Enlisted) that exports models with bones to OBJ/DMF/Source engine and converts normal maps, shaders and materials.
 
 #### Fox Engine
 
@@ -1594,6 +1595,7 @@
   - See also [rewolf-trans](https://github.com/KCFindstr/rewolf-trans), a TypeScript tool inspired by Wolf Trans, usable as a CLI or Node.js dependency, and [WolfTL](https://github.com/Sinflower/WolfTL), a similar tool (also based on Wolf Trans' parsing code) that extracts translation-relevant data from WolfRPG `.dat`/`.mps` files to JSON.
   - See also [wolftrans_py](https://github.com/UserUnknownFactor/wolftrans_py), a Python port of Wolf Trans that unpacks internal Wolf RPG game files into filetranslate-format `.csv` translation scripts and repacks them; the `.wolf` archives themselves need a separate unpacker.
 - [wolf-rpg-formats](https://github.com/djytw/wolf-rpg-formats) - Kaitai Struct descriptions of Wolf RPG Editor data files, covering v2.2x, v3.0x and v3.3x games.
+- [wolfrpg-map-parser](https://github.com/G1org1owo/wolfrpg-map-parser) - Rust crate and JSON-dumping CLI that parses Wolf RPG Editor map (`.mps`) files into a tree of structs covering tiles and events.
 
 #### XPAT Engine
 
@@ -1796,6 +1798,7 @@
 
 #### Clickteam Fusion
 
+- [KlikBack](https://github.com/just-addwater/KlikBack) - Windows GUI/CLI decompiler that rebuilds compiled Multimedia Fusion 1.0/1.5/2.0, The Games Factory, Click & Create and MMF Express games (`.exe`, `.gam`, `.cca`, `.ccn`, Vitalize `.ccn`) into editable `.cca`, `.mfa` or `.gam` projects with frames, objects, events, images, sounds and extension modules; also removes protection from `.gam`/`.cca` files. Fusion 2.5 is not supported.
 - [CTFAK2.0](https://github.com/CTFAK/CTFAK2.0) - Decompiler and asset dumper for games built with Clickteam Fusion 2.5 (archived; superseded by CTFAK3). Reads MFA-like internal structures and outputs assets via a plugin system.
 - [insect_hazard_viewer (CFAB)](https://github.com/coreynguyen/insect_hazard_viewer) - Reverse-engineering tool for Clickteam Fusion games that scans a compiled executable's memory to locate, decode, and extract assets without a decompiler, handling the engine's DAT image format (Planar Alpha, Chroma Keying) and Stub Archive (scripts, DLLs, music). Built while reversing Insect Hazard.
 - [Nebula](https://github.com/AITYunivers/NebulaFD) - Actively developed, reimagined decompiler for Clickteam Fusion 2.5 games, successor to [fnmwolf's Anaconda decompiler](https://github.com/fnmwolf/Anaconda).
@@ -1892,6 +1895,7 @@
 - [sci-tools](https://github.com/sluicebox/sci-tools) - Collection of reverse engineering tools for Sierra's SCI engine.
 - [SCI2FB](https://github.com/MusicallyInspired/SCI2FB) - Converts Sierra SCI Yamaha FB-01/IMFC patch resource files into one or two sysex bank files.
 - [agi-upscale](https://github.com/eviltrout/agi-upscale) - Ruby tool that reads original AGI PIC resource files directly from a Sierra AGI game's DOS directory and upscales their vector-drawn backgrounds, using ScummVM's AGI format documentation as a reference.
+- [sci-companion-web](https://github.com/stefanwebb/sci-companion-web) - Browser port of SCI Companion: an IDE for Sierra SCI0 to SCI1.1 adventure games with resource editors, a debugger and annotated readable scripts for Sierra's own games.
 
 #### SCUMM
 

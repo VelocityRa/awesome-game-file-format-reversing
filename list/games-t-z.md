@@ -295,6 +295,7 @@
 - [isaac-offline-map-generator](https://github.com/zdd14990/isaac-offline-map-generator) - Offline map/seed generator reading The Binding of Isaac's original run data.
 - [mewgenics-game-data](https://github.com/Causalzap/mewgenics-game-data) - Documentation and extraction tooling for Mewgenics' (Team Meat) original game data files.
 - [GPAK-Extractor](https://github.com/ShootMe/GPAK-Extractor) - Drag-and-drop extractor/packer for the `.gpak` archive format used by Mewgenics and The End Is Nigh.
+- [isaac-save-viewer](https://github.com/Zamiell/isaac-save-viewer) - Web viewer for The Binding of Isaac: Repentance save completion status, using a Kaitai Struct definition of the save format.
 
 #### Future Games (The Black Mirror)
 
@@ -368,6 +369,10 @@
 - [QuarrySaveManager](https://github.com/coreynguyen/QuarrySaveManager) - Catalog-based save manager and editor for The Quarry (PC), replacing the game's single live-slot `SaveGame0.sav` with a browsable library of named save states. Includes a format spec and a standalone payload decoder CLI.
 - [TheDarkPictures-TextTool](https://github.com/rm-NoobInCoding/TheDarkPictures-TextTool) (archived) - Extracts and imports text from `.uexp` files for The Dark Pictures Anthology (Little Hope, House of Ashes).
 
+#### Pandemic Studios (The Saboteur)
+
+- [notes-on-reversing-the-saboteur](https://github.com/Mercenaries-Fan-Build/notes-on-reversing-the-saboteur) - Reverse engineering notes, format specs and tooling for The Saboteur (2009, WildStar/Odin engine), with a Ghidra decompilation workflow, RTTI class names and Lua binding notes.
+
 #### Blue Byte (The Settlers)
 
 - [freeserf](https://github.com/freeserf/freeserf) - Open-source re-implementation of The Settlers I / Serf City (1993, Blue Byte), reading the original DOS or Amiga game data files.
@@ -392,6 +397,10 @@
 - [anno-tool](https://github.com/Danjb1/anno-tool) - Tool for parsing and editing the files of Anno 1602.
 - [1602-Island-Editor](https://github.com/wzurborg/1602-Island-Editor) - Source code of the original Anno 1602 / 1602 A.D. Island Editor, written in 2000 by Sir Henry. See also the same author's [grafx1602](https://github.com/wzurborg/grafx1602) (Anno 1602 Grafx graphics tool), [scenexplorer](https://github.com/wzurborg/scenexplorer) (Anno 1602 Szenario/scenario explorer), [GoalEdit](https://github.com/wzurborg/GoalEdit) (Anno 1602 Scenario Goal Editor), and [CmpInstall](https://github.com/wzurborg/CmpInstall) (Anno 1602 Campaign Installer, used to build/install additional multi-scenario campaigns).
 - [Anno1602-network-analysis-and-reverse-engineering](https://github.com/davidmc971/Anno1602-network-analysis-and-reverse-engineering) - Reverse engineering of Anno 1602's multiplayer netcode/network protocol.
+
+#### The Summoning
+
+- [dispersing](https://github.com/matthewturk/dispersing) - Python asset extractor for The Summoning (1992) with Kaitai Struct definitions for its data segment, resources, levels, NPC, object, text, save file and color formats; aims to cover other games on the same engine.
 
 #### Red Entertainment (The Twisted Tales of Spike McFang)
 
@@ -450,6 +459,10 @@
 - [Thumper-Custom-Level-Editor](https://github.com/CocoaMix86/Thumper-Custom-Level-Editor) - Custom level editor/creator for Thumper.
 - [Thumper-Modding-Tool-resharp](https://github.com/CocoaMix86/Thumper-Modding-Tool-resharp) - Mod loader for Thumper, swapping in custom levels (built with the level editor above) over the game's originals.
 - [thumper-modding-tool](https://github.com/RainbowUnicorn7297/thumper-modding-tool) - Text-based editor for adding custom levels to Thumper, directly editing the game's level config and `.xfm` object files.
+
+#### Tibia
+
+- [assets-and-map-editor](https://github.com/DistTopic/assets-and-map-editor) - Cross-platform C# (Avalonia) visual editor for Tibia assets and maps, handling `.dat`, `.spr`, `.otb` and `.otbm` files with autobordering.
 
 #### Free Radical Design (TimeSplitters)
 
@@ -719,6 +732,7 @@ See also: [OpenSpace](engines.md#openspace).
 - [R2MagicDecoder](https://github.com/raytools/R2MagicDecoder) - Library to decode/encode Rayman 2 data files.
 - [OpenRayman](https://github.com/imaginaryPineapple/OpenRayman) - Open-source reimplementation of the Rayman 2: The Great Escape engine using C++11 and modern OpenGL, loading the original game's assets.
 - [OpenRayman (huntyh)](https://github.com/huntyh/OpenRayman) - C++ reimplementation of the Rayman 2: The Great Escape engine for Windows, Linux and Android that continues imaginaryPineapple's 2016 project, with `libopenrayman` readers for the game's formats (eg. CNT, GF, APM, DSB), an `ortool` CLI for listing texture archives and format notes in `docs/FORMATS.md`.
+- [astrolabe](https://github.com/UnderSampled/astrolabe) - Rust library and CLI that converts the OpenSpace data of Hype: The Time Quest (1999) from your local game copy into a native Godot project (partial port).
 
 ##### Ubi Pictures
 
@@ -937,6 +951,11 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 - [arcanum-ce](https://github.com/alexbatalov/arcanum-ce) - Community Edition drop-in replacement for arcanum.exe, running Troika Games' Arcanum: Of Steamworks and Magick Obscura on modern Windows, Linux, macOS, Android, and iOS by parsing the original DAT archives (arcanum1-4.dat), MES text/config files, and BIK/MP3 media.
 - [VtMBFontEditor](https://github.com/LaZar00/VtMBFontEditor) - Viewer/editor for Vampire: The Masquerade - Bloodlines .FNT font files (paired with fonts exported to .TGA via the Bloodlines SDK).
 - [VtMBTranslator](https://github.com/LaZar00/VtMBTranslator) - Translation tool for Vampire: The Masquerade - Bloodlines .dlg/.lip files, re-encoding lip-sync data and generating the accompanying .mp3/.wav/.vcd voice lines.
+- [unity-arcanum](https://github.com/Suvitruf/unity-arcanum) - Unity 6 reimplementation of the Arcanum engine that reads the original sprites, maps, dialog, prototypes and scripts, with reverse-engineered file formats checked against the shipped data.
+
+#### Vangers
+
+- [vange-rs](https://github.com/kvark/vange-rs) - Rust/wgpu reimplementation of Vangers that loads the original game data, with voxelised level rendering.
 
 #### Vicarious Visions
 
@@ -958,6 +977,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 #### Anego Systems (Vintage Story)
 
 - [vsmodelcreator](https://github.com/anegostudios/vsmodelcreator) - Official Vintage Story model creator for blocks, items and entities, with cube-based modeling, texture mapping, a keyframe animation editor and attachment points, saving models in the format the game engine reads.
+
+#### Viper Racing
+
+- [viper-racing-modding](https://github.com/HerbFargus/viper-racing-modding) - Python toolkit (`vrmod`) and desktop mod manager for Viper Racing (1998) that parses and rebuilds the game's file formats, previews cars and tracks in 3D, edits textures and swaps tracks, with reverse engineering documentation.
 
 #### Volition
 
@@ -983,6 +1006,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 #### Wario's Woods
 
 - [WariosWoodsEditor](https://github.com/spannerisms/WariosWoodsEditor) - Public-alpha editor for the SNES version of Wario's Woods; currently supports editing Round Game levels only.
+
+#### WarioWare: D.I.Y.
+
+- [mio2it](https://github.com/dakrk/mio2it) - Converts WarioWare D.I.Y. music data (`.mio` files) into Impulse Tracker modules.
 
 #### WayForward
 
@@ -1087,6 +1114,7 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 
 - [BFWE](https://github.com/BBQGiraffe/BFWE) - GUI extractor for Wizard101 client assets, previewing DDS textures and playing back extracted WAV/OGG/MP3 music and sound effects.
 - [libki](https://github.com/Joshsora/libki) - C++ library implementing multiple KingsIsle client/server systems (KINP, DML, and related serialization systems) used by Wizard101.
+- [wisewiz101](https://github.com/MarsGetsGitty/wisewiz101) - Zero-dependency Python tool that reads Wizard101 KIWAD (`.wad`) archives and the BINd binary XML format to extract gear item stats into a database.
 
 #### easytech (World Conqueror, Glory of Generals, European War)
 
@@ -1185,6 +1213,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
   - Formats: `data/bin`, `data/language`, `data/bubble`, `data/dirty_words`, `lua`.
 - [Stella-Sora-Metadata](https://github.com/Failzuma/Stella-Sora-Metadata) - Decrypts Stella Sora's encrypted `global-metadata.dat` (magic `0x1357FEDA`), combining byte rotation, key-table XOR, and bytecode-driven transforms per 64-byte chunk.
 - [Nebula](https://github.com/Melledy/Nebula) - Server emulator for Stella Sora, reverse engineered from the game's client-server protocol.
+
+#### Digital Spray (You Are Empty)
+
+- [ds2_tools](https://github.com/moLIart/ds2_tools) - Python research package and Qt viewers for the DS2 engine formats of You Are Empty: map viewer (`ds2_view`), DS2MD model viewer with animation and GLB export, and binary format notes.
 
 #### Youthcat Studio
 

@@ -996,6 +996,7 @@
 - [siren](https://github.com/mauvesea/siren) - Converts WAV recordings into Game Boy pulse/wave/noise-channel audio and generates the matching assembly, for building Pokémon cries for the pokecrystal disassembly.
 - [Lumiose-Toolkit](https://github.com/nibinemui/Lumiose-Toolkit) - Windows toolkit for Pokemon Legends: Z-A dumps: browses and extracts files to PNG, glTF, JSON and WAV, views models, edits textures, text, data tables, items, trainers and map placements, and packages mods.
 - [DSPRE](https://github.com/DS-Pokemon-Rom-Editor/DSPRE) - Reloaded ROM editor for Nintendo DS Pokemon Generation IV games (Diamond, Pearl, Platinum, HeartGold, SoulSilver): edits maps and map models, scripts, events, Pokemon data, trainers and more.
+- [rotom](https://github.com/KalaayPT/rotom) - Scripting language and compiler toolchain for Pokemon Gen 4 (Diamond/Pearl/Platinum/HeartGold/SoulSilver) romhacks with a byte-matching decompiler for binary scripts and levelscripts, DSPRE `.script` and decomp `.s` conversion, and LSP editor support.
 - [contentreform](https://github.com/BananaSoviet/contentreform) - Toolkit for Pokemon Pokopia data mods: reader, writer and byte-exact repacker for the `LD_C0_R.BIN` + `LI_C0_R.IDX` data container (game version 2.0.1a), with a declarative mod manifest and a save reader/writer for save version 2.0.1.
 - [Pokeweb-Serverless](https://github.com/hzla/Pokeweb-Serverless) - Browser-based Gen 5 ROM editor for Pokemon Black, White, Black 2 and White 2, with a NARC file system browser, map header and overworld editing and bundled code injection (serverless port of pokeweb).
 
@@ -1219,6 +1220,7 @@
 ##### Ultima III
 
 - [ultima-data-parser](https://github.com/DocCaliban/ultima-data-parser) - TypeScript libraries and tools decoding Ultima III maps (`.ULT`), tile sets (`.IMG`) and palettes into PNG renders, with format documentation and a path to the other Ultima games.
+- [ult3edit](https://github.com/BradHawthorne/ult3edit) - Python toolkit to view, edit and export Ultima III: Exodus (Apple II) data: character rosters, monsters, overworld and dungeon maps, NPC dialog, combat battlefields, saves, spells and equipment, from extracted files or ProDOS disk images.
 
 ##### Ultima IV
 

@@ -215,6 +215,7 @@
 #### Activision / Infinity Ward / Treyarch
 
 ##### Call of Duty
+- [CoD-FF-Tools](https://github.com/primetime43/CoD-FF-Tools) - Extracts, edits and rebuilds Call of Duty FastFile (`.ff`) archives for CoD4, World at War and MW2 on PS3, Xbox 360, PC and Wii.
 
 ###### Asset Extraction & Conversion Tools
 
@@ -584,6 +585,10 @@
 
 - [Aniimo-Tools](https://github.com/zbirow/Aniimo-Tools) - Python GUI scripts for Aniimo that convert Wwise `.wem` audio to FLAC and unpack `.bnk` sound banks to FLAC, using vgmstream-cli and ffmpeg.
 
+#### Animal Well
+
+- [awsgtools](https://github.com/Kein/awsgtools) - Tools and scripts for parsing Animal Well binary save data, including an 010 Editor template.
+
 #### Ankama Games
 
 ##### Wakfu
@@ -702,6 +707,7 @@
 - [Ark-Asset-Ripper](https://github.com/Roman-Port/Ark-Asset-Ripper) - Converts ARK: Survival Evolved's UASSET class data to JSON, covering dinos across all DLCs, for use in other tools and reimplementations.
 - [UASSET-Toolkit](https://github.com/Roman-Port/UASSET-Toolkit) - Library for reading Unreal Engine .uasset property data (blueprints, materials, textures), with a bundled ArkImportTools app that uses it to import dino/item stat data from the ARK Dev Kit; newer, more general companion to Ark-Asset-Ripper above.
 - [Ark-Save-Manager](https://github.com/Roman-Port/Ark-Save-Manager) - Library and WinForms viewer for reading ARK: Survival Evolved `.ark` save files, with an API for dino/item entries and Ark stat calculations.
+- [arkpy](https://github.com/DerekRies/arkpy) - Python library for reading and writing ARK: Survival Evolved file formats, parsing the whole data structure instead of searching for string offsets.
 
 #### Arkane Studios
 

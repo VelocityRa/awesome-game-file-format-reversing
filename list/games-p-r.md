@@ -131,7 +131,7 @@
 
 #### Phoenix Games
 
-- [PhoenixFATExtract](https://github.com/xan1242/PhoenixFATExtract) - Extracts the `.FAT`/`.A` file pairs of Phoenix Games' games (the `.A` file must sit next to the `.FAT`).
+- [PhoenixFATExtract](https://github.com/xan1242/PhoenixFATExtract) (archived) - Extracts the `.FAT`/`.A` file pairs of Phoenix Games' games (the `.A` file must sit next to the `.FAT`).
 
 #### Cocktail Soft (Pia Carrot e Youkoso)
 
@@ -196,6 +196,7 @@
 - [rein-kuro](https://github.com/190nm/rein-kuro) - Python tools for NieR Reincarnation that decrypt the game's `octocacheevai` asset cache and encrypted resource files (JP/EN and closed-beta builds) and export cache differences to JSON.
 - [NierDocs](https://github.com/ArthurHeitmann/NierDocs) - Collection of tools and documentation for modding Nier: Automata, including CPK and DAT/DTT file contents, map data and links to related tools.
 - [Nier-Texture-Manager](https://github.com/Banz99/Nier-Texture-Manager) - C# tool to extract and repack textures of the PS3 and Xbox 360 releases of NieR, rearranging internal pointers.
+- [ImHex_NierAutomata](https://github.com/ZeroOne010101/ImHex_NierAutomata) - ImHex pattern file for deciphering NieR:Automata save files.
 
 #### Panic (Playdate)
 
@@ -300,6 +301,7 @@
 - [Open-Li-Po](https://github.com/Fancy2209/Open-Li-Po) - Reverse-engineering effort for Li-Po, the engine used by Psychonauts.
 
 #### Psygnosis
+- [teambuddies-level-editor](https://github.com/mattiadelfranco/teambuddies-level-editor) - Browser-based level editor and modding toolchain for Team Buddies (PSX, 2000), built from a reverse engineering of the game's data formats.
 
 ##### Lemmings
 
@@ -761,6 +763,7 @@
 #### Riot Games
 
 ##### League of Legends
+- [RitoShark-Crates](https://github.com/RitoShark/RitoShark-Crates) - Rust workspace for reading and writing League of Legends formats with byte-exact round-trips: property `.bin`, WAD archives, `.tex`/`.dds` textures, `.skn`/`.scb` meshes, skeletons, `.anm` animations, `.mapgeo`, string tables, release manifests and `.wpk`/`.bnk` audio.
 
 ###### Format Libraries, Hashing & Documentation
 
@@ -828,6 +831,10 @@
 
 - [lor-vo-extractor](https://github.com/AMNatty/lor-vo-extractor) (archived) - GUI utility to extract voiceover audio files from Legends of Runeterra, reading the game's Unity assets via AssetStudio.
 
+#### Rise of Nations
+
+- [OpenRiseOfNations](https://github.com/ben-wright-1/OpenRiseOfNations) - Native macOS engine reimplementation of Rise of Nations: Extended Edition that loads art, maps, rules and scripts from an owned copy, with portable readers for the chunk files, `.bh3` models, `.bha` animations, `.tga`, XML data, scenarios and fonts, plus format specs and reference tools in `re/`.
+
 #### Ritual Entertainment
 
 - [realice](https://github.com/FWGS/realice) - Reverse-engineered reimplementation of Ritual Entertainment's FAKK2 engine, reading original BSP map data from Heavy Metal: F.A.K.K.² (version 12) and American McGee's Alice (version 42).
@@ -847,6 +854,10 @@
 #### Aether Studios (Rivals of Aether)
 
 - [rivals-modding-tool](https://github.com/jam1garner/rivals-modding-tool) - Modding tool for Rivals of Aether (GameMaker-based fighting game).
+
+#### Riverworld
+
+- [rivermod](https://github.com/nullbuilds/rivermod) - Modding tools for the 1998 strategy game Riverworld: save game manager, map, model and sprite/font viewers, and documentation of the game's file structures.
 
 #### Road Rash 64
 
@@ -1035,6 +1046,8 @@
 - [rpfpeek](https://github.com/olxver2025/rpfpeek) - Pure-Python CLI for RPF7 archives (GTA V and other RAGE games): list, search, extract, add, replace, delete, rename, create, defragment, decrypt and change encryption mode, with JSON output.
 - [gtav-enhanced-rpf](https://github.com/wjy000/gtav-enhanced-rpf) - Dependency-light Python CLI for reading GTA V Enhanced (Gen9) RPF7 archives on macOS/Linux, parsing headers, encryption and entries.
 - [AWC_from_RPF9_Extractor](https://github.com/Albotterin/AWC_from_RPF9_Extractor) - Java tools for RAGE-engine `audio.rpf` (RPF9) archives: an AWC audio extractor that finds, plays and extracts every music stream, and an AWC Radio player (Windows and Android) for the game's radio stations, with AWC/RPF9 format notes in `extractor/docs/FORMAT.md`.
+- [ragekit](https://github.com/RatPrez/ragekit) - C++20 library for reading and writing Grand Theft Auto V (RAGE, Legacy and Enhanced) files: models, textures, collision, map files, meta/PSO data, audio data and RPF archives.
+- [vice-lens](https://github.com/Librett0/vice-lens) - Desktop explorer (Linux and Windows) for the Xbox Series data (1.0.2.1) of Grand Theft Auto VI, reading your own copy in place: map placements, 3D models, vehicles, animated people, textures, movies, audio, archives and game text.
 
 #### Cellar Door Games (Rogue Legacy)
 

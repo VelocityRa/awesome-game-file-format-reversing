@@ -33,9 +33,18 @@
 
 - [Darkest-Dungeon-Save-Editor](https://github.com/Tormak9970/Darkest-Dungeon-Save-Editor) - Save editor for Darkest Dungeon built with TypeScript, Svelte, and Tauri, handling the game's save hashing and encoding scheme.
 
+#### Darkstone
+
+- [darkstone](https://github.com/Game3DEE/darkstone) - WebGL (three.js) reimplementation of Darkstone that loads the original `.mtf` archive and ships Kaitai Struct definitions for its formats (MDL, O3D, ANB, SKA, MBR, CDF, MLV, BRM, SND, item and monster class data, language files) plus a parser for its SPT scripts.
+
 #### Acid Wizard Studio (Darkwood)
 
 - [darkwood-editor](https://github.com/deans-bradley/darkwood-editor) - C# editor for Darkwood `dat.sav` save files, including player states.
+
+#### Dave Mirra Freestyle BMX
+
+- [dave-mirra-freestyle-bmx](https://github.com/halogod35/dave-mirra-freestyle-bmx) - Reverse engineering of Dave Mirra Freestyle BMX (PC, Z-Axis/Acclaim, 2000) with format specs for ZMD models, ZAL libraries (LZO1X), ZSD/BSP levels, textures, audio banks, motion banks, replays and `SAVE.DAT`.
+  - Tools: `dmbmx` CLI (glTF/OBJ export and import, save editor, menu modding, audio, levels, replays), Blender add-on, 3ds Max importers.
 
 #### Madruga Works (Dawn of Man)
 
@@ -230,6 +239,10 @@
 
 - [DisneyInfinityTools](https://github.com/Kokonotcu/DisneyInfinityTools) - C++ toolkit and format reference for Disney Infinity that translates 1.0 playsets (`.oct` scene graphs, `.mer` Meridian graphs, materials and shaders, DataMap/CHD game database) to run in 3.0 (PC Gold Edition), plus localisation and save format tools.
 
+#### Dispel
+
+- [extractor](https://github.com/dimspell/extractor) - Rust modding toolkit for the DISPEL RPG with a CLI, an Iced GUI with 46 editors and a hex editor; reads and writes `.db`, `.ini` and `.ref` data, `.map` maps, `.spr` sprites and `.snf` audio, with a mod packaging pipeline.
+
 #### Magic Bytes Software / TD Corp (Dizzy BK-0011M Port)
 
 - [bk0011m-dizzy1td-rev](https://github.com/nzeemin/bk0011m-dizzy1td-rev) - Full byte-for-byte disassembly of DIZZY.DIZ, the 1994 Soviet BK-0011M port (by Magic Bytes Software/TD Corp) of Codemasters' Dizzy III / Fantasy World Dizzy, documenting data formats, memory layout, sprite tables, and the room system.
@@ -369,6 +382,10 @@
 - [EastwardMSpriteParser](https://github.com/VriskaSerket51/EastwardMSpriteParser) - Reads Eastward .msprite files with their texture and exports the sprites as animated PNG (or GIF) with an optional size multiplier.
 - [eastward-savefile-viewer](https://github.com/VriskaSerket51/eastward-savefile-viewer) - Browser-based viewer that decodes Eastward save files (.pack_save and .info) to JSON.
 - [EastwardLocaleExtractor](https://github.com/VriskaSerket51/EastwardLocaleExtractor) - Command-line tool that extracts Eastward `.locale_pack` files to JSON and compiles JSON back into locale packs.
+
+#### Echo VR
+
+- [evrFileTools](https://github.com/EchoTools/evrFileTools) - Go toolkit for Echo VR package and manifest files: extract and build packages, analyse and diff manifests, compute symbol hashes and convert DDS/PNG textures.
 
 #### Ecstatica
 
@@ -510,6 +527,7 @@ See also: [RenderWare](middleware.md#renderware).
 - [noclip.website (Need for Speed: Most Wanted)](https://github.com/magcius/noclip.website/tree/main/src/NeedForSpeedMostWanted) - In-browser Need for Speed: Most Wanted viewer.
 - [AutoZone Hot Pursuit](https://github.com/americusmaximus/AZHP) - Open-source re-implementation of Need for Speed: Hot Pursuit (1998) with reverse-engineered resource management, rendering, and original game asset support.
 - [OpenNFS](https://github.com/OpenNFS/OpenNFS) - Reverse-engineered asset loaders for Need for Speed games 1-6 (PC and PSX), extracting tracks, cars, images, music, and other assets for modern engine integration.
+- [OpenUG2](https://github.com/whoismept/OpenUG2) - Open-source recreation of the Need for Speed: Underground 2 engine that loads the CARS, TRACKS and GLOBAL data of an owned copy, with its own game data format notes in `docs/FORMATS.md`.
 - [NFSPluginSDK](https://github.com/berkayylmao/NFSPluginSDK) - Reverse-engineered compiled types for BlackBox era Need for Speed games; SDK for creating plugins/script mods.
 - [hyperlinked](https://github.com/MaxHwoy/hyperlinked) - Library of partial reverse-engineered Need for Speed: Carbon code, powering the closed-source Hypercooled map editor for several Need for Speed games.
 - [NFS.Unpacker](https://github.com/bluesky-dev12/NFS.Unpacker) - Tool for unpacking and extracting Need for Speed game files. Directly addresses NFS asset format extraction and reverse engineering.
@@ -519,7 +537,7 @@ See also: [RenderWare](middleware.md#renderware).
 - [nfsmw_exporter](https://github.com/DGIorio/nfsmw_exporter) - Blender addon to export models into Need for Speed: Most Wanted (2012, Criterion Games)'s file format.
 - [nfsmw-2005-re](https://github.com/s-b-repo/nfsmw-2005-re) - Reverse-engineering project for Need for Speed: Most Wanted (2005), mapping the game's binary subsystems and cracking most of its internal attribute hashes in Ghidra, with a working ASI mod and Linux CLI tool.
 - [NFS-Legacy-Modpacks](https://github.com/Gxbbykko/NFS-Legacy-Modpacks) - Modpack collection for legacy Need for Speed titles' original asset formats.
-- [XNFSMusicPlayer](https://github.com/xan1242/XNFSMusicPlayer) - Custom music player for Need for Speed games, interfacing with the BASS audio library to play the games' original audio format.
+- [XNFSMusicPlayer](https://github.com/xan1242/XNFSMusicPlayer) (archived) - Custom music player for Need for Speed games, interfacing with the BASS audio library to play the games' original audio format.
 - [NFSU_model_research](https://github.com/ExIfDev/NFSU_model_research) - Reverse engineering of Need For Speed: Underground's model format.
 - [nfsu2-re](https://github.com/yugecin/nfsu2-re) - Reverse engineering documentation and tooling for Need for Speed: Underground 2, covering structs, functions, variables, and hash dumps of the game's internals.
 - [NFSIISE](https://github.com/zaps166/NFSIISE) - Cross-platform wrapper for Need for Speed II: Special Edition adding 3D acceleration and TCP networking support, reading the original game's data files.
@@ -535,11 +553,11 @@ See also: [RenderWare](middleware.md#renderware).
 - [NFSRaider](https://github.com/Felipe379/NFSRaider) - Hash-cracking tool that recovers original string keys for the hashed identifiers used in BlackBox-era Need for Speed games' data formats.
 - [NFS-ModTools](https://github.com/NFSTools/NFS-ModTools) - Suite of tools for BlackBox Need for Speed games: AssetDumper extracts game assets, ChunkView inspects chunk-based files, and Viewer previews models with FBX export via FBXSharp.
 - [MPFmaster](https://github.com/xan1242/MPFmaster) - Decompiler and compiler for the EA Pathfinder v5 interactive music format used by BlackBox-era Need for Speed games.
-- [XNFSTPKTool](https://github.com/xan1242/xnfstpktool) - General-purpose texture pack (TPK) extraction and repacking tool for Need for Speed games.
-- [abktool](https://github.com/xan1242/abktool) - Extracts BNK files from BlackBox-era Need for Speed's ABK audio bank archives and converts them to a usable audio format; original tool for the ABK/BNK format later extended by CrabJournal's ABK_Insert below.
+- [XNFSTPKTool](https://github.com/xan1242/xnfstpktool) (archived) - General-purpose texture pack (TPK) extraction and repacking tool for Need for Speed games.
+- [abktool](https://github.com/xan1242/abktool) (archived) - Extracts BNK files from BlackBox-era Need for Speed's ABK audio bank archives and converts them to a usable audio format; original tool for the ABK/BNK format later extended by CrabJournal's ABK_Insert below.
 - [ABK_Insert](https://github.com/CrabJournal/ABK_Insert) - Inserts replacement sound samples into Need for Speed's ABK/BNK sound bank format (Underground through Carbon), supporting EA-XA and EA-XAS codecs.
 - [NFSTMXEditor](https://github.com/TheAdmiester/NFSTMXEditor) - Editor for TMX audio container files used in some EA Black Box Need for Speed games, replacing the GIN/SNR files inside (editing existing files only, not creating new ones).
-- [nfsps-testtrack-modelfixer](https://github.com/xan1242/nfsps-testtrack-modelfixer) - Patching utility that attempts to convert the material chunks in Need for Speed: ProStreet's prototype test-track models (streaming `.BUN` bundles) to the final format; unfinished, with broken materials still visible in game.
+- [nfsps-testtrack-modelfixer](https://github.com/xan1242/nfsps-testtrack-modelfixer) (archived) - Patching utility that attempts to convert the material chunks in Need for Speed: ProStreet's prototype test-track models (streaming `.BUN` bundles) to the final format; unfinished, with broken materials still visible in game.
 - [TailsLab](https://github.com/AndyGura/tailslab) - Editor, converter and byte-level format specs for Need for Speed 1-9 (The Need for Speed 1994 to Most Wanted 2005); formerly NFS Resources Converter.
   - Formats: EA Canada formats shared across other EA titles of that era (FSH images, FFN fonts, QFS compression).
 - [BNDLExplorer](https://github.com/FrankHUN88453/BNDLExplorer) - Windows Explorer-style viewer and editor for Need for Speed: Most Wanted (2012) `.BNDL` bundles (retail PC and the PS3 prototype), with resource import/export and PS3 to PC bundle conversion.
@@ -609,6 +627,7 @@ See also: [RenderWare](middleware.md#renderware).
 - [bigfile](https://github.com/SSXModding/bigfile) - C++20 library for reading EA .BIG archives (BIGF 32-bit and C0FB 24-bit variants) and decompressing EA RefPack data, with bigextract and biginfo example programs.
 - [Ltg-Regenerator](https://github.com/SSXModding/Ltg-Regenerator) - C# tool that regenerates SSX Tricky level LTG files from an existing PBD file and LTG file.
 - [SSX-ElfLdr](https://github.com/SSXModding/SSX-ElfLdr) - Mod loader for the SSX games on PS2.
+- [threeui](https://github.com/SSXModding/threeui) - C++ library and editor for SSX 3 `.lui` UI files, with ImHex patterns and a UI project format description.
 
 ##### Fountain of Dreams
 

@@ -274,6 +274,7 @@
 - [Prism3D-file-formats](https://github.com/AlexKimov/Prism3D-file-formats) - File formats and tools for games built on the Prism3D engine.
 - [x64dbgPrism3DUnitResolver](https://github.com/Baldywaldy09/x64dbgPrism3DUnitResolver) - x64dbg plugin that resolves in-memory units for games built on the Prism3D engine (Euro/American Truck Simulator).
 - [PrismTextureStreamer](https://github.com/Baldywaldy09/PrismTextureStreamer) - Prism3D engine plugin (Euro/American Truck Simulator) that hooks the engine's texture-queue processor and `ID3D11Device::CreateTexture2D` to redirect a truck's GPS/dashboard/custom `.tobj` screen textures to a live-captured external window.
+- [Prism3D-File-Formats-HU2010-](https://github.com/AdsZero/Prism3D-File-Formats-HU2010-) - Hexinator, 010 Editor and ImHex templates documenting the HU2010 file formats of the Prism3D engine (`.lnd`, `.tobj` and others).
 
 #### Mobiclip
 
@@ -610,6 +611,7 @@
 - [wii-menu-visual-patcher](https://github.com/NinjaCheetah/wii-menu-visual-patcher) - Shell script that unpacks the Wii System Menu's `diskBann.ash` banner, patches the Disc Channel to show its normally-hidden DVD icon, and repacks the banner and System Menu WAD with the modified files; includes a variant for Korean/Wii Mini consoles.
 - [vcromclaim](https://github.com/Plombo/vcromclaim) - Extracts game ROMs, manuals and save files from an extracted Wii NAND filesystem containing Virtual Console games, automatically decompressing compressed ROMs; covers NES, SNES, TurboGrafx-16, Genesis, Master System and N64 titles.
 - [Wii-Kaitai](https://github.com/quatric/Wii-Kaitai) - 95 Kaitai Struct definitions for Wii formats: WiiConnect24 channels, NAND, WC24 mail, tickets/TMD, Mii, WAD, U8, Wii U WUX images, DOL headers, Mobiclip and several game files (Mario Kart Wii, Wii Fit Plus).
+- [kaitais](https://github.com/WiiLink24/kaitais) - Kaitai Struct files for WiiConnect24 mail receive/send lists (`wc24recv`, `wc24send`), the Everybody Votes Channel save (`VotesCh.dat`) and the Terebi no Tomo `header.bin`.
 
 ##### Nintendo DS / DSi
 

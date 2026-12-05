@@ -348,6 +348,7 @@
 - [any2wad](https://github.com/c-d-a/any2wad) - Converts images to a Quake-compatible .wad file.
 - [q1fbfix](https://github.com/c-d-a/q1fbfix) - Fullbright color patches and tools for Quake.
 - [md3view](https://github.com/QuinnEbert/md3view) - Cross-platform Quake 3 player model (.md3) viewer with native model rendering.
+- [quake-level-viewer](https://github.com/bytesiz3d/quake-level-viewer) - raylib viewer that loads Quake and Half-Life `.bsp` level files by drag and drop.
 - [Arbatel](https://github.com/ItEndsWithTens/Arbatel) - A Quake .map viewer with support for func_instance entities.
 - [Quinstance](https://github.com/ItEndsWithTens/Quinstance) - Wrapper around VMFInstanceInserter enabling the use of func_instances in Quake maps.
 - [mdl2obj](https://github.com/fzwoch/mdl2obj) - Converts Quake 1 MDL model files to Wavefront OBJ model data.
@@ -848,6 +849,7 @@
 ##### Titan Quest
 
 - [tq-mapdecompiler](https://github.com/epinter/tq-mapdecompiler) - Decompiles Titan Quest map files (.map + .wrl) back into editable form; an updated/fixed version of the original MapDecompiler by p0a.
+- [tqdb](https://github.com/fonsleenaars/tqdb) - Python parser for Titan Quest Anniversary Edition game data (ARZ database, ARC archives, TEX textures) that writes per-locale JSON and a sprite sheet.
 
 #### Ironclad Games / Stardock
 
@@ -863,6 +865,10 @@
 - [itadaki-street-2](https://github.com/Xkeeper0/itadaki-street-2) - Reverse-engineering utilities for Itadaki Street 2 (SNES), in PHP, including a data decompressor for ROM offsets and tools to dump and view the game's text, maps and graphics.
 
 ### J
+#### J-Stars Victory VS+
+
+- [JStars-Blender](https://github.com/Tzeentchnet/JStars-Blender) - Blender 5.2 importer for characters, skeletons, motions, materials, textures and stages from a J-Stars Victory VS+ (PS3) disc image, handling its `$CMP`, STPK and CPK containers.
+
 #### J.League Pro Soccer Club o Tsukurou! 04
 
 - [sakatsuku04](https://github.com/caol64/sakatsuku04) - Game and save editor for J.League Pro Soccer Club o Tsukurou! 04 (PS2); edits memory card save files (players, teams and other in-game data) or, alternatively, game data live through PCSX2.
@@ -877,6 +883,7 @@
 - [clue-chunk-map](https://github.com/ConnorDY/clue-chunk-map) - Game data mapping tool for Old School RuneScape clue steps and chunk locations.
 - [RuneBlend](https://github.com/tamateea/RuneBlend) - Blender add-on for importing RuneScape 3D assets.
 - [rscachefinder](https://github.com/edward4096/rscachefinder) - Tool to locate RuneScape cache files, developed to support the rs-archive preservation project.
+- [JagFx](https://github.com/XsyeTopz-Enterprises/JagFx) - Kotlin Compose desktop editor for Old School RuneScape `.synth` sound-effect files (envelopes, partials, filter), with WAV export and a schema-backed JSON conversion.
 
 ##### RuneScape Classic
 
@@ -913,6 +920,10 @@
 #### Ultimate Play the Game (JETPAC)
 
 - [jetpac-disassembly](https://github.com/mrcook/jetpac-disassembly) - Fully annotated disassembly of JETPAC (1983), Ultimate Play the Game's classic 16K ZX Spectrum cartridge ROM.
+
+#### Jonny Moseley Mad Trix
+
+- [jmmt_tools](https://github.com/modeco80/jmmt_tools) - Tools and a library (`libjmmt`) for the PS2 game Jonny Moseley Mad Trix, with the game's CRC32 and LZSS implementations and documented package file structures.
 
 #### Juice Games (Juiced)
 
@@ -1016,6 +1027,7 @@
 
 - [Warbox](https://github.com/vawser/Warbox) - Modding tool for Kingdom Come: Deliverance II with a table editor for the game's configuration tables and a text editor for localization, saving full or patch-only files and packaging them into PAK files.
 - [Kingdom-Come](https://github.com/Scrivener07/Kingdom-Come) - Documentation and C# utilities for Kingdom Come: Deliverance table files (header layout, data types and XML table descriptors).
+- [KCD_2_SaveGAme_Editor](https://github.com/Mizkii/KCD_2_SaveGAme_Editor) - Native C++20 and .NET WPF save game editor for Kingdom Come: Deliverance II (Steam and Game Pass) for equipment, horse and dog gear, with its own `.whs` save container parser and a written save format spec.
 
 #### Blueside (Kingdom Under Fire II)
 
@@ -1185,7 +1197,7 @@
 - [TFCardEditGUI](https://github.com/xan1242/TFCardEditGUI) - GUI frontend for TFCardEdit to edit the card database format found in Yu-Gi-Oh! Tag Force games, Yu-Gi-Oh! Online, and other Yu-Gi-Oh! titles developed by Other Ocean Interactive. Currently supports Tag Force 1.
 - [TFCardEdit](https://github.com/xan1242/TFCardEdit) - Command-line tool for manipulating the card database in Yu-Gi-Oh! Tag Force games; tested with Tag Force 1.
 - [YGOFM-BGEx](https://github.com/xan1242/YGOFM-BGEx) - Extracts the campaign-mode background images of Yu-Gi-Oh! Forbidden Memories from `WA_MRG.MRG` as DDS (SLUS-01411 only).
-- [UnityLangDataUtil](https://github.com/xan1242/UnityLangDataUtil) - Extracts all strings from Unity `LangData` assets (found in games such as Yu-Gi-Oh! Cross Duel) into a readable text file; rebuilding is not supported yet.
+- [UnityLangDataUtil](https://github.com/xan1242/UnityLangDataUtil) (archived) - Extracts all strings from Unity `LangData` assets (found in games such as Yu-Gi-Oh! Cross Duel) into a readable text file; rebuilding is not supported yet.
 - [md_spine_tools](https://github.com/UNOWEN-OwO/md_spine_tools) - Blender add-on that imports Yu-Gi-Oh! Master Duel's Spine 2D character/Live2D animation files into a 3D Blender model.
 - [YGO_VN_Toolkit](https://github.com/hiroshil/YGO_VN_Toolkit) - Localization toolkit for the "Power of Chaos" engine PC games (Yugi the Destiny/Joey the Passion): editor and rebuilder for the language-dependent BIN text assets plus an EXE patcher to inject a new language.
 - [YGO_SystemDat_Editor](https://github.com/hiroshil/YGO_SystemDat_Editor) - Decoder/editor/encoder for the `system.dat` config format used by "Power of Chaos" engine Yu-Gi-Oh! PC games.
@@ -1359,11 +1371,11 @@
 ##### Yu-Gi-Oh! Tag Force
 
 - [CIPTool](https://github.com/xan1242/CIPTool) - Unpacks and repacks CIP/CPM card art package files from the Yu-Gi-Oh! Tag Force series (PSP).
-- [ehppack](https://github.com/xan1242/ehppack) - Unpacks and repacks EHP archive files from the Yu-Gi-Oh! Tag Force series (PSP).
+- [ehppack](https://github.com/xan1242/ehppack) (archived) - Unpacks and repacks EHP archive files from the Yu-Gi-Oh! Tag Force series (PSP).
 - [tagforcestring](https://github.com/xan1242/tagforcestring) - General-purpose string data utility for the Yu-Gi-Oh! Tag Force series (PSP), designed to aid translation.
 - [TFSndEdit](https://github.com/xan1242/TFSndEdit) - Extracts and repacks the `SNDDAT` sound banks of Yu-Gi-Oh! Tag Force (PSP), tested with Tag Force 1 and 6; needs the SHDS sound header from the executable (EBOOT.BIN).
-  - [TagForceMusicEx](https://github.com/xan1242/TagForceMusicEx) - Earlier, simpler extractor for the AT3 music files (no repacking).
-- [EHPScanner](https://github.com/xan1242/EHPScanner) - Scans for and extracts EhFolder (EHP) archives embedded in files, mainly Tag Force EBOOT files, with autodetection and filename assignment.
+  - [TagForceMusicEx](https://github.com/xan1242/TagForceMusicEx) (archived) - Earlier, simpler extractor for the AT3 music files (no repacking).
+- [EHPScanner](https://github.com/xan1242/EHPScanner) (archived) - Scans for and extracts EhFolder (EHP) archives embedded in files, mainly Tag Force EBOOT files, with autodetection and filename assignment.
 
 ##### Pop'n Music
 
@@ -1386,6 +1398,7 @@
 ##### Iconoclasts
 
 - [Iconoclast-Translation-Tool](https://github.com/Liquid-S/Iconoclast-Translation-Tool) - Extracts and repacks Iconoclasts' `dia` script file to/from gettext `.po` for translation, for the PC and PS Vita versions.
+- [IconoParser](https://github.com/Squiblydoo/IconoParser) - GUI and CLI parser that converts the text of the game's `dia` dialogue file into a human-readable format and back again.
 
 #### Sacnoth (Koudelka)
 
@@ -1417,6 +1430,10 @@
 - [bw-restool-GUI](https://github.com/JasperZebra/bw-restool-GUI) - Battalion Wars Unified Tool combining restool and texture converter. Handles RES archive extraction and texture file conversion with automatic game version detection for both BW1 and BW2.
 - [BW2_Custom_Unit_Maker](https://github.com/JasperZebra/BW2_Custom_Unit_Maker) - GUI tool for creating custom unit variants in Battalion Wars 2 (Wii).
 - [bw_lua_docs](https://github.com/RenolY2/bw_lua_docs) - Documentation of Battalion Wars/Battalion Wars 2 Lua functions.
+
+#### KulaQuest
+
+- [wiki.kula.quest](https://github.com/KulaWorkshop/wiki.kula.quest) - Technical wiki for the PlayStation 1 game KulaQuest (Kula World / Roll Away) built from reverse engineering, with modding tutorials and format research.
 
 #### Kuro Games
 
@@ -1542,6 +1559,7 @@
   - Games: Rascal, A Bug's Life, Toy Story 2, Toy Story Racer, Muppet Race Mania, The Weakest Link, Buzz Lightyear of Star Command.
 - [LIME](https://github.com/mathom/LIME) - Python script that extracts wave audio files from LEGO Island `.SI` package files (eg. `JUKEBOX.SI`).
 - [lego-island-asset-ripper](https://github.com/floriandotorg/lego-island-asset-ripper) - Python tool extracting and converting LEGO Island (1997) assets from the SI files: music, dialogue, cutscenes, 3D models and textures into modern formats.
+- [tt-oldera-tools](https://github.com/stryderjoe/tt-oldera-tools) - Python readers, exporters and study tools for the PC file formats of LEGO Batman: The Videogame, LEGO Indiana Jones: The Original Adventures and LEGO Star Wars: The Complete Saga (plus two readers for LEGO Marvel Super Heroes), exporting scenes and models to OBJ/glTF and textures to DDS/PNG.
 
 ##### Toy Story 2
 
@@ -1710,6 +1728,10 @@
 
 - [LittleTownViewer](https://github.com/luisdcb97/LittleTownViewer) - Save editor for Littlewood.
 
+#### Lone Echo
+
+- [lone_echo_blender](https://github.com/Dualgame/lone_echo_blender) - Blender importer for Lone Echo / NRadEngine meshes and whole static-scatter levels with full vertex attributes, skeletons, per-draw PBR materials and LOD selection.
+
 #### Looking Glass Studios
 
 ##### System Shock
@@ -1853,6 +1875,7 @@
 - [DarkForces](https://github.com/The-MAZZTer/DarkForces) - .NET file format library (MZZT.DarkForces) for reading and generating Dark Forces PC file formats, with Unity scripts and a showcase app of asset tools. Works with the DOS and Steam remaster versions, but not the remaster's enhanced formats.
 - [World Between Worlds](https://github.com/CodaLilitari/World-Between-Worlds) - Local conversion workbench that rebuilds reviewed Jedi Knight: Dark Forces II maps and mods for Mysteries of the Sith from your own game installs.
 - [RSExtractor](https://github.com/S1thK3nny/RSExtractor) - Extracts 3D models, materials, textures and whole levels from disc images of Star Wars Rogue Squadron II: Rogue Leader and III: Rebel Strike (GameCube), writing binary FBX 7.4 (meshes, skeletons, skin weights, animation clips) and PNG/TGA textures including RS3's streamed high-resolution mips.
+- [Gladius-Audio-Tools](https://github.com/FJCFJC123/Gladius-Audio-Tools) - C++17 tools and a unified Gladius Audio Suite for the audio and data formats of Gladius (LucasArts): DSP/DS2 audio, DSH/D2H bundles, SPT/SPD, FLO flow files and BEC archives, with a field-by-field format reference.
 ##### Star Wars: Galactic Battlegrounds
 
 - [Star-Wars-Galactic-Battlegrounds-Save-Game-Editor](https://github.com/Prekzursil/Star-Wars-Galactic-Battlegrounds-Save-Game-Editor) - Resource editor for Star Wars: Galactic Battlegrounds save games.

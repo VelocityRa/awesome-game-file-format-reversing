@@ -372,6 +372,7 @@
 - [Sonic3AndKnucklesRecomp](https://github.com/mstan/Sonic3AndKnucklesRecomp) - Native x64 static recompilation of Sonic the Hedgehog 3 and Sonic & Knuckles (Genesis).
 - [SonicTheHedgehogSMSRecomp](https://github.com/mstan/SonicTheHedgehogSMSRecomp) - Static recompilation of Sonic the Hedgehog (Sega Master System, 1991) into native code.
 - [SonicBlastGGRecomp](https://github.com/mstan/SonicBlastGGRecomp) - Static recompilation of Sonic Blast (Sega Game Gear, 1996) into native code.
+- [Sonic4_Tools](https://github.com/OSA413/Sonic4_Tools) - Tools for Sonic the Hedgehog 4 Episodes 1 and 2: AMB container tool (`amb-rs`), TXB texture bank and Ring Set (`rg2json`) JSON converters, an AMA sprite editor and file format specifications.
 
 ###### Modern Hedgehog Engine & Mod Managers
 
@@ -437,6 +438,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [OpenCAGE](https://github.com/MattFiler/OpenCAGE) - Modding toolkit for Alien: Isolation supporting model, texture, material import/export, and comprehensive asset management.
 - [IDX-extractor](https://github.com/londonhargrove/IDX-extractor) - Assembles and disassembles IDX/DAT compressed audio archive pairs used by Total War games including Rome and Medieval II.
 - [Medieval-2-Blender-Toolkit](https://github.com/WK-313/Medieval-2-Blender-Toolkit) - Blender add-on for Medieval II: Total War modding that imports a mod's units, models and settlements and exports them back to the game's formats, with built-in battle mesh and strat CAS import/export, textures, normal maps and `battle_models.modeldb` entries.
+- [rmv2_anim_blender_import_export](https://github.com/robert-d-schultz/rmv2_anim_blender_import_export) - Blender add-on that imports and exports Total War `.rigid_model_v2` meshes, skeletons, skinning, LODs, materials and `.anim` animations for every game from Empire to Pharaoh Dynasties.
 
 ##### Puyo Puyo
 
@@ -453,6 +455,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [Puyo-Sprite-Editor](https://github.com/ArMM1998/Puyo-Sprite-Editor) - Sprite viewer/editor for Puyo Puyo animation files (15th Anniversary through 20th Anniversary, excluding DS/3DS).
 - [Puyo-Puyo-lesson-scripts](https://github.com/ArMM1998/Puyo-Puyo-lesson-scripts) - Documentation and tooling for the .pss lesson-script format found in Puyo Puyo Champions and other Puyo Puyo games, including a field-data builder tool.
 - [puyopuyotetris-3ds-english-patch](https://github.com/Akoi89/puyopuyotetris-3ds-english-patch) - Ports Sega's official English text and voices from the Steam release of Puyo Puyo Tetris (DLC included) onto the Japanese Nintendo 3DS release.
+- [legacy-puyo-tools](https://github.com/wushenrong/legacy-puyo-tools) - Python command-line tool for editing the text of older Puyo Puyo games.
 
 ##### System & Middleware
 
@@ -566,6 +569,10 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [lain-bootleg-bootleg](https://github.com/ad044/lain-bootleg-bootleg) - Reverse engineering and remake of Lain Bootleg, a minigame from the Serial Experiments Lain PSX game.
 - [SEL-SaveFile-Editor](https://github.com/justKherty/SEL-SaveFile-Editor) - Python command-line editor for Serial Experiments Lain save files: converts the raw save file, marks viewed chapters, and writes the final JSON.
 
+#### Shadow Force: Razor Unit
+
+- [Activision_assets_compression](https://github.com/R1y3n/Activision_assets_compression) - Python 3 (standard library only) documentation, readers and converters for Shadow Force: Razor Unit (FUN Labs / Activision Value) formats: `.fun` archives, BiN `.obj` meshes and `.anim` animations, `.bsp` levels, `.model`/`.script` text, `.fnt` fonts and effects.
+
 #### Nautilus (Shadow Hearts)
 
 - [shadow-hearts-extractor](https://github.com/JimmyMcThiccus/shadow-hearts-extractor) - Asset extractors for Shadow Hearts: Covenant and From the New World (PS2): PKFINFO.TBL/PKB archives, SSH models and LSD cutscene streams, with a Blender add-on that imports cutscenes with animation, face morphs, camera and voice.
@@ -575,6 +582,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [MordorUnpacker](https://github.com/WarpZephyr/MordorUnpacker) - Drag-and-drop unpacker for Shadow of Mordor and Shadow of War files; Shadow of War needs the game's Oodle library (oo2core_5_win64.dll) copied next to the tool.
   - [MordorFormats](https://github.com/WarpZephyr/MordorFormats) - C# library for the LTAR archives (.arch05, .arch06) used by both games.
 - [sow-weapon-modding-guide](https://github.com/LordMonstey/sow-weapon-modding-guide) - Dependency-free Python tools for Shadow of War: archive reader (needs the game's Oodle DLL), `game.gamedb` reader that traces weapon model references and loot tables, and documentation of the binary formats.
+- [ImHex-Patterns (Shadow of War)](https://github.com/Shadow-of-War-Modding-Community/ImHex-Patterns) - ImHex pattern files and magic files for the file formats of Shadow of War.
 
 #### Wolfpack Studios (Shadowbane)
 
@@ -592,6 +600,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 - [sheep-dog-n-wolf-decomp](https://github.com/lace22l/sheep-dog-n-wolf-decomp) - Active decompilation project for Sheep, Dog 'n' Wolf (PS1/PC), reverse-engineering the original game binary; research coordinated on the Sheep Raider Speedrunning Discord.
 - [Sheep-N-Dog-DAV-Texture-Viewer](https://github.com/lace22l/Sheep-N-Dog-DAV-Texture-Viewer) - Inspects and extracts textures from Sheep, Dog 'n' Wolf's `.dav` files, built from Ghidra decompilation as part of the decompilation effort above.
+- [sdw_re_stuff](https://github.com/uhwot/sdw_re_stuff) - Go exporter for models, sounds and textures, ImHex patterns and format notes for Sheep, Dog 'n' Wolf (PAL PC release).
 
 #### Shin Hayarigami
 
@@ -654,6 +663,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [SR_Db2Media](https://github.com/JellyBitz/SRO.Db2Media) - Extracts, encrypts, and imports Silkroad Online's database files directly into the client's media (PK2) archive.
 - [SroPk2Studio](https://github.com/aloneanqel1453/SroPk2Studio) - Editor and viewer for Silkroad Online client archives with live 3D model, effect and UI previews.
   - Formats: JMXPACK `.pk2`/`.pk3`/`.lib`, SailSafe PK2, PK2v2 (read-only), VSROPLUS `.vp`, `.2dt` interface files, textdata tables.
+- [silkroad-docs](https://github.com/ferdoran/silkroad-docs) - Documentation of Silkroad Online internals, including asset formats, data tables, class hierarchy and network messages.
 
 #### Spiral House (Silver)
 
@@ -703,6 +713,10 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 - [Blender Gladius Addon v1.1 (Warhammer 40,000: Gladius - Relics of War)](https://www.moddb.com/mods/blender-gladius-addon/downloads/blender-gladius-addon-v11) - The first release. It should mostly work but may still have some bugs.
 - [blender_gladius](https://github.com/amorgun/blender_gladius) - Blender addon importing Warhammer 40,000: Gladius - Relics of War units from their `.xml`, with meshes (`.msh`), animations (`.anm`) and textures.
+
+#### Sly 2: Band of Thieves
+
+- [sy2ools](https://github.com/modeco80/sy2ools) - C++ libraries for parsing Sly 2 formats (BRX world, text, sound and save tables, LZ compression, archive filesystem) with an ImHex pattern.
 
 #### Super Creative (Smilegate)
 
@@ -886,7 +900,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [ctr-native](https://github.com/CTR-tools/ctr-native) - Native (C++) reverse-engineering of Crash Team Racing (PS1).
 - [io_ctr_tools](https://github.com/CTR-tools/io_ctr_tools) - Blender plugin for importing CTR: Crash Team Racing (PS1) levels with vertex colors, parsing LEV format via Kaitai Struct.
 - [Crash-NST-Level-Editor](https://github.com/kishimisu/Crash-NST-Level-Editor) - Level editor, archive editor, and mod manager for Crash Bandicoot N. Sane Trilogy.
-- [CrashBashEx](https://github.com/xan1242/CrashBashEx) - Extractor for Crash Bash archive/music files.
+- [CrashBashEx](https://github.com/xan1242/CrashBashEx) (archived) - Extractor for Crash Bash archive/music files.
 - [OpenSanityNeo](https://github.com/NeoKesha/OpenSanityNeo) (archived) - Crash Twinsanity (Xbox, PAL) decompilation/disassembly project using Ghidra and code generation, aiming for an accurate rebuildable disassembly.
 - [crash-ps2 (decomp)](https://github.com/calmsacibis995/crash-ps2) - Matching decompilation of Crash Bandicoot: The Wrath of Cortex (PS2).
 - [LibTWOC](https://github.com/Open-Travelers/LibTWOC) - C# library for reading and writing the file formats used by Crash Bandicoot: The Wrath of Cortex. See also [twoc-tools](https://github.com/NoahStolk/twoc-tools), a cross-platform tool built on this library.
@@ -945,7 +959,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [esprima-dotnet](https://github.com/Nenkai/esprima-dotnet) - Fork of Esprima .NET to target the scripting language for Gran Turismo series, Adhoc.
 - [GT-File-Specifications-Documentation](https://github.com/Nenkai/GT-File-Specifications-Documentation) - File specifications and documentation for various Gran Turismo file types.
 - [gtseq2midi](https://github.com/xan1242/gtseq2midi) - Converts Gran Turismo sequence files to MIDI.
-- [gtarctool](https://github.com/xan1242/gtarctool) - Extracts and repacks Polyphony Digital GT-ARC archives, with filename-list support for archives that ship one (such as MENU_RAW.ARC); tested only with Gran Turismo 1 NTSC-J, and LZSS compression/decompression is not implemented.
+- [gtarctool](https://github.com/xan1242/gtarctool) (archived) - Extracts and repacks Polyphony Digital GT-ARC archives, with filename-list support for archives that ship one (such as MENU_RAW.ARC); tested only with Gran Turismo 1 NTSC-J, and LZSS compression/decompression is not implemented.
 - [GT2SaveEditor](https://github.com/zyzalfors/GT2SaveEditor) - Save file editor for Gran Turismo 2.
 - [GT3SaveEditor](https://github.com/zyzalfors/GT3SaveEditor) - Save file editor for Gran Turismo 3.
 - [GT5SaveEditor](https://github.com/zyzalfors/GT5SaveEditor) - Save file editor for Gran Turismo 5.
@@ -1004,6 +1018,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [TLoD-TMD-Converter](https://github.com/dragoonsouls/TLoD-TMD-Converter) - Converts The Legend of Dragoon's TMD model format to DAE.
 - [Blender-Anim-To-TLoD](https://github.com/dragoonsouls/Blender-Anim-To-TLoD) - Blender 2.80 addon for converting object animations into The Legend of Dragoon's SAF (Simple Animation Format).
 - [DEFF-Basic-Unpacker](https://github.com/dragoonsouls/DEFF-Basic-Unpacker) - Unpacker for The Legend of Dragoon's DEFF archive format.
+- [craftworld-rs](https://github.com/chilladept/craftworld-rs) - Rust/Bevy asset explorer and experimental runtime for LittleBigPlanet 2 that reads your own game copy, browses and previews resources and loads levels; builds on the Craftworld Toolkit format work.
 
 ##### Sony Online Entertainment
 
@@ -1450,6 +1465,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
   - Same author's Dragon Quest Monsters save data editors: [DQM2IruRuka](https://github.com/turtle-insect/DQM2IruRuka) (Dragon Quest Monsters 2: Iru & Ruka, 3DS), [DQMTerry3D](https://github.com/turtle-insect/DQMTerry3D) (Terry's Wonderland 3D, 3DS) and [DQMCH](https://github.com/turtle-insect/DQMCH) (Caravan Heart, GBA).
 - [dqmj2_save_files](https://github.com/ExcaliburZero/dqmj2_save_files) - Documentation of the Dragon Quest Monsters: Joker 2 (DS) save file format with a Python parser.
 - [DQIV_PSX_TOOLS](https://github.com/RadMageIRL/DQIV_PSX_TOOLS) - Read-only stdlib Python library for Dragon Quest IV (PlayStation, SLPM-86916): archive container, Huffman-compressed text, phrase dictionaries, sector table and glyph atlas, with checks that verify its claims against a real disc.
+- [dqmj1_info](https://github.com/ExcaliburZero/dqmj1_info) - Tools for extracting and working with the data and files of Dragon Quest Monsters: Joker.
 
 ##### Final Fantasy X
 
@@ -1613,6 +1629,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 #### Cloud Imperium Games (Star Citizen)
 
+- [unp4k](https://github.com/dolkensp/unp4k) - Tool suite to open, decrypt and extract Star Citizen `.p4k` archives, including unforge for DataForge files.
 - [SCExporter](https://github.com/Kjasi/SCExporter) - Blender tools for exporting Star Citizen models.
 - [StarBreaker](https://github.com/diogotr7/StarBreaker) - Reverse engineering and analyzing Star Citizen's game files (P4k, DataCore, chf, etc.).
 - [DataCapture](https://github.com/starcitizendotguide/DataCapture) (archived) - Captures meta-data packets from Star Citizen for statistics.
@@ -1784,6 +1801,10 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 #### Stunt GP
 
 - [stunt_gp_tools](https://github.com/stuntkit/stunt_gp_tools) - Go tools for Stunt GP file formats, packing and unpacking the PC and Dreamcast texture files, with links to a wiki documenting the game's formats.
+
+#### Stunt Island
+
+- [stunt-reel](https://github.com/neilsh/stunt-reel) - Format analysis for Stunt Island (1992) with documentation and Kaitai Struct layouts for `.RES`, `.ALL`, `.SOD`, `.FLM` and `.SET` files, Rust and Python parsers, a `wgpu` film reel player and glTF export of shapes and film frames.
 
 #### Distinctive Software (Stunts)
 

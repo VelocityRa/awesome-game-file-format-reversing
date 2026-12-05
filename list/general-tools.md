@@ -274,6 +274,7 @@
   - Formats: BRSTM, BCSTM, BFSTM, IDSP, HPS, DSP (Nintendo formats).
 - [vgm_ripping](https://github.com/hcs64/vgm_ripping) - Sources for game music ripping tools.
 - [adplug](https://github.com/adplug/adplug) - Hardware-independent AdLib/OPL sound player library used by many DOS-era games' music formats (.sng, .lds, .rol, .cmf, .imf, .amd, .rad, .hsc, and dozens more).
+- [adlconvert](https://github.com/slaapliedje/adlconvert) - Converts DOS AdLib (OPL2/OPL3) music and sound effects to audio playable on Atari ST/STE/TT/Falcon and Amiga, importing DOSBox DRO and id Software IMF files and playing Miles XMIDI (`.XMI`) songs with AIL `.AD` timbre banks.
 - [wwiseutil](https://github.com/hpxro7/wwiseutil) - Tool for manipulating Wwise SoundBank and File Package files. Works with any game using Wwise audio middleware.
   - Formats: .bnk, .nbnk (SoundBank), .pck, .npck (File Package), WEM (audio).
   - Features: Unpacking WEM audio, audio replacement with metadata updates, loop point editing.
@@ -714,6 +715,7 @@
 - [Monkey-Moore](https://github.com/rjricken/monkey-moore) - High-performance pattern matching utility for ROM hacking and reverse engineering. Multi-threaded Boyer-Moore algorithm with wildcard support and endianness control for discovering non-standard text encodings.
 - [Bin2Obj](https://github.com/hogsy/Bin2Obj) (archived) - Converts arbitrary binary data into a Wavefront OBJ point cloud, useful for spotting vertex/mesh data when reverse-engineering unknown formats.
 - [saved-game-analyzer](https://github.com/RedDragonWebDesign/saved-game-analyzer) - Web tool for reverse engineering simple, unencrypted binary save game formats via diffing and field labeling; a second tool lets you construct new save files from a labeled structure definition.
+- [GameAutopsy](https://github.com/Parzival235/GameAutopsy) - In-browser inspector that compares two game builds: UnityFS bundles and serialized objects (TypeTree field diffs with byte offsets), Godot packs, APKs and ZIPs, DEX, ELF and PE, with hex, string search and JSON report export.
 
 #### Hooking, Memory & Runtime Tools
 
@@ -898,6 +900,7 @@
   Konami rhythm games (DDR Universe 1-3, DDR 2010, Dance Masters), FreeStyleGames (DJ Hero series, Guitar Hero Live, Sing Party), Psychonauts, Power Gig.
   - Formats: Ark, PSARC, PACKAGE, PFS, STFS, XDVDFS, U8. See also [maxton's fork](https://github.com/maxton/GameArchives) with FSAR support for Sing Party.
 - [HyoutaTools](https://github.com/AdmiralCurtiss/HyoutaTools) - .NET CLI collection of tools for packing and unpacking video game archives. Includes functions for extracting data from and reinserting data into various games.
+- [game_exporter](https://github.com/ANK1036Official/game_exporter) - Linux Python tool for decrypting and extracting assets from RPG Maker MV/MZ/VX/VX Ace, Electron, Ren'Py, Unity, Unreal Engine 3/4, Wolf RPG, Godot, Construct 2/3 and GameMaker Studio games, driving asar, rvpacker and umodel for some engines.
 - [gus](https://github.com/darkstar/gus) - "General Unpack Shell", a small extensible command-line tool to list, unpack, and (for some formats) repack archive/data files from games via a common syntax.
   - Games: ElSword (KOM), Dungeon Siege 1 & 3 (Tank/OAF), Falcom's Farland Symphony (PAC), Legend of Grimrock, Plants vs. Zombies, Might & Magic/World of Xeen (LOD), Nippon Ichi Software titles (NISPACK DAT), Fairy Bloom Freesia (TGP), YS Online (YSF), Ren'Py (RPA) games, and other Trinigy/Havok Vision Engine titles.
   - Formats: AFS, ARJ, CPK, GLB, PAC, YPAC (Yu-ris), ZIP, among others; see the project's `gus -ll` for the full supported-format list.
