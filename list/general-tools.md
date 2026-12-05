@@ -84,6 +84,7 @@
 - [genesisPal2Act](https://github.com/romhack/genesisPal2Act) - Converts a generic 9bpp Sega Genesis/Mega Drive palette dump (ripped from an emulator savestate or debug tool) to 24bpp ACT format for use in Photoshop, GraphicsGale, or romhacking tools.
 - [BGR555](https://github.com/orangeglo/BGR555) - Converts between RGB hex codes and the 15-bit BGR555 color palette format used by the SNES, GBC, and GBA.
 - [texscan](https://github.com/xRopers/texscan) - Rust CLI and GUI that finds DDS and KTX2 textures inside any binary file or archive, extracts them (also as PNG) and packs edited textures back.
+- [3DS-Texture-Forge](https://github.com/ZoomiesZaggy/3DS-Texture-Forge) - Python toolkit that extracts and decodes textures from Nintendo 3DS ROMs (GARC/SARC/ZAR/CPK archives; BCH/CGFX/CTPK/IMGC textures; PICA200 pixel formats) to PNG for emulator texture packs, with a plugin registry for new formats. Written with AI assistance, as its README discloses.
 
 #### Sprites, Tiles & Tilemaps
 
@@ -251,7 +252,7 @@
 - [EasyExtractUnitypackage](https://github.com/HakuSystems/EasyExtractUnitypackage) - Extracts files from a Unity `.unitypackage` archive without needing to import it into the Unity Editor first.
 - [neogeo-rom-extractor](https://github.com/DrRetroMod/neogeo-rom-extractor) - Modular Python tool for converting legally-owned PC re-releases of Neo Geo games into emulator-ready ROM ZIPs, with per-game extraction modules and verification-focused output.
 - [strip3ds](https://github.com/vPumpking/strip3ds) - Command-line tool for extracting 3DS game ROMs and converting their contents into readable data such as audio files and 3D models.
-- [cdecrypt](https://github.com/VitaSmith/cdecrypt) - Single-executable, dependency-free utility that decrypts and extracts Wii U NUS content for modders; a fork of the original CDecrypt with international character support and Linux/macOS builds.
+- [cdecrypt](https://github.com/VitaSmith/cdecrypt) (archived) - Single-executable, dependency-free utility that decrypts and extracts Wii U NUS content for modders; a fork of the original CDecrypt with international character support and Linux/macOS builds.
 - [OpenPRF](https://github.com/hayes-roach/OpenPRF) - Open-source PS4/PS5 save game editor that runs entirely in the browser, complementing ps4tools above.
 - [goNCommand](https://github.com/lioneltrs/goNCommand) - Bash script collection converting 25 Neo Geo re-release games to MAME/FBA/FBNeo-compatible romsets.
 - [buildROM](https://github.com/lioneltrs/buildROM) - Python script converting 8 games from the "SNK 40th Anniversary Collection" (PC version) to MAME 2003-compatible ROMs, complementing goNCommand above.
@@ -448,6 +449,7 @@
 - [toolkit-Localization](https://github.com/YuriSizuku/toolkit-Localization) - Collection of generic galgame localization components: `ftext` text serialization format, text/image/font extraction utilities, and Windows console/file-I/O/redirect hooking libraries used to build engine-specific translation patchers.
 - [filetranslate](https://github.com/UserUnknownFactor/filetranslate) - Python pipeline for collaborative machine translation of game text: extracts strings and attributes with per-engine regexp presets (Tyrano `.ks`, Kirikiri `.ks`/`.tjs`, RPG Maker MV `.json`, RPG Maker VX Ace scripts/YAML, Godot `.tscn`/`.gd`/Dialogic JSON, Win32 `.rc` resources) into `.csv` files, then applies translations back to the original files; also OCRs image text with PaddleOCR.
 - [GameTranslator](https://github.com/wattostudios/GameTranslator) - Java language-file translation assistant from the GameExtractor author, using per-game plugins (dozens in the source tree) to read and write game text files. Unmaintained per its README.
+- [RPGMTL](https://github.com/MizaGBF/RPGMTL) - Browser-based translation patch tool for RPG Maker (MV/MZ JSON and JavaScript, XP to VX Ace Ruby Marshal data, RGSSAD archives) and other games via CSV, INI and TXT files.
 
 ### 🔍 Hex Editors
 
@@ -791,6 +793,7 @@
 - [PCSX2-EX](https://github.com/Rikux3/PCSX2-EX) - Extended and fixed fork of the PCSX2 emulator aimed at PlayStation 2 reverse-engineering and hacking applications (archived).
 - [Ps3GhidraScripts](https://github.com/clienthax/Ps3GhidraScripts) - Ghidra scripts and loader for parsing PS3 PRX/ELF executables (PowerPC/AltiVec, big-endian), with workarounds for PS3-specific CPU quirks.
 - [PPULab](https://github.com/score3229/PPULab) - Browser-based assembler, disassembler, and editor for the PS3 PPU (Cell/AltiVec) instruction set, with encodings verified against the ProDG SDK; exports to hex, raw bytes, C#/C arrays, RPCS3 `patch.yml`, or NetCheat. Successor to [CodeWizardPS3](https://github.com/Dnawrkshp/CodeWizardPS3).
+- [py360](https://github.com/arkem/py360) - Python FUSE driver and parsers for Xbox 360 hard drives (XTAF partitions, STFS packages, GPD/XDBF files) aimed at forensic examination, with a client that reports gamertags and other Xbox 360 file contents.
 
 ### 💻 Development Libraries
 

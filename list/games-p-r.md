@@ -273,6 +273,10 @@
 - [facade_editor](https://github.com/G4B33/facade_editor) - Randomizer, corruptor, and editor for Façade. Randomizes sounds, textures, cursors, animations, and subtitles; replaces custom sound files with automatic downsampling; decompiles .bin, .map, and .rul files (Jess rule language); enables built-in debug features.
 - [Facade (decompiled)](https://github.com/VideoGameSmash12/Facade) - Decompiled back-end source code of Façade, which was written entirely in Java.
 
+#### Project I.G.I.
+
+- [project-igi-studio](https://github.com/NaumanHSA/project-igi-studio) - Mission editor for Project I.G.I.: I'm Going In that reads your own copy of the game, with a map-based designer for guards, patrols, objectives and events, terrain shaping, and its own compiler that reads and writes the game's QVM script format.
+
 #### The Indie Stone (Project Zomboid)
 
 - [pzdataspec](https://github.com/cff29546/pzdataspec) - Parser and Kaitai Struct specifications for Project Zomboid save and game data files, built to support the companion [pzmap2dzi](https://github.com/cff29546/pzmap2dzi) project.
@@ -785,7 +789,6 @@
 - [RiotManifestCore](https://github.com/Neinndall/RiotManifestCore) - CLI engine for parsing Riot's `.rman` manifest format and performing differential asset downloads (Blake3-hashed chunk diffing) for League of Legends and Valorant.
 - [cd-dd](https://github.com/Hi-Ray/cd-dd) - CLI tool to recursively download directories of League of Legends assets from CommunityDragon's CDN mirror.
 - [RAFTools](https://github.com/vs49688/RAFTools) - Java viewer/extraction toolkit (GUI and CLI) for League of Legends `.raf` archives, with DDS texture viewing/export and preliminary Wwise soundbank extraction [archived]; superseded for current clients by the WAD tools above, see [Obsidian](https://github.com/Crauzer/Obsidian).
-- [DawnResourceExtractionTool](https://github.com/liveldy/DawnResourceExtractionTool) - .NET GUI and CLI that scans, previews and exports League of Legends WAD resources (models, textures to PNG, audio to MP3), built on LeagueToolkit.
 
 ###### Model, Texture, Map & Animation Tools
 
@@ -1031,6 +1034,7 @@
 - [TTPF Studio](https://github.com/woreksami/ttpf-studio) - Windows viewer for Grand Theft Auto VI data: browses 3D models and `.ttpf` texture packs (export PNG/DDS, replace textures), recovers files from RPF9 archives such as `levels.rpf`, and exports the map as glTF/OBJ.
 - [rpfpeek](https://github.com/olxver2025/rpfpeek) - Pure-Python CLI for RPF7 archives (GTA V and other RAGE games): list, search, extract, add, replace, delete, rename, create, defragment, decrypt and change encryption mode, with JSON output.
 - [gtav-enhanced-rpf](https://github.com/wjy000/gtav-enhanced-rpf) - Dependency-light Python CLI for reading GTA V Enhanced (Gen9) RPF7 archives on macOS/Linux, parsing headers, encryption and entries.
+- [AWC_from_RPF9_Extractor](https://github.com/Albotterin/AWC_from_RPF9_Extractor) - Java tools for RAGE-engine `audio.rpf` (RPF9) archives: an AWC audio extractor that finds, plays and extracts every music stream, and an AWC Radio player (Windows and Android) for the game's radio stations, with AWC/RPF9 format notes in `extractor/docs/FORMAT.md`.
 
 #### Cellar Door Games (Rogue Legacy)
 

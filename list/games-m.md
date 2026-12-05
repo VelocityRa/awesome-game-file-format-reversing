@@ -125,6 +125,7 @@
 - [clod](https://github.com/zenzoa/clod) - Command-line multi-tool for The Sims 2 that extracts original outfit and hair templates (from Skins.package and globalcatbin.bundle.package) and original object packages as .package files for making default replacements.
 - [sims-package2glb](https://github.com/infinition/sims-package2glb) - Windows desktop/CLI tool that reads The Sims 2, 3 and 4 `.package` mods and exports their meshes, UVs, normals and textures as glTF `.glb` (with recolour selection and a built-in 3D preview); can also dump the raw resources and textures as `.dds`/`.png`.
 - [S2GBADecomp](https://github.com/tssoret/S2GBADecomp) - Work-in-progress disassembly and decompilation of The Sims 2 (Game Boy Advance).
+- [sims-2-ds-editor](https://github.com/df4l/sims-2-ds-editor) - Godot 4 map editor for The Sims 2 (Nintendo DS) that opens your `.nds`, edits the 33 locations' placed items, NPCs, triggers and collision in 2D and 3D and exports a new `.nds`, with Python reverse-engineering tools and format notes.
 
 ##### The Sims 4
 
@@ -188,6 +189,8 @@
 #### Mercenaries 2: World in Flames
 
 - [mercs2-wad-simulator](https://github.com/Mercenaries-Fan-Build/mercs2-wad-simulator) - Rust workspace for Mercenaries 2 WAD analysis, asset extraction and Xbox-to-PC conversion, including a `wad_simulator` validator for WAD structure and asset hashes and the `qm` linter/builder for Shipment mod packages.
+- [mercs2-tools-gfxforge](https://github.com/loganw234/mercs2-tools-gfxforge) - Stdlib-only Python tool for authoring Scaleform GFx 2.x `.gfx` movies (vector shapes, text, AVM1 scripts) without Adobe tools, built for Mercenaries 2 HUD/UI modding.
+- [notes-on-the-released-game](https://github.com/Mercenaries-Fan-Build/notes-on-the-released-game) - Research notes, format documentation and tooling for Mercenaries 2 (PC), including a legacy Python pipeline that decodes WAD assets to glTF/PNG, from the same author as mercs2-wad-simulator.
 
 #### MercurySteam
 
@@ -653,6 +656,7 @@
 - [bedrock-viz](https://github.com/bovercash/bedrock-viz) - Minecraft Bedrock Edition world visualization and reporting tool with a web app frontend, reading Bedrock's LevelDB-based world save data. Active fork (206 commits ahead) of the original [paulgrahek/bedrock-viz](https://github.com/paulgrahek/bedrock-viz), which has been stale since 2020.
 - [nbtui](https://github.com/respectZ/nbtui) - Terminal viewer and editor for Minecraft Bedrock Edition `.mcstructure` NBT files, with a 3D block-grid navigator, block-palette editing, validation, and undo/redo.
 - [brarchive-extractor](https://github.com/LPaicen/brarchive-extractor) - TypeScript CLI (`brax`) that extracts Minecraft Bedrock `.brarchive` files and restores MCB binary documents to JSON using schemas exported from BDS or the client.
+- [MC3DS-Model-Editor](https://github.com/Cracko298/MC3DS-Model-Editor) - Python GUI for editing Minecraft: New Nintendo 3DS Edition BJSON models in 3D, with scaling, texture mapping and OBJ/STL/JSON export.
 
 ##### Minecraft Dungeons
 

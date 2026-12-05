@@ -157,7 +157,7 @@
 - [yagami-decryption-agency](https://github.com/mosamadeeb/yagami-decryption-agency) (archived) - Decrypts/encrypts Judgment and Lost Judgment's PC `chara.par` archives. See also [PARCrypt](https://github.com/Ret-HZ/PARCrypt), a companion PXD Archive (PARC) decryptor/encryptor built on this library.
 - [kuma](https://github.com/Timo654/kuma) - Python GUI karaoke editor for Dragon Engine games (Like a Dragon/Yakuza series). Imports maps from Lost Judgment dancing, Persona Dancing, old-engine karaoke, Yakuza 5 Princess League, Ishin dancing, Zero disco, Project DIVA MegaMix+ beatmaps and Project Heartbeat JSON; exports JSON and experimental Lost Judgment dbd.
 - [karaConv](https://github.com/Timo654/karaConv) - Converts karaoke song bin files between Yakuza 4/Dead Souls and Yakuza 5/Ishin/Zero/Kiwami.
-- [YakuzaPythonExtractor](https://github.com/LinuxJessi/YakuzaPythonExtractor) - Pure-Python unpacker, converter and repacker for the Yakuza (PS2, SLUS-21348) disc.
+- [YakuzaPythonExtractor](https://github.com/JessiGodsibb/YakuzaPythonExtractor) - Pure-Python unpacker, converter and repacker for the Yakuza (PS2, SLUS-21348) disc.
   - Formats: CVM/OGREDIR volumes, AVLZ compression, textures to PNG, models to OBJ/Blender, audio to WAV, movies to MP4; writes back into a bootable ISO.
 - [yakuza_ps2xr](https://github.com/Sylwahan/yakuza_ps2xr) - Python tool for extracting and rebuilding the data of the PlayStation 2 games Yakuza and Yakuza 2.
 
@@ -165,7 +165,6 @@
 
 - [ShenmueDKSharp](https://github.com/Shenmue-Mods/ShenmueDKSharp) - Shenmue I & II HD Modding SDK for C#. See also [ShenmueModTools](https://github.com/Shenmue-Mods/ShenmueModTools), a GUI modding tool suite built on this library as a centralized file-format reader/writer.
 - [new-yokosuka](https://github.com/brynnb/new-yokosuka) - Asset extractor and web-based model viewer for Shenmue 1 (Dreamcast).
-- [Shenmunity](https://github.com/brynnb/Shenmunity) - Lets you use Shenmue assets in Unity; automatically finds the Shenmue install via Steam.
 - [wudecon](https://github.com/LemonHaze420/wudecon) - Multi-purpose tool built with ShenmueDKSharp to convert/unpack a variety of file formats used in Shenmue I and Shenmue II.
 - [Shenmue-Export-Tools](https://github.com/seiche/Shenmue-Export-Tools) - Tools for exporting meshes from Shenmue for Blender and Noesis.
 - [ShenmueDK](https://github.com/Shenmue-Mods/ShenmueDK) - Shenmue I & II HD Modding SDK for C++, a port of ShenmueDKSharp above.
@@ -437,6 +436,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [Symphony Sound Packer (Empire: Total War)](https://www.moddb.com/mods/foothold-in-india/downloads/symphony-sound-packer) - British Line Infantry starts shouting "Revolutionary Guard!" when you click them after installing a mod with new units? This tool should help you. All credits to crux3D.
 - [OpenCAGE](https://github.com/MattFiler/OpenCAGE) - Modding toolkit for Alien: Isolation supporting model, texture, material import/export, and comprehensive asset management.
 - [IDX-extractor](https://github.com/londonhargrove/IDX-extractor) - Assembles and disassembles IDX/DAT compressed audio archive pairs used by Total War games including Rome and Medieval II.
+- [Medieval-2-Blender-Toolkit](https://github.com/WK-313/Medieval-2-Blender-Toolkit) - Blender add-on for Medieval II: Total War modding that imports a mod's units, models and settlements and exports them back to the game's formats, with built-in battle mesh and strat CAS import/export, textures, normal maps and `battle_models.modeldb` entries.
 
 ##### Puyo Puyo
 
@@ -676,6 +676,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 #### thatgamecompany (Sky)
 
 - [sky-browser](https://github.com/mablay/sky-browser) - Web-based asset explorer for Sky: Children of the Light, decoding the game's ETC2-compressed KTX textures and mesh data directly in the browser.
+- [that-sky-level-meshes](https://github.com/that-sky-project/that-sky-level-meshes) - Dependency-free Python converter for Sky level `.meshes` files to OBJ, reversible byte for byte, with the meshopt vertex codec rewritten in pure Python so it runs on mobile (Termux).
 
 #### Digital Illusions (SkyRoads / Pinball Fantasies)
 
@@ -1186,6 +1187,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [ff5reader](https://github.com/Birdulon/ff5reader) - Python/Qt ROM reader for Final Fantasy V (SNES), with string-block, struct, and glyph definitions for the SNES and RPGe translation ROMs, plus FF4/FF6 helper modules and an SPC700 analyser.
 - [mystic-editor](https://github.com/arathron123/mystic-editor) - Python editor for Mystic Quest (Final Fantasy Adventure, Game Boy) that decodes the ROM into editable maps, scripts, sprites, and audio files, re-encodes them, and can build an expanded ROM.
 - [ffxii-tza-tools](https://github.com/StyuDEV/ffxii-tza-tools) - File format specifications and Python tools for Final Fantasy XII: The Zodiac Age (PC): `.cm` character models and `.ca` animations (@FRP containers) plus the `.phyre` HD models, textures and shader effects.
+- [FF16-VFX-Converter](https://github.com/obilang/FF16-VFX-Converter) - Viewer and editor for Final Fantasy XVI `.vfxb` visual effects: browse effect graphs and animation curves, edit values, shader constants and texture/model paths, repack into PAC archives via FF16Tools, and extract shaders to GLSL.
 
 
 ##### Final Fantasy XI
@@ -1198,6 +1200,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [FFXINAV](https://github.com/xathei/FFXINAV) - DLL that exports pathfinding using DSP navmeshes or custom navmeshes for Final Fantasy XI.
 - [POLUnpack](https://github.com/pmgr/POLUnpack) - Unpacks Square Enix's PlayOnline (POL1) custom-packed PE binaries used by the Final Fantasy XI client, outputting a clean, research-friendly executable.
 - [ffxi-macro-editor](https://github.com/ejouanchicot/ffxi-macro-editor) - Windows editor for Final Fantasy XI macro books and sets in the `USER` folder, showing auto-translate phrases as text, with search across all books and characters, drag-and-drop move/copy, and plain text/JSON export and import.
+- [xi-tools](https://github.com/vekien/xi-tools) - Python CLI for Final Fantasy XI DAT modding on private servers: export/import of models, skeletal animations, zones, gear, mounts, VFX, audio, UI and events, with glTF/GLB round-tripping (optional FBX via Blender) and packaging.
 
 ##### Final Fantasy XV
 
@@ -1333,9 +1336,9 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 - [xenosaga (decomp)](https://github.com/squareman/xenosaga) - Matching decompilation of Xenosaga Episode 1 (PS2, USA).
 - [Xenosaga-2-Editor](https://github.com/TheSparda/Xenosaga-2-Editor) - ISO and save editor for Xenosaga Episode II (PS2, USA SLUS-20892/SLUS-21133); local web app built with stdlib Python only.
-- [Xenosaga1PythonExtractor](https://github.com/LinuxJessi/Xenosaga1PythonExtractor) - Pure-Python disc extractor and mod kit for Xenosaga Episode I (PS2, SLUS-20469) that writes changes back to a bootable ISO.
+- [Xenosaga1PythonExtractor](https://github.com/JessiGodsibb/Xenosaga1PythonExtractor) - Pure-Python disc extractor and mod kit for Xenosaga Episode I (PS2, SLUS-20469) that writes changes back to a bootable ISO.
   - Formats: textures to PNG, models to glTF, audio to WAV, movies to MP4, game text, cutscene scripts, fonts.
-  - See also: [Xenosaga2PythonExtractor](https://github.com/LinuxJessi/Xenosaga2PythonExtractor), [Xenosaga3PythonExtractor](https://github.com/LinuxJessi/Xenosaga3PythonExtractor).
+  - See also: [Xenosaga2PythonExtractor](https://github.com/JessiGodsibb/Xenosaga2PythonExtractor), [Xenosaga3PythonExtractor](https://github.com/JessiGodsibb/Xenosaga3PythonExtractor).
 
 ##### Vagrant Story
 
@@ -1573,6 +1576,10 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 ##### Einhänder
 
 - [einhanderTools](https://github.com/romhack/einhanderTools) - Collection of tools used to translate the PSX game Einhänder.
+
+##### PARANORMASIGHT
+
+- [open-hazy](https://github.com/AlphaKretin/open-hazy) - C++ reimplementation of the "Hazy" script engine of the PARANORMASIGHT games by Square Enix; convert the assets from your own copy with the included tools (formats documented in `docs/formats.md`) and the engine runs the result.
 
 #### Strategic Simulations (SSI)
 

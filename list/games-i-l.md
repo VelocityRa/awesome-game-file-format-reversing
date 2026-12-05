@@ -125,7 +125,7 @@
 - [Doom8088ST](https://github.com/FrenkelS/Doom8088ST) - Port of Doom for Motorola 68000-based computers (Atari ST and similar), reading original IWAD/PWAD data; sibling project to the already-listed Doom8088.
 - [ELKSDOOM](https://github.com/FrenkelS/elksdoom) - Port of Doom to ELKS (Embeddable Linux Kernel Subset) for 8086-class hardware, reading original IWAD/PWAD data.
 - [BERNEWFIE](https://github.com/drivelling-spinel/bernewfie) - Hexen (1995) source port to DJGPP and liballeg for DOS with high-resolution rendering support, reading original Hexen IWAD data.
-- [Tartar](https://github.com/drivelling-spinel/tartar) - Doom (1993) source port to DJGPP and liballeg for DOS based on the Eternity Engine, reading original Doom IWAD/PWAD data.
+- [Tartar](https://github.com/drivelling-spinel/tartar) (archived) - Doom (1993) source port to DJGPP and liballeg for DOS based on the Eternity Engine, reading original Doom IWAD/PWAD data.
 - [DOOM Ruby](https://github.com/khasinski/doom) - Faithful port of the DOOM (1993) engine to pure Ruby, reading original shareware/registered WAD files with BSP-accurate rendering, HUD, item pickups, and combat.
 - [DCDoom](https://github.com/LemonHaze420/DCDoom) - Port of WinDoom to the Sega Dreamcast, reading original IWAD/PWAD data.
 
@@ -378,6 +378,7 @@
 - [MVDparser](https://github.com/QW-Group/mvdparser) - Parses QuakeWorld/MVDSV Multi-View Demo (MVD) files and outputs statistics and information about the recorded match in a customizable format.
 - [QWDTOOLS](https://github.com/QW-Group/qwdtools) - Converter for QuakeWorld's `.qwd` single-view demo format.
 - [mvdz](https://github.com/galfthan/mvdz) - Lossless format-aware compressor and file format for QuakeWorld MVD demos (`.mvdz`), with a CLI, Rust and C libraries and a WebAssembly build; the format is specified in FORMAT.md.
+- [blender_ie_quake_mdl](https://github.com/robrohan/blender_ie_quake_mdl) - Blender add-on (updated for Blender 4.4/5.x) that imports and exports Quake 1 and Hexen MDL models.
 
 ##### Modern DOOM (id Tech 4 / 6 / 7)
 
@@ -896,6 +897,10 @@
 - [rsc-server](https://github.com/2003scape/rsc-server) - Private server/MMORPG emulator for RuneScape Classic, compatible with rsc-client and the java-based mudclient204; uses the JSON data formats from rsc-data.
 - [rsc-world-map](https://github.com/2003scape/rsc-world-map) - Standalone JS interactive world map viewer for RuneScape Classic, rendering the landscape/dungeon data extracted by rsc-landscape.
 
+#### Jane's Fighters Anthology
+
+- [T.O.R.E-Fighters](https://github.com/john-overton/T.O.R.E-Fighters) - Rust rebuild of Jane's Fighters Anthology that reads a mounted retail copy, with format documentation (eg. `docs/formats/theater.md`) and a script that extracts assets for research.
+
 #### Jeff Wayne's The War of the Worlds
 
 - [WoW-Asset-Museum](https://github.com/danthemighty316-jpg/WoW-Asset-Museum) - Offline Windows browser-based viewer for the original 1998 PC game's resources (bring your own game data): fighting machines, buildings, terrain and battlefields, animations, artwork, cinematics, sounds and the original resource archives.
@@ -1052,7 +1057,7 @@
 
 - [slpm86183 (decomp)](https://github.com/Erizur/slpm86183) - Matching decompilation of Pop'N Music CS1 (PS1).
 - [gust_stuff](https://github.com/eArmada8/gust_stuff) - Modding toolkit for G1M model files used in Gust games (Atelier series).
-- [gust_tools](https://github.com/VitaSmith/gust_tools) - Utilities for archive management and data extraction for Gust PC games (Atelier, Blue Reflection, Nights of Azure).
+- [gust_tools](https://github.com/VitaSmith/gust_tools) (archived) - Utilities for archive management and data extraction for Gust PC games (Atelier, Blue Reflection, Nights of Azure).
 - [atelier_pak_decrypt](https://github.com/shizukachan/atelier_pak_decrypt) - Small utility to decrypt GUST .pak archives.
 - [zig-gtx2dds](https://github.com/shimamura-sakura/zig-gtx2dds) - Zig converter between Gust GTX (`.gtx`) and DDS textures; supports only DXT1 (UBC1) and DXT5 (UBC3).
 - [Project-G1M](https://github.com/Joschuka/Project-G1M) (archived) - Noesis plugin for importing G1M 3D model format used in Gust and Bandai Namco games.
@@ -1072,7 +1077,6 @@
   - Games: Fate/Samurai Remnant, Fairy Tail 2, Dynasty Warriors: Origin, Rise of the Ronin, Atelier Yumia, Fatal Frame II: Crimson Butterfly Remake, Fire Emblem Warriors: Three Hopes, Nioh 3.
 - [kvs-tools](https://github.com/Hairo/kvs-tools) (archived) - Tools for extracting and archiving Koei Tecmo's .ktsl2stbin archive format.
 - [game-save-dw3cer](https://github.com/VdustR/game-save-dw3cer) - Browser-local save patcher for Dynasty Warriors 3: Complete Edition Remastered (Steam): reads and rewrites the Unreal Engine GVAS `GameStatusData.sav` (officers, stages, weapons, items, bodyguards) with byte-identical native/browser output and input validation.
-- [G1T](https://github.com/hearhellacopters/G1T) - 010 Editor templates and research on the G1T texture format, covering 138 texture formats across PS3, X360, Wii/Wii U, 3DS, Vita, PS4/PS5, Switch, Android, iOS, Mac and Windows.
 - [kaodata-re](https://github.com/tzengyuxio/kaodata-re) - Research notes and Python tools for the data formats of early KOEI games (Romance of the Three Kingdoms, Nobunaga's Ambition and other pre-2000 strategy titles), starting from the portrait files.
 
 ##### Fatal Frame
@@ -1848,6 +1852,7 @@
 - [dftools](https://github.com/njankowski/dftools) - Python tools for Star Wars: Dark Forces and Outlaws assets, covering GOB/LFD/LAB archives and BM/CMP/FME/FNT/PAL/WAX/GMD formats.
 - [DarkForces](https://github.com/The-MAZZTer/DarkForces) - .NET file format library (MZZT.DarkForces) for reading and generating Dark Forces PC file formats, with Unity scripts and a showcase app of asset tools. Works with the DOS and Steam remaster versions, but not the remaster's enhanced formats.
 - [World Between Worlds](https://github.com/CodaLilitari/World-Between-Worlds) - Local conversion workbench that rebuilds reviewed Jedi Knight: Dark Forces II maps and mods for Mysteries of the Sith from your own game installs.
+- [RSExtractor](https://github.com/S1thK3nny/RSExtractor) - Extracts 3D models, materials, textures and whole levels from disc images of Star Wars Rogue Squadron II: Rogue Leader and III: Rebel Strike (GameCube), writing binary FBX 7.4 (meshes, skeletons, skin weights, animation clips) and PNG/TGA textures including RS3's streamed high-resolution mips.
 ##### Star Wars: Galactic Battlegrounds
 
 - [Star-Wars-Galactic-Battlegrounds-Save-Game-Editor](https://github.com/Prekzursil/Star-Wars-Galactic-Battlegrounds-Save-Game-Editor) - Resource editor for Star Wars: Galactic Battlegrounds save games.

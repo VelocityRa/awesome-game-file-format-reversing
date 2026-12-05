@@ -133,8 +133,6 @@
 - [bpy_ace_combat_assault_horizon_ps3](https://github.com/coreynguyen/bpy_ace_combat_assault_horizon_ps3) - Blender import script for `.fhm` model files from Ace Combat: Assault Horizon (PS3). See also [GoldenAxe](https://github.com/Ret-HZ/GoldenAxe), a multi-purpose modding toolkit for Ace Combat X: Skies of Deception and Ace Combat X²: Joint Assault covering PDW and PMD format research, its companion [nemesis](https://github.com/Ret-HZ/nemesis) unpacker for the same games' REGFILE.CDI archives, and [HEADER-7](https://github.com/Ret-HZ/HEADER-7), a tool to add/remove `.dds` texture headers for Ace Combat 7: Skies Unknown.
 - [mxs_soul_calibur1](https://github.com/coreynguyen/mxs_soul_calibur1) - MaxScript for importing models from the Soul Calibur 1 arcade release into 3ds Max.
 - [rr-pc-port](https://github.com/kazuyette/rr-pc-port) - PC port scaffold derived from rr-decomp, a byte-matched Ridge Racer (PS1) reconstruction; work in progress.
-- [rage-racer-decomp](https://github.com/khasinski/rage-racer-decomp) - Byte-matching decompilation of Rage Racer (PS1).
-- [rage-racer-pc](https://github.com/khasinski/rage-racer-pc) - Native Windows/Linux/macOS port of Rage Racer built on rage-racer-decomp, reading a legally obtained disc image via a pinned PSY-Z compatibility layer.
 - [Tales-of-Destiny-2](https://github.com/lifebottle/Tales-of-Destiny-2) - Reverse engineering notes for Tales of Destiny 2 (PS2/PSP), created for an English fan translation.
   - Formats: PS2 `FILE.FPB` archive with a pointer table embedded in `SLPS_251.72`, PSP `FILE.FPB` inside `EBOOT.BIN`, the `SCED` script format, and the `SLPS_251.72`-embedded `TM2` font format.
   - Same author also publishes similar translation/RE projects for other Tales Of titles, including [Tales-of-Destiny-DC](https://github.com/lifebottle/Tales-of-Destiny-DC), [Tales-of-Innocence-R](https://github.com/lifebottle/Tales-of-Innocence-R), and [Tales-of-Phantasia-X](https://github.com/lifebottle/Tales-of-Phantasia-X). See also [Star-Ocean-2](https://github.com/lifebottle/Star-Ocean-2) above for the same author's work on a Bandai Namco-published Square Enix/tri-Ace title.
@@ -342,6 +340,7 @@
   - AI-assisted (local Ollama models or Claude) translation with a quality-check and review workflow.
 - [fallout_savegame_010_editor_binary_template](https://github.com/okzach/fallout_savegame_010_editor_binary_template) - 010 Editor binary template describing the Fallout 4 save game (`.fos`) format.
 - [pipboy](https://github.com/NimVek/pipboy) - Reverse-engineered client/server/proxy for the Fallout 4 Pip-Boy Companion App protocol; loads and saves the app's Channel 3 database file format and the `DemoMode.bin` file bundled in the companion app's APK.
+- [fo4-save-inspector](https://github.com/luisparravicini/fo4-save-inspector) - Dependency-free read-only Python inspector for Fallout 4 and Fallout 4 VR `.fos` saves, extracting the player's name, level, location, play time, XP, SPECIAL values and perks as text or JSON.
 
 ##### Fallout Shelter
 
@@ -564,6 +563,7 @@
 - [W3ModelViewer](https://github.com/Darithos/W3ModelViewer) - Windows desktop viewer and exporter for Warcraft III models, covering both classic (SD) and Reforged (HD) formats.
 - [wc3studio](https://github.com/zxclushkin/wc3studio) - Python CLI and Qt/OpenGL GUI for browsing, extracting, converting and animating Warcraft III assets: MPQ archives, MDX models, BLP textures, SLK/TXT data tables and FDF interface files, with OBJ and glTF export including skins and animation.
 - [wc3-file-formats](https://github.com/Luashine/wc3-file-formats) - Work-in-progress documentation of Warcraft III's proprietary file formats and their versions, with Kaitai Struct definitions and a JSON converter under development.
+- [wc3files](https://github.com/Bekhouche/wc3files) - Python library for reading and writing Warcraft III files: maps (`.w3x`), object data (`.w3o`), regions (`.w3r`) and `.w3g` replays, and compiling `war3map.j` scripts.
 
 ##### Diablo
 
@@ -964,6 +964,7 @@
 - [R3ditor](https://github.com/themitosan/R3ditor) - NW.js editor for Resident Evil 3 (classic) files: `Bu00.sav` saves, `.msg` messages and Room Data Table (`.RDT`) files (rooms WIP). Development moved to R3ditor V2; this repo is on hold.
 - [RE6-ARC-Tool](https://github.com/Dimcirui/RE6-ARC-Tool) - GUI unpacker, previewer and repacker for Resident Evil 6 (PC) `.arc` archives with TEX preview and TEX/DDS write-back.
 - [RE4_BIN_TOOLS_ANDROID](https://github.com/Kenzo271097/RE4_BIN_TOOLS_ANDROID_v1_2) - Android app that extracts Resident Evil 4 (PS2) `.BIN` models to OBJ/MTL/SMD, with vertex and bone weights, and repacks edited OBJ or SMD models.
+- [RECV_Editor](https://github.com/MaikelChan/RECV_Editor) - C# tool to extract and edit texts and other localizable data from Resident Evil: Code Veronica (PS2), with documentation of the RDX format.
 
 ##### Dino Crisis
 
@@ -1082,6 +1083,7 @@
 - [Mega Man 2 (NES) Static Recomp](https://github.com/Junior-Jones/Mega-Man-2-NES-Static-Recomp) - Static recompilation of Mega Man 2 (NES) into a native Windows executable; no ROM included.
 - [Mega Man 6 (NES) Static Recomp](https://github.com/Junior-Jones/Mega-Man-6-NES-Static-Recomp) - Static recompilation of Mega Man 6 (NES) into a native Windows executable; no ROM included.
 - [NoesisImporters](https://github.com/thtrandomlurker/NoesisImporters) - Noesis import scripts for Mega Man X Command Mission (GameCube) `.4` models (well supported) and partly supported `.5` skeletons, plus an unpacker for its `.arc` archives; also imports Go! Go! Hypergrind `.amd` models with `.skn` skeletons, `.ld` animations and CMPR-only `.tpl` textures.
+- [Mega_Man_ZX_Editor](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor) - Python GUI editor for Mega Man ZX (Nintendo DS) ROMs, built on ndspy, with a level editor, 3D model viewer and dialogue file editing.
 
 ##### Gregory Horror Show
 
@@ -1408,6 +1410,7 @@
 - [dmm-parser](https://github.com/exodiaprivate-eng/dmm-parser) - Crimson Desert `.pabgb`/`.pabgh` table and `.paz`/`.pamt`/`.papgt` archive parser used by the DMM mod loader (fork of crimson-rs; restricted source-available license).
 - [crimson-rs](https://github.com/potter420/crimson-rs) - Rust/Python library for Crimson Desert data: extracts and parses `.paz` archives and parses, edits and writes back `iteminfo` `.pabgb` tables.
 - [mod-workbench](https://github.com/NattKh/mod-workbench) - Standalone Rust (egui) editor for Crimson Desert data tables: browses and edits every parseable `pabgb` table with type-aware widgets and deploys mods as PAZ overlays.
+- [PAZ-Unpacker](https://github.com/kukdh1/PAZ-Unpacker) - Windows tool that reads Black Desert Online `.PAZ` archives and their meta files (KR client, after the 2016.05 key change) to build a virtual filesystem for extraction.
 
 #### Flying Shine (Cross†Channel)
 
@@ -1584,6 +1587,8 @@
 - [FragmentServer](https://github.com/PSRewired/FragmentServer) - Rewrite of the NetSlum ".hack//Fragment" (PS2) online lobby/game server, reverse engineering the game's network protocol and save data. See also [Zackmon/FragmentNetslumServer](https://github.com/Zackmon/FragmentNetslumServer), an earlier independent lobby server reimplementation for the same game.
 - [CCSFileExplorerWV](https://github.com/zeroKilo/CCSFileExplorerWV) - Explorer for .hack//Fragment (PS2): unpacks and repacks DATA.bin from the game ISO, and browses the internal file and object structure of the extracted CCS files.
 - [Phantom-Editor](https://github.com/OAleex/Phantom-Editor) - Editor for JoJo's Bizarre Adventure: Phantom Blood game files.
+- [pbps2bin](https://github.com/Sasdarl/pbps2bin) - Python 3 script to access, unpack and rebuild the BIN archives of JoJo's Bizarre Adventure: Phantom Blood (PS2), with optional zlib compression on rebuild.
+- [piney_apples](https://github.com/Toyz/piney_apples) - Rust native port of the PS2 .hack engine (Infection, Mutation, Outbreak, Quarantine), written from reverse engineering and built from your own disc images, with a format and engine reference in `docs/`.
 
 #### Cyberdreams
 

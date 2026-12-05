@@ -226,6 +226,10 @@
 
 - [Where's My Editor?](https://github.com/wmw-modding/wheres-my-editor) - Level editor for Where's My Water? and its spinoffs, working from the game's extracted files.
 
+##### Disney Infinity
+
+- [DisneyInfinityTools](https://github.com/Kokonotcu/DisneyInfinityTools) - C++ toolkit and format reference for Disney Infinity that translates 1.0 playsets (`.oct` scene graphs, `.mer` Meridian graphs, materials and shaders, DataMap/CHD game database) to run in 3.0 (PC Gold Edition), plus localisation and save format tools.
+
 #### Magic Bytes Software / TD Corp (Dizzy BK-0011M Port)
 
 - [bk0011m-dizzy1td-rev](https://github.com/nzeemin/bk0011m-dizzy1td-rev) - Full byte-for-byte disassembly of DIZZY.DIZ, the 1994 Soviet BK-0011M port (by Magic Bytes Software/TD Corp) of Codemasters' Dizzy III / Fantasy World Dizzy, documenting data formats, memory layout, sprite tables, and the room system.
@@ -318,6 +322,10 @@
 - [PVFTools](https://github.com/flwmxd/DNF-Porting) - Library for unpacking Dungeon Fighter Online's PVF and NPK archive files, developed alongside a DNF client-porting effort built on the Maple engine.
 - [ScriptPVF](https://github.com/mechpaul/ScriptPVF) - C command-line tool for Dungeon Fighter Online's Script.pvf: unpacks it, decrypts it to a new PVF, and builds a cache to diff script changes between patches.
 
+#### Dungeon Master
+
+- [firestaff](https://github.com/yeager/firestaff) - Clean-room engine for Dungeon Master, Chaos Strikes Back, Dungeon Master II: Skullkeep and Theron's Quest that reads the original files you own (eg. `GRAPHICS.DAT` and `DUNGEON.DAT` for the DOS English edition), identifies each edition by content hash and has Atari ST, Amiga, FM Towns and Saturn (DM Nexus) data routes.
+
 #### NetDevil (Dungeon Runners)
 
 - [dravex](https://github.com/atom0s/dravex) (archived) - Dungeon Runners Asset Viewer and Extractor.
@@ -340,10 +348,12 @@
 
 - [herc-works-mdk](https://github.com/Subject9x/herc-works-mdk) (archived) - Reverse-engineering and data-editing toolkit for Earthsiege 1 and 2 (Dynamix), organized into modules for studying and modding the games' data formats.
 - [es2-toolkit](https://github.com/Subject9x/es2-toolkit) (archived) - Java tools for Earthsiege 2 game files: unpack `.DBA` bitmap arrays to `.DBM` images (optionally `.png`), compile `.DBM` files back into a `.DBA` from a script, convert indexed `.png` files to `.DBM` using a `.DPL` palette, and export `.DPL` palettes to other formats. By the author of herc-works-mdk above.
+- [siege-studio](https://github.com/open-siege/siege-studio) - C++ desktop application for previewing, converting and extracting reverse-engineered file formats of Earthsiege, Starsiege and related Dynamix games (eg. Phoenix Bitmap `.pba`, Dynamix 3Space Shape `.dts`, `.vol` archives), built on reusable Siege Content and Siege Resource parsing libraries.
 
 ##### Betrayal at Krondor
 
 - [bakagain](https://github.com/stellargames/bakagain) - Unity remake of Betrayal at Krondor (1993) that reads the original `KRONDOR.001` data files from an installed copy through a .NET resource-extraction library, runs on Windows, Linux and Android and supports mods.
+- [rtkstudio](https://github.com/RetroKevin/rtkstudio) - Python desktop modding studio for Return to Krondor (GOG): browses and edits the install's resource archive (`RTKRES.bin`/`.000`) and `.t3d` archives, with studios for characters, items, scenes, dialog, combat and shops, and builds mods as a separate game copy.
 
 ### E
 #### Earth 2150
@@ -413,6 +423,7 @@
 - [Clan Tool (Battlefield 2)](https://www.moddb.com/games/battlefield-2/downloads/clan-tool) - Advanced Tactical Center for Battlefield 2. Connect team members to online sessions, create detailed tactics together in real time. Includes zoom, text tools, export tactics, and Custom Map Wizard.
 - [Dragon UnPACKer (Battlefield 2)](https://www.moddb.com/games/battlefield-2/downloads/dragon-unpacker) - Tool for viewing and extracting files from game archive formats (e.g., Quake 2 PAK files). Includes HyperRipper for scanning files for known formats.
   - Formats: MP3, OGG, WAV, AVI, TGA, BMP.
+- [bf1943-tool-suite](https://github.com/mathewsbinny/bf1943-tool-suite) - Python tools for Battlefield 1943 (Xbox 360 XBLA): FbRB bundle lister/extractor/replacer, binary `.dbx` partition viewer/editor, APT menu-movie reader/disassembler/rewriter, read-only STFS package reader, level base/spawn maps and Havok navigation builders; adapted from the author's BFBC2 tool suite, with a few tools still reading BFBC2 data only.
 
 ###### Star Wars: Battlefront
 
@@ -754,6 +765,10 @@ See also: [RenderWare](middleware.md#renderware).
 
 - [TarkinItemExporter](https://github.com/bmpq/TarkinItemExporter) - Escape from Tarkov item data exporter.
 
+#### Escape Velocity
+
+- [evnova-utils](https://github.com/vasi/evnova-utils) - Perl utilities for examining the internals of the Escape Velocity games (eg. EV Nova): inspect the game's resources and plugin data, and modify pilot files.
+
 #### ESPN NFL 2K5 / All-Pro Football 2K8
 
 - [2k-football-mod-tools](https://github.com/cruuz/2k-football-mod-tools) - Beta mod editors for ESPN NFL 2K5 (original Xbox) and All-Pro Football 2K8 (Xbox 360): browse decoded asset catalogs and replace uniforms, portraits, team art, scorebug graphics, stadium textures, rosters, text and audio, then build a modded copy; ships no game data.
@@ -851,6 +866,7 @@ See also: [RenderWare](middleware.md#renderware).
 - [noclip.website (Fez)](https://github.com/magcius/noclip.website/tree/main/src/Fez) - In-browser Fez viewer.
 - [Felt](https://github.com/Krzyhau/Felt) - Work-in-progress trixel-art editor for FEZ modding, supporting FEZTS and FEZAO file bundle creation and modification.
 - [FEZEditor](https://github.com/FEZModding/FEZEditor) - Cross-platform modding tool for FEZ game assets, supporting level editing, art objects, trile sets, world maps, skies, localization, and save file management.
+- [fezpak](https://github.com/panzi/fezpak) - Python tool to list, pack, unpack and FUSE-mount FEZ `.pak` archives.
 
 #### fg-games
 

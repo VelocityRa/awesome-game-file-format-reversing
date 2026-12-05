@@ -341,6 +341,7 @@
 - [PkmGCTools](https://github.com/TuxSH/PkmGCTools) - LibPkmGC backend library and PkmGCSaveEditor, a save file editor, for Pokémon Colosseum and Pokémon XD.
 - [tdmextractor](https://github.com/NerduMiner/tdmextractor) - Archive extractor and repacker for "The Denpa Men" series (TDM1/TDM2/TDM3/TDMF archives). Can replace the usage of the existing quickbms script for The Denpa Men 3.
 - [Blender HAL DAT Model Addon](https://github.com/StarsMmd/Blender-Addon-Gamecube-Models) - Blender addon for importing and exporting HAL Laboratory's GameCube .dat model format, primarily for Pokemon Colosseum and XD: Gale of Darkness, with compatibility for Super Smash Bros. Melee, Kirby Air Ride, Chibi-Robo!, and Killer7.
+- [CipherSnagemEditor](https://github.com/AdamWentworth/CipherSnagemEditor) - Cross-platform .NET/Avalonia remake of the legacy Colosseum Tool and GoD Tool editors for Pokemon Colosseum and Pokemon XD: Gale of Darkness.
 
 #### Genki
 

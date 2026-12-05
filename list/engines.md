@@ -128,6 +128,7 @@
 - [control-unpack](https://github.com/profMagija/control-unpack) - Extractors and converters for various Northlight file formats used in Control (rmdp, rmdl, texco, strings).
 - [NorthlightFontMaker](https://github.com/eprilx/NorthlightFontMaker) - Tool for creating and editing custom bitmap fonts for the Northlight engine (*.binfnt).
 - [OpenAWE](https://github.com/OpenAWE-Project/OpenAWE) - Open source reimplementation of the Alan Wake Engine (later known as Northlight).
+- [control-modding](https://github.com/Kwizatz/control-modding) - Tools and documentation for Remedy's Control: a C++ `control-tool` for dumping `.binfbx` data and a Blender 4.4 add-on importing `.binfbx` meshes, `.binskeleton` skeletons and `.rbf` corrective bone data, with notes on the Northlight formats and FNV-1a bone hashing.
 
 
 #### Pragma Engine

@@ -269,6 +269,7 @@
 - [t5-xfile-deserializer](https://github.com/paleauraaaa/t5-xfile-deserializer) - Deserializer for Black Ops (T5) Fastfiles (XFiles), covering material technique sets, materials, images, phys presets/constraints, XModels, string tables, raw files, localize entries, fonts, sounds, and weapon variants.
 - [linker_nx1](https://github.com/riicchhaarrd/linker_nx1) - Fastfile linker for NX1-based Call of Duty titles; stitches assets referenced by a CSV manifest into fastfile containers (.ffm/.ff), with rawfile and localized string table support.
 - [unlinker_xenon](https://github.com/riicchhaarrd/unlinker_xenon) - Work-in-progress FastFile reader for the Xbox 360 build of Call of Duty 2, researching the console-specific archive layout.
+- [WiiU-T6-Studio](https://github.com/Unbound-Project/WiiU-T6-Studio) - Editor for Call of Duty: Black Ops II on Wii U covering `.ff` fastfiles, `.ipak` texture paks, `.sabs`/`.sabl` sound banks and `.rpl`/`.rpx` modules: texture and sound replacement, GSC/CSC script editing with a decompiler, Lua/HKS compiling, 3D model preview and engine patching.
 
 ###### Map & Level Editing Tools
 

@@ -252,6 +252,7 @@
 
 - [TDU2.BIG.Tool](https://github.com/Ekey/TDU2.BIG.Tool) (archived) - Tool for extracting BIG archives from Test Drive Unlimited 2.
 - [tdups2checksum](https://github.com/itsmattkc/tdups2checksum) - Reverse-engineered and reimplemented checksum algorithm for Test Drive Unlimited (PS2) save game files.
+- [TDUModTools](https://github.com/CookiePLMonster/TDUModTools) - Python unpacker/repacker for the Melbourne House Pack File (`.PCK`) format used by the PS2 and PSP versions of Test Drive Unlimited.
 
 #### Thalion Software
 
@@ -262,6 +263,10 @@
 ##### Ambermoon
 
 - [Ambermoon.net](https://github.com/Pyrdacor/Ambermoon.net) - Full C#/MonoGame rewrite of Ambermoon (1993), reading and running the original Amiga game's data files on Windows, Linux, and Mac.
+
+#### The 7th Guest
+
+- [v64tng](https://github.com/mattseabrook/v64tng) - Modern C++23 re-creation of The 7th Guest engine that runs from the original game directory (`.GJD`, `.RL` data), with VDX archive and cursor extraction modes, a modding wiki documenting the formats and tools for making new VDX files.
 
 #### PONOS (The Battle Cats)
 
@@ -467,6 +472,10 @@
 
 - [tlon-patch](https://github.com/sonneveld/tlon-patch) - Patch for Tlön: A Misty Story that lets the game be finished without savegame hacks, with Python scripts to extract `.grp` resource data, dump English text from the data files, export backgrounds (optionally with hotspots) to PNG, and dump room hotspots from `Tlon.exe`.
 
+#### To the Moon
+
+- [ttm_unpack_py](https://github.com/Kaira-/ttm_unpack_py) - Python port of ttm_unpack for unpacking the `.rgssad` data files of To the Moon (RPG Maker XP archive).
+
 #### Toaplan
 
 ##### Twin Cobra
@@ -480,6 +489,7 @@
 - [TombaRecomp](https://github.com/mstan/TombaRecomp) - Static recompilation of Tomba! (PS1) into native code.
 - [Tomba2Recomp](https://github.com/mstan/Tomba2Recomp) - Static recompilation of Tomba! 2: The Evil Swine Return (PS1) into native code.
 - [Tomba2Edit](https://github.com/SiergiejW/Tomba2Edit) - Modding, translation and extraction toolkit for Tomba! 2 (PlayStation): opens a disc image and edits levels, collision, 3D models, animations, sprites, textures, dialogue, music and movies, then repacks a playable disc.
+- [TombaEdit](https://github.com/SiergiejW/TombaEdit) - Read-only Python/PyQt6 disc browser and asset viewer for Tomba! (PlayStation): reads a disc image, follows the game's load tables to show levels, models, sprites, text, collision, palettes, music and movies, and exports assets.
 
 #### Tomodachi Life
 
@@ -708,6 +718,7 @@ See also: [OpenSpace](engines.md#openspace).
 - [Ray2StringEd](https://github.com/raytools/Ray2StringEd) - String/localization editor for Rayman 2.
 - [R2MagicDecoder](https://github.com/raytools/R2MagicDecoder) - Library to decode/encode Rayman 2 data files.
 - [OpenRayman](https://github.com/imaginaryPineapple/OpenRayman) - Open-source reimplementation of the Rayman 2: The Great Escape engine using C++11 and modern OpenGL, loading the original game's assets.
+- [OpenRayman (huntyh)](https://github.com/huntyh/OpenRayman) - C++ reimplementation of the Rayman 2: The Great Escape engine for Windows, Linux and Android that continues imaginaryPineapple's 2016 project, with `libopenrayman` readers for the game's formats (eg. CNT, GF, APM, DSB), an `ortool` CLI for listing texture archives and format notes in `docs/FORMATS.md`.
 
 ##### Ubi Pictures
 
@@ -939,6 +950,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 - [vc-spec](https://github.com/OpenVietcong/vc-spec) - Documentation of Vietcong (2003) file formats, covering archives, 3D models, animations, and other data formats used by the game.
 - [blender-plugin-vietcong](https://github.com/OpenVietcong/blender-plugin-vietcong) - Blender plugin for importing/exporting Vietcong's `.BES` 3D model files. See also [desintegrathor's plugin](https://github.com/desintegrathor/Vietcong-Blender-plugin) with Blender 4.x/5.x support.
 - [nogamespy-vietcong](https://github.com/garncarz/nogamespy-vietcong) - Reimplementation of Vietcong's GameSpy-based multiplayer server discovery/matchmaking protocol.
+
+#### Vigilante 8
+
+- [V8_EXP_Level_Compiler](https://github.com/DenGameRU/V8_EXP_Level_Compiler) - Delphi 7 utility that extracts, analyzes and rebuilds the `.EXP` level data archives of Vigilante 8 (PlayStation).
 
 #### Anego Systems (Vintage Story)
 

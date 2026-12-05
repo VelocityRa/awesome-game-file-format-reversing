@@ -997,6 +997,7 @@
 - [Lumiose-Toolkit](https://github.com/nibinemui/Lumiose-Toolkit) - Windows toolkit for Pokemon Legends: Z-A dumps: browses and extracts files to PNG, glTF, JSON and WAV, views models, edits textures, text, data tables, items, trainers and map placements, and packages mods.
 - [DSPRE](https://github.com/DS-Pokemon-Rom-Editor/DSPRE) - Reloaded ROM editor for Nintendo DS Pokemon Generation IV games (Diamond, Pearl, Platinum, HeartGold, SoulSilver): edits maps and map models, scripts, events, Pokemon data, trainers and more.
 - [contentreform](https://github.com/BananaSoviet/contentreform) - Toolkit for Pokemon Pokopia data mods: reader, writer and byte-exact repacker for the `LD_C0_R.BIN` + `LI_C0_R.IDX` data container (game version 2.0.1a), with a declarative mod manifest and a save reader/writer for save version 2.0.1.
+- [Pokeweb-Serverless](https://github.com/hzla/Pokeweb-Serverless) - Browser-based Gen 5 ROM editor for Pokemon Black, White, Black 2 and White 2, with a NARC file system browser, map header and overworld editing and bundled code injection (serverless port of pokeweb).
 
 ##### Punch-Out!!
 
@@ -1040,6 +1041,7 @@
 - [DisgaeaMap](https://github.com/xdanieldzd/DisgaeaMap) - Rudimentary, experimental map viewer for Disgaea: Hour of Darkness (PS2).
 - [NisAnim](https://github.com/xdanieldzd/NisAnim) - Work-in-progress viewer and exporter for Disgaea 4: A Promise Unforgotten (PS3) files such as images (`*.txf`) and 2D animations (`anm*.dat`).
   - [Desco](https://github.com/xdanieldzd/Desco) - Unpolished renderer for Disgaea 4 `.obf` model files, as found in map archives.
+- [D5ModKit](https://github.com/eraser4521/D5ModKit) - Modding studio for Disgaea 5 Complete (PC) that reads the game's own files (characters, classes, skills, items, stages, sprites, music, dialogue, scripts) and packs edits into self-installing mods, with a 3D skill-animation and stage preview and custom music loops.
 
 ##### Yomawari
 
