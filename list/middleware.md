@@ -368,6 +368,7 @@
 - [wemkit](https://github.com/coconutbird/wemkit) - Toolkit for working with Wwise WEM audio files.
 - [BNK-Tools](https://github.com/JSleim/bnk-tools) - Command-line utility for Wwise `.bnk` soundbanks: lists audio IDs, extracts one or all `.wem` files, replaces single or multiple `.wem` files from a JSON map (optional big-endian), and includes an event parser mapping events and containers to audio file IDs.
 - [BNKTool](https://github.com/JohnnYoru/BNKTool) - Extracts Wwise `.bnk` soundbanks to `.wem` files and repacks modified `.wem` files back into the banks, with double-click and command-line tools.
+- [MiConvert WEM converter](https://miconvert.com/en/wem-to-mp3) - Web page that decodes extracted `.wem` files with vgmstream and returns MP3, WAV, OGG or FLAC; closed source, free up to 50 MB per file.
 ### Platform SDKs & Hardware
 #### XNA
 
