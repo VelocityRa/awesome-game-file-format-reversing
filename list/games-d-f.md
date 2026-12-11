@@ -36,10 +36,17 @@
 #### Darkstone
 
 - [darkstone](https://github.com/Game3DEE/darkstone) - WebGL (three.js) reimplementation of Darkstone that loads the original `.mtf` archive and ships Kaitai Struct definitions for its formats (MDL, O3D, ANB, SKA, MBR, CDF, MLV, BRM, SND, item and monster class data, language files) plus a parser for its SPT scripts.
+- [darkstone-tools](https://github.com/Game3DEE/darkstone-tools) - Node.js command-line tools for Darkstone, with an `mtf` tool to list, extract and create `.MTF` archives (no compression support when recreating).
 
 #### Acid Wizard Studio (Darkwood)
 
 - [darkwood-editor](https://github.com/deans-bradley/darkwood-editor) - C# editor for Darkwood `dat.sav` save files, including player states.
+
+#### Data Frog SF2000
+
+- [ZFBTool](https://github.com/Dteyn/ZFBTool) - Creates `.zfb` files for the Data Frog SF2000 handheld by pairing custom thumbnail images with game ROMs, for single files or whole folders.
+- [SF2000_BGM_Tool](https://github.com/Dteyn/SF2000_BGM_Tool) - Kerokero, a background music creator for the SF2000 family that turns MP3/WAV clips into the console's `pagefile.sys` menu music format.
+- [SF2000_Battery_Level_Patcher](https://github.com/Dteyn/SF2000_Battery_Level_Patcher) - Python script that patches the SF2000 `bisrv.asd` firmware battery level values and recalculates its CRC32.
 
 #### Dave Mirra Freestyle BMX
 
@@ -65,6 +72,11 @@
 #### Behaviour Interactive (Dead by Daylight)
 
 - [DBDAudioRenamer](https://github.com/Neinndall/DBDAudioRenamer) (taken down; [mirror](https://github.com/AndnixSH/DBDAudioRenamer), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FNeinndall%2FDBDAudioRenamer)) - Extracts Dead by Daylight's Wwise audio files from its UE4 assets and renames them based on the game's XML sound bank definitions. See also the same author's [DBDTools](https://github.com/Neinndall/DBDTools) (taken down), a more general asset extraction/renaming rewrite.
+
+#### Dead Cells
+
+- [alivecells](https://github.com/N3rdL0rd/alivecells) - Dead Cells modding toolkit: PAKTool expands and repacks `res/*.pak` archives (including post-v35 stamp-verified PAKs), savetool verifies, extracts, repacks, edits and converts save files (`user_0.dat`), AtlasTool unpacks and repacks `.atlas` sprite atlases, a `.mo` translation (de)crypter for the mobile builds, and Blender scripts for animation tracks.
+- [hxbit.py](https://github.com/N3rdL0rd/hxbit.py) - Python reimplementation of Haxe's hxbit serializer for reading and editing serialised Haxe class data such as Dead Cells save files, with a GUI that inspects schemas and objects and saves edits (falls back to lossless raw payload when typed parsing fails). See also [crashlink](engines.md#hashlink-haxe) for the game's HashLink bytecode.
 
 #### Dead or Alive 2
 
@@ -93,6 +105,10 @@
 
 - [DPRecomp](https://github.com/LittleBitUA/DPRecomp) - Deadly Premonition native PC port via static recompilation of the Xbox 360 binary.
 
+#### Deadpool
+
+- [deadpool-extractor](https://github.com/KaikoClanworth1/deadpool-extractor) - Extractor and Blender 4.4+ importer for Deadpool (2013, High Moon Studios): parses the game's `.xxx` packages (renamed LZO-compressed UE3 `.upk`) and imports static meshes, BSP geometry and textures.
+
 #### Death Stranding
 
 - [DeathStrandingSaveDataResigner](https://github.com/mi5hmash/DeathStrandingSaveDataResigner) - Console tool that decrypts, encrypts and re-signs Death Stranding (PC) SaveData files with your own UserID.
@@ -100,6 +116,7 @@
 #### Deep Black
 
 - [Deep_Black_Unpacker](https://github.com/DenGameRU/Deep_Black_Unpacker) - Delphi tool unpacking the `GameGuiSceneSet.pack` resource archives (`UWFPVF01` header) of the PC game Deep Black (2011).
+- [Deep-Black_Packer](https://github.com/DenGameRU/Deep-Black_Packer) - Delphi tool that rebuilds a folder of extracted assets into Deep Black's `.pack` archive format (`GameGuiSceneSet.pack`); the repacking counterpart to Deep_Black_Unpacker.
 
 #### Deep Red
 
@@ -116,6 +133,7 @@
 - [fmt_kapow](https://github.com/ExIfDev/fmt_kapow) - Total Overdose viewer/unpacker plugin for Noesis.
 - [TOD_tools](https://github.com/Michael0ne/TOD_tools) - Reverse-engineered Kapow engine and game code for Total Overdose (PC), buildable as a `dinput8.dll` plugin or replacement EXE. Includes `restools`, a viewer/extractor for `.main` asset block files, and bundles `naztozip` for converting the game's NAZ archives to ZIP.
 - [tod-asset-explorer](https://github.com/MikeTheSavage/tod-asset-explorer) - Python extractor for Total Overdose's `blocks.naz` archive that writes models, character animations and textures to GLB and DDS, with a web 3D viewer.
+- [tod-mod-studio](https://github.com/MikeTheSavage/tod-mod-studio) - Level and data editor and mod manager for Total Overdose (2005): reads the installed game, shows levels in 3D with their real meshes and textures, edits gameplay objects and game values, and writes `.todmod`/`.todcollection`/`.todpiece` mods the unmodified game loads.
 
 #### Delphine Software
 
@@ -249,6 +267,18 @@
 
 - [DisneyInfinityTools](https://github.com/Kokonotcu/DisneyInfinityTools) - C++ toolkit and format reference for Disney Infinity that translates 1.0 playsets (`.oct` scene graphs, `.mer` Meridian graphs, materials and shaders, DataMap/CHD game database) to run in 3.0 (PC Gold Edition), plus localisation and save format tools.
 
+##### 101 Dalmatians: Escape from DeVil Manor
+
+- [devil-manor-research](https://github.com/HerbFargus/devil-manor-research) - Research notes and Python tools for DreamForge's 1997 DOS adventure: `.USR` resource archive reader/dumper, scene renderer, action-script disassembler, DFIA animation (Chronomaster DFA) chunk scanner, DOS/4GW LE flattener and an InstallShield 3 extractor.
+
+##### Nightmare Ned
+
+- [nightmare-ned-research](https://github.com/HerbFargus/nightmare-ned-research) - Research notes and Python tools for Creative Capers/Disney Interactive's 1997 Nightmare Ned: NAF (RIFF `NNAF`) archive reader and dumper, resource checksums, InstallShield 3 `.z` extractor and Ghidra scripts.
+
+##### Jungle Games & Topsy Turvy Games (7th Level)
+
+- [seventh-level-research](https://github.com/HerbFargus/seventh-level-research) - Research notes and Python tools for 7th Level's Runtime Player 1.2 (Timon & Pumbaa's Jungle Games, The Hunchback of Notre Dame: Topsy Turvy Games): `.BIN` ("7L") resource library reader, script disassembler, sprite format notes and an NE executable reader.
+
 #### Dispel
 
 - [extractor](https://github.com/dimspell/extractor) - Rust modding toolkit for the DISPEL RPG with a CLI, an Iced GUI with 46 editors and a hex editor; reads and writes `.db`, `.ini` and `.ref` data, `.map` maps, `.spr` sprites and `.snf` audio, with a mod packaging pipeline.
@@ -348,6 +378,7 @@
 - [PVF-Ai-Agent-Workbench](https://github.com/Qswhisper/PVF-Ai-Agent-Workbench) - Toolkit for inspecting and editing Dungeon Fighter Online's Script.pvf archive format, combining a native extraction/repacking backend with scripted analysis, diffing, and dependency-checking utilities, driven through an AI-agent front-end (Claude Code, Codex, etc).
 - [PVFTools](https://github.com/flwmxd/DNF-Porting) - Library for unpacking Dungeon Fighter Online's PVF and NPK archive files, developed alongside a DNF client-porting effort built on the Maple engine.
 - [ScriptPVF](https://github.com/mechpaul/ScriptPVF) - C command-line tool for Dungeon Fighter Online's Script.pvf: unpacks it, decrypts it to a new PVF, and builds a cache to diff script changes between patches.
+- [DFOToolBox](https://github.com/LHCGreg/DFOToolBox) - C# library for reading Dungeon Fighter Online `.NPK` image archives with a GUI viewer (DFO Toolbox) and `npk2gif` for animated GIFs.
 
 #### Dungeon Master
 
@@ -356,6 +387,7 @@
 #### NetDevil (Dungeon Runners)
 
 - [dravex](https://github.com/atom0s/dravex) - Dungeon Runners Asset Viewer and Extractor.
+- [Dungeon-Runners-Unpacker](https://github.com/barncastle/Dungeon-Runners-Unpacker) - Asset extractor for NCSOFT's Dungeon Runners that unpacks the `game.pkg`/`game.pki` archive pair.
 
 #### Hitbox Team (Dustforce)
 
@@ -370,6 +402,7 @@
 - [Tribes 1.40 LoDFix plugin](https://www.moddb.com/games/tribes/downloads/tribes-140-lodfix-plugin) - Plugin that fixes a known level of detail (LOD) issue with certain weapons in Tribes. Affects users with field of view (FOV) higher than default. Place LoDFix.dll in plugins folder. Created by Groove (v1.40).
 - [DAT-Tool](https://github.com/Source2Spy/DAT-Tool) - Python CLI (`CDFSManager.py`) for Tribes: Aerial Assault (PS2) `.dat` CDFS archives: list, unpack, pack, and verify, based on Inevitable Entertainment's original C++ implementation.
 - [tribes-aa-pc](https://github.com/Source2Spy/tribes-aa-pc) - Unofficial source code release of Tribes: Aerial Assault / PS2 Tribes 2 (2002), aimed at getting it building on modern systems.
+- [T1VolumesFor7z](https://github.com/shadoh420/T1VolumesFor7z) - 7-Zip plugin (Windows and Linux) that opens, extracts, creates and modifies Starsiege: Tribes and Starsiege `.vol` archives (Store, RLE and LZH; optional RLE on write), and opens ZIP-based `.vol` and Tribes 2 `.vl2` files.
 
 ##### Earthsiege
 
@@ -393,6 +426,7 @@
   - Tools: `EastwardLib` (.NET library for reading/writing GArchives and assets), `AtlasExtractor` (extracts images from atlas files), `Hmg2Image`/`Image2Hmg` (converts between `.hmg` and standard image formats).
   - See also [eastward.js](https://github.com/VriskaSerket51/eastward.js), a JavaScript port of the packer.
 - [EastwardLib](https://github.com/VriskaSerket51/EastwardLib) - Library for reading Eastward's original asset/data formats.
+- [eastward_tools](https://github.com/hiirotsuki/eastward_tools) - Small C unpacker for Eastward `.g` archives (header `0x376a`, zstd-compressed entries).
 - [EastwardMSpriteParser](https://github.com/VriskaSerket51/EastwardMSpriteParser) - Reads Eastward .msprite files with their texture and exports the sprites as animated PNG (or GIF) with an optional size multiplier.
 - [eastward-savefile-viewer](https://github.com/VriskaSerket51/eastward-savefile-viewer) - Browser-based viewer that decodes Eastward save files (.pack_save and .info) to JSON.
 - [EastwardLocaleExtractor](https://github.com/VriskaSerket51/EastwardLocaleExtractor) - Command-line tool that extracts Eastward `.locale_pack` files to JSON and compiles JSON back into locale packs.
@@ -400,6 +434,11 @@
 #### Echo VR
 
 - [evrFileTools](https://github.com/EchoTools/evrFileTools) - Go toolkit for Echo VR package and manifest files: extract and build packages, analyse and diff manifests, compute symbol hashes and convert DDS/PNG textures.
+- [EchoVR-Texture-Editor](https://github.com/EchoTools/EchoVR-Texture-Editor) - Editor for replacing, decompressing and compressing Echo VR textures (all ~12,000 in the game data), built on evrFileTools for the package and manifest formats; supports PC and Quest standalone data.
+- [cosmetic-editor](https://github.com/EchoTools/cosmetic-editor) - Go/Fyne app for editing Echo VR cosmetics (tints, emotes, emissives, banners, tags, medals and their metadata) that repacks the changes into the game's package files; runs on Windows and on the Quest itself.
+- [echo-symbols](https://github.com/Dualgame/echo-symbols) - Recovered names for about 221k of the 64-bit CSymbol64 hashes used by Echo VR, Lone Echo and Lone Echo II (PC and Quest), with a confidence tier per name and the game that ships it.
+- [evr-mesh-importer](https://github.com/Dualgame/evr-mesh-importer) - Blender add-on that imports raw GPU mesh binaries extracted from Echo VR (instanced prop meshes CIMR and map geometry CGML).
+- [NRAD_ENGINE_EVR_MESH_RECONSTRUCTION](https://github.com/Dualgame/NRAD_ENGINE_EVR_MESH_RECONSTRUCTION) - Research prototype that reads unpacked RAD/NRadEngine `Primary/` metadata and `GPU/` buffer files, joins the known placement resources and exports Echo VR map geometry as Wavefront OBJ.
 
 #### Ecstatica
 
@@ -416,6 +455,7 @@
 #### Eden: World Builder
 
 - [EdenToMC](https://github.com/hagg3/EdenToMC) - In-browser converter from Eden: World Builder `.eden` worlds to Minecraft Java 1.12+ worlds (experimental).
+- [VuencEdit](https://github.com/hagg3/VuencEdit) - Rust/Tauri world editor for Eden: World Builder and Eden: Community Edition `.eden` world files, successor to Eden World Manipulator and Vuenctools, with support for the latest world formats (signs, new block types).
 
 #### Edge of Reality
 
@@ -455,6 +495,9 @@
 - [Dragon UnPACKer (Battlefield 2)](https://www.moddb.com/games/battlefield-2/downloads/dragon-unpacker) - Tool for viewing and extracting files from game archive formats (e.g., Quake 2 PAK files). Includes HyperRipper for scanning files for known formats.
   - Formats: MP3, OGG, WAV, AVI, TGA, BMP.
 - [bf1943-tool-suite](https://github.com/mathewsbinny/bf1943-tool-suite) - Python tools for Battlefield 1943 (Xbox 360 XBLA): FbRB bundle lister/extractor/replacer, binary `.dbx` partition viewer/editor, APT menu-movie reader/disassembler/rewriter, read-only STFS package reader, level base/spawn maps and Havok navigation builders; adapted from the author's BFBC2 tool suite, with a few tools still reading BFBC2 data only.
+- [FBOneTools](https://github.com/AnirohDev/FBOneTools) - Frostbite 1 tool collection with the BFBC2 Toolkit (Bad Company, Bad Company 2, 1943 mod tool): edits `.fbrb` archives and `.dbx` files, previews/exports `.itexture`, `.binkmemory`, `.terrainheightfield` and console textures, and ports console terrain/water files to PC; also a BFBC2 Mod Loader.
+- [bfbc2-tool-suite](https://github.com/mathewsbinny/bfbc2-tool-suite) - Pure-Rust modding suite for Battlefield: Bad Company 2: wgpu map editor, DBX inspector, FbRB/DBX/APT/shader/model/Granny CLI tools, NavKit navmesh builder and Xbox 360 asset converters.
+- [xenolith](https://github.com/mathewsbinny/xenolith) - Pure-Rust Xbox 360 to PC porting toolkit decoding STFS, XISO, XEX2, XMA2 audio, Xenos textures/shaders, Havok and Granny 2, with Frostbite 1/1.5 adapters and port pipelines for BFBC1, BF1943 and BFBC2 Onslaught.
 
 ###### Star Wars: Battlefront
 
@@ -476,7 +519,19 @@
 - [ZeroLocalizationTool](https://github.com/Gametoast/ZeroLocalizationTool) - Extracts and edits localization strings from Star Wars: Battlefront's packed data files.
 - [SWBF2-ODF](https://github.com/Gametoast/SWBF2-ODF) - VS Code extension providing IntelliSense/syntax support for Star Wars: Battlefront II's ODF (Object Definition Format) files.
 - [MeshViewer_OpenGL](https://github.com/Gametoast/MeshViewer_OpenGL) - OpenGL viewer for Star Wars: Battlefront II's native .msh mesh assets.
+- [OpenMunge](https://github.com/jdrempel/openmunge) - Cross-platform, multithreaded Python reimplementation of the Star Wars: Battlefront II (2005) munge toolchain, aiming at output identical to the original mod tools.
+- [LVLTool](https://github.com/BAD-AL/LVLTool) - Takes apart and edits the `.lvl` files of Star Wars: Battlefront (2004) and Battlefront II (2005): extracts the munged scripts, textures and models and replaces items with ones of any size.
+- [lvl-repack](https://github.com/PrismaticFlower/lvl-repack) - Repacks Star Wars: Battlefront (2004) and Battlefront II (2005) `.lvl` files to shrink them (potentially to under half the size) by restructuring the PC texture chunks.
+- [WorldEdit](https://github.com/PrismaticFlower/WorldEdit) - Functional but incomplete C++ world editor for Star Wars: Battlefront II (2005) levels.
 - [XSIZETools](https://github.com/Schlechtwetterfront/xsizetools) - Softimage addon for importing and exporting Star Wars: Battlefront I and II (ZeroEngine) `.msh` 3D files, covering geometry, materials with ZeroEngine-specific flags, animations, collisions and simulated cloth.
+- [swbf-unmunge](https://github.com/PrismaticFlower/swbf-unmunge) - C++ command-line tool that converts "munged" Star Wars Battlefront (2004) and Battlefront II (2005) files (`.lvl` contents) back into the source formats the modtools understand; selectable game version and output version.
+- [SWBF-msh-Blender-IO](https://github.com/PrismaticFlower/SWBF-msh-Blender-IO) - Blender add-on for importing and exporting the SWBF toolchain `.msh` model format, with a reference manual for export errors.
+- [model-edit](https://github.com/PrismaticFlower/model-edit) - C# tool that edits the LOD detail information (eg. triangle counts) stored separately in Star Wars Battlefront and Battlefront II `.model` files; built to slot into the munge process.
+- [ze_filetypes](https://github.com/Schlechtwetterfront/ze_filetypes) - Documentation of Zero Engine's proprietary file formats (Star Wars: Battlefront I/II and The Clone Wars), published as web pages on the `gh-pages` branch.
+- [ter22](https://github.com/Schlechtwetterfront/ter22) - Python command-line parser for Zero Engine terrain files (`.ter` in the Battlefront series, `.xxw` in Star Wars: The Clone Wars).
+- [mshsuite](https://github.com/Schlechtwetterfront/mshsuite) - Legacy Python 2/PySide editor for Zero Engine `.msh` model files.
+- [swbf2-player-model-toolkit](https://github.com/milehighguy-dev/swbf2-player-model-toolkit) - Standalone Windows app (with a legacy Blender workflow) that converts humanoid characters from Galaxy of Heroes, Jedi Academy, Bounty Hunter and KOTOR I/II (FBX, GLM, BIN, MDL) into Star Wars: Battlefront II (2005) player models, writing MSH directly and validating against BF2_ModTools.
+- [WonderBlocks](https://github.com/milehighguy-dev/WonderBlocks) - Browser/Electron 3D scene and object builder for Star Wars: Battlefront II (2005) that exports OBJ and SWBF2 Mod Tools source assets and scene placements for WorldEdit.
 - [Creation Master 26](https://github.com/nazrul0202/FC-26-Database-Editor) - Windows database and asset editor for EA SPORTS FC 26 career mode, with a C++ bridge into the Frostbite engine.
   - Edits players, teams, leagues, kits, formations, and compdata, saving validated changes back into the installed game.
   - Formats: Frostbite CAS/TOC asset containers (transactional saves with rollback), RES/Ebx search, legacy DDS/PNG texture import, NewWave audio bank metadata.
@@ -646,14 +701,18 @@ See also: [RenderWare](middleware.md#renderware).
 - [SSX-Terrain-Editor](https://github.com/Linkz64/SSX-Terrain-Editor) - Godot-based editor for modding SSX terrain bezier surfaces, companion to the SSX Collection Multitool (currently SSX Tricky only).
 - [SSX-Library](https://github.com/GlitcherOG/SSX-Library) - C#/.NET library for extracting, creating, and modifying SSX game files, serving as a framework for GUI/CLI modding tools.
 - [Icesaw-SSX-Level-Editor-Plugin](https://github.com/IceSawTeam/Icesaw-SSX-Level-Editor-Plugin) - Unity plugin for editing SSX levels exported by the SSX Collection Multitool (instances, triggers, effects).
+- [Ice-Saw-2](https://github.com/IceSawTeam/Ice-Saw-2) - C# level editor for SSX Tricky, SSX 3 and the original SSX, with editors for levels (instances, patches, splines, paths, materials), models and logic, built on the SSX-Library.
 - [SSX-Level-Viewer](https://github.com/GlitcherOG/SSX-Level-Viewer) - Unity-based viewer for SSX levels.
 - [bxtools](https://github.com/Linkz64/bxtools) - Blender plugin for modding SSX games, currently focused on SSX Tricky level editing for the SSX Collection Multitool's JSON project format.
 - [SSX-Research](https://github.com/Linkz64/SSX-Research) - Documentation of SSX data structures (models, textures, audio, and more).
 - [SSXTools](https://github.com/SSXModding/SSXTools) - C++ libraries with a Qt GUI and CLI for SSX (2000), SSX Tricky and SSX 3; reads SSH (SHPS) shape files and converts their images, handling RefPack-compressed shapes.
 - [bigfile](https://github.com/SSXModding/bigfile) - C++20 library for reading EA .BIG archives (BIGF 32-bit and C0FB 24-bit variants) and decompressing EA RefPack data, with bigextract and biginfo example programs.
+- [refpack-rs](https://github.com/actioninja/refpack-rs) - Rust crate for compressing and decompressing RefPack (QFS), the compression used by many EA games from the 1990s to late 2000s.
 - [Ltg-Regenerator](https://github.com/SSXModding/Ltg-Regenerator) - C# tool that regenerates SSX Tricky level LTG files from an existing PBD file and LTG file.
 - [SSX-ElfLdr](https://github.com/SSXModding/SSX-ElfLdr) - Mod loader for the SSX games on PS2.
 - [threeui](https://github.com/SSXModding/threeui) - C++ library and editor for SSX 3 `.lui` UI files, with ImHex patterns and a UI project format description.
+- [ssx3-ui-research](https://github.com/modeco80/ssx3-ui-research) - Research on SSX 3 .LUI UI files, with ImHex patterns, name hash and screen dump tools and an SDL-based UI player.
+- [streaming_shape_tools](https://github.com/modeco80/streaming_shape_tools) - Rust tools for SSX Tricky's .SSS streaming shape format, with an extractor and an ImHex pattern.
 
 ##### Fountain of Dreams
 
@@ -667,6 +726,7 @@ See also: [RenderWare](middleware.md#renderware).
 - [medal_of_honor_psx](https://github.com/SoapyMan/medal_of_honor_psx) - Reverse engineering of Medal of Honor (PSX) file formats.
 - [mohaa-model-map-viewer](https://github.com/searingwolfe/mohaa-model-map-viewer) - Browser-based viewer for Medal of Honor: Allied Assault that loads `.pk3` archives and displays `.skd`/`.skb` skeletal models with `.shader`-resolved textures, `.skc`/`.tik` animation playback and `.tik`/FX particle effects, with Wavefront `.obj` export.
 - [Medal-of-Honor-Frontline---VIV-Archiv](https://github.com/StenApp/Medal-of-Honor-Frontline---VIV-Archiv) - Reversed file formats and Python tools for Medal of Honor: Frontline (PS2 and Xbox): VIV archive viewer/extractor and a batch audio extractor converting sounds and music to WAV.
+- [moh-tool-suite](https://github.com/mathewsbinny/moh-tool-suite) - Python tools for Medal of Honor (2010) modding: 3D level inspector and reader/differ/rebuilder for the game's DBX, FBRB, terrain and water formats, plus AI navigation data tools.
 
 ##### Seven Cities of Gold
 
@@ -706,6 +766,14 @@ See also: [RenderWare](middleware.md#renderware).
 ##### EA SPORTS FC & FIFA Career Mode
 
 - [eafc-db-kit](https://github.com/ViniMacacari/eafc-db-kit) - TypeScript library reading and writing FIFA databases with external XML descriptors, plus EA SPORTS FC squad files, Career Mode saves and databases as JSON-compatible objects.
+
+##### Skate
+
+- [skate_big.py](https://github.com/FrankHUN88453/Skate-BIG-Tool-Python-Script) - Dependency-free Python unpacker, lister and repacker for EA Skate `EB` `.big` archives (v3, big-endian) with RefPack compression.
+
+#### Elemental Master
+
+- [ElementalMasterDecompressor](https://github.com/NetoRpg/ElementalMasterDecompressor) - C# decompressor for Elemental Master's compressed text, with notes on the header and compression block layout (README in Portuguese).
 
 #### Elona
 
@@ -903,7 +971,15 @@ See also: [RenderWare](middleware.md#renderware).
 
 - [bpy_fallen_princess_knight_save_editor](https://github.com/coreynguyen/bpy_fallen_princess_knight_save_editor) - Save editor for Fallen Princess Knight (Steam).
 
+#### Farever
+
+- [farever-pipeline](https://github.com/Kattoor/farever-pipeline) - Pipeline that extracts the four Farever PAK files into one asset tree, converts textures, dumps data and icons, and exports prefab and HMD models to GLB.
+
 #### Fatshark
+
+##### Warhammer 40,000: Darktide
+
+- [Darktide-.unit-Mesh-Extractor](https://github.com/FrankHUN88453/Darktide-.unit-Mesh-Extractor) - Single-file Python tool extracting weapon and attachment meshes from Darktide (Stingray, unit version 115) `.unit` files, including streamed LODs, to Wavefront `.obj`.
 
 ##### Warhammer: End Times - Vermintide
 
@@ -915,6 +991,8 @@ See also: [RenderWare](middleware.md#renderware).
 - [Felt](https://github.com/Krzyhau/Felt) - Work-in-progress trixel-art editor for FEZ modding, supporting FEZTS and FEZAO file bundle creation and modification.
 - [FEZEditor](https://github.com/FEZModding/FEZEditor) - Cross-platform modding tool for FEZ game assets, supporting level editing, art objects, trile sets, world maps, skies, localization, and save file management.
 - [fezpak](https://github.com/panzi/fezpak) - Python tool to list, pack, unpack and FUSE-mount FEZ `.pak` archives.
+- [fez-unpack](https://github.com/fesh0r/fez-unpack) - FEZ `.pak` file extractor.
+- [xnb_parse](https://github.com/fesh0r/xnb_parse) - Python parser for XNA `.xnb` and XACT files with a FEZ asset extractor and viewer; its companion [xnb_decomp](https://github.com/fesh0r/xnb_decomp) is a standalone XNB decompressor.
 
 #### fg-games
 
@@ -937,6 +1015,10 @@ See also: [RenderWare](middleware.md#renderware).
 #### NPC Studio (Fields of Mistria)
 
 - [vaultc](https://github.com/NPC-Studio/vaultc) - Tool for unpacking and repacking Fields of Mistria .sav save files, enabling save data manipulation and format reverse-engineering.
+
+#### Find My Own Way
+
+- [bfsxtract](https://github.com/modeco80/bfsxtract) - C++20 extractor for the BFS (binary file system) used in the PS2 demo "Find My Own Way" (reads FISHES.ELF).
 
 #### Fire Chief
 
@@ -1013,6 +1095,7 @@ See also: [RenderWare](middleware.md#renderware).
 - [FlatOut2_BlenderMaterialFixer](https://github.com/ZackWilde27/FlatOut2_BlenderMaterialFixer) - Blender add-on and script for FlatOut 2 tracks imported into Blender: converts DDS textures to PNG, relinks materials to them, connects alpha for materials with `alpha` in the name, and switches track geometry to its second UV map.
 - [bfs2pack](https://github.com/synopia/bfs2pack) - Packer/unpacker for FlatOut 2's .bfs2 archive format.
 - [flatout-blender-tools](https://github.com/ravenDS/flatout-blender-tools) - Blender import/export for FlatOut 1/2/Ultimate Carnage model, track, and audio formats (.bgm/.w32/.bsa/trackai.bin/.cdb2) across PC/PS2/Xbox/PSP.
+- [flatout4-save-editor](https://github.com/elliotttate/flatout4-save-editor) - WinUI 3 profile save editor for FlatOut 4 and FlatOut VR, reading save layouts V82 to V96 and writing V95.
 
 #### Gala Lab (Flyff)
 
@@ -1066,6 +1149,7 @@ See also: [RenderWare](middleware.md#renderware).
 - [FLNotepad.2.0.Net](https://github.com/ArchKaine/FLNotepad.2.0.Net) - Text/RTF editor for Freelancer save games and shiparch.ini entries, with FLMM 1.4 integration.
 - [FLAtlas Savegame Editor](https://github.com/flathack/FLAtlas---Save-Game-Editor) - Windows editor for Freelancer singleplayer `.fl` save games (credits, rank, ship loadout, cargo, reputation, visited systems), reading data from the selected vanilla or modded install; preserves encrypted `FLS1` saves and unknown rows when saving.
 - [Starlancer-OSS](https://github.com/LordBlacksun/Starlancer-OSS) - Open-source reverse-engineering tools and documentation for Starlancer (2000), including the Starlancer Studio desktop app (Python); ships no game assets.
+- [unreal-lancer](https://github.com/CheeseonToast/unreal-lancer) - Scripts that convert your own copy of Freelancer (models, textures, sounds, star systems and cutscenes) into Unreal Engine 5 assets.
 
 #### Incentive Software (Freescape)
 
@@ -1095,8 +1179,16 @@ See also: [RenderWare](middleware.md#renderware).
 *Demon's Souls, Dark Souls, Bloodborne, Sekiro, Elden Ring.*
 - [save-format-tools](https://github.com/joollyen/save-format-tools) - Standard-library Python tools: inspector and editor for Elden Ring's BND4 `.sl2` save container with per-slot MD5 checksum repair, and a UTF-16-safe graphics config editor.
 - [er-save-manager](https://github.com/Hapfel1/er-save-manager) - Save editor, backup manager and corruption fixer for Elden Ring, also supporting Dark Souls Remastered, Dark Souls II: Scholar of the First Sin, Dark Souls III and Nightreign saves.
+- [ER-Save-Editor](https://github.com/ClayAmore/ER-Save-Editor) - Rust save editor for Elden Ring that parses the PC save container and character slots, with item, grace, boss and event flag databases.
+- [ER-Save-Lib](https://github.com/ClayAmore/ER-Save-Lib) - Rust library for reading and writing Elden Ring save files, compatible with PC `.sl2` saves and PlayStation Save Wizard exports; developed alongside the newer ER-Save-Editor.
+- [ER-Character-Importer](https://github.com/ClayAmore/ER-Character-Importer) - Tauri/Rust tool for importing characters between Elden Ring save files, compatible with PC and PlayStation Save Wizard exports.
+- [erdb](https://github.com/EldenRingDatabase/erdb) - Python CLI and package that parses an Elden Ring installation (native or modded) and compiles item params and assets into display-friendly JSON, with a mini-framework for reading the game's param files.
 - [yonder](https://github.com/ndahn/yonder) - Editor for Wwise soundbanks of Elden Ring and Nightreign, built on rewwise for unpacking/repacking and vgmstream for `.wem` conversion.
 - [DarkSoulsTextureStudio](https://github.com/dash512/DarkSoulsTextureStudio) - GUI to preview, export, replace and add icon and UI textures in FromSoftware games (Demon's Souls, Dark Souls 1-3, Bloodborne, Sekiro, Armored Core VI, Elden Ring and Nightreign).
+- [elden-ring-save-parser-lib](https://github.com/Hapfel1/elden-ring-save-parser-lib) - Python library for parsing, reading and modifying Elden Ring save files (`ER0000.sl2`): character slots, stats, inventory and equipment, corruption detection and fixing, checksum recalculation.
+- [HkbEditor](https://github.com/ndahn/HkbEditor) - Python GUI editor for Havok behavior graphs (state machines, transitions and animation/event wiring) used by Elden Ring, Nightreign and Sekiro, with a documentation site.
+- [fxr_extractor](https://github.com/ndahn/fxr_extractor) - Python tool that extracts `.dds` textures from FromSoftware `.ffxbnd.dcx` binders (via WitchyBND) and converts them to lossy image formats with optional downscaling, for building FXR texture previews.
+- [aet_collector](https://github.com/ndahn/aet_collector) - Drag-and-drop tool that collects the AET textures referenced by Elden Ring/Nightreign `.matbin` materials into one folder, locating the game folder through a soulstruct config.
 
 ##### Documentation & Wikis
 
@@ -1125,6 +1217,9 @@ See also: [RenderWare](middleware.md#renderware).
 - [souls-formats-c](https://github.com/soarqin/souls-formats-c) - Pre-alpha pure C port of SoulsFormatsNEXT for reading and writing FromSoftware formats (including DCX_KRAK compression via the game's own Oodle DLLs, Windows x86_64 only), targeting Sekiro, Elden Ring, Elden Ring Nightreign, and Armored Core VI.
 - [fromsoft-formats](https://github.com/Kalmarv/fromsoft-formats) - Rust library that reads and writes Sekiro and Elden Ring data files.
   - Formats: BHD5/BDT, DCX, BND4, FLVER, TPF, MTD/MATBIN, MSB, GPARAM, EMEVD, FXR, PARAM (including `regulation.bin`), FMG, TAE, Elden Ring PC saves.
+- [Ferrisouls](https://github.com/dash512/Ferrisouls) - Rust library for reading and writing FromSoftware formats, a port of SoulsFormatsNEXT: BND3/BND4, BXF3/BXF4, BHD5, DCX (with Oodle decompression), DRB, EMEVD and EMELD, plus regulation decryption and work-in-progress console texture deswizzling.
+- [FMG-Editor](https://github.com/dash512/FMG-Editor) - Python tool for editing FMG text containers; a lighter alternative to Smithbox.
+- [EldenRingSaveTemplate](https://github.com/ClayAmore/EldenRingSaveTemplate) - 010 Editor templates for Elden Ring save files, with PC, PlayStation and Xbox variants and a checksum script.
 
 ##### Archives, Unpackers & Encryption
 
@@ -1150,6 +1245,8 @@ See also: [RenderWare](middleware.md#renderware).
 - [EldenSave](https://github.com/WhoamiRAGE/EldenSave) - Elden Ring save editor for PC ER0000.sl2 files, usable from the CLI or as a Python library. Edits stats, runes, and inventory without requiring Cheat Engine.
 - [EldenRing-Save-Manager](https://github.com/Ariescyn/EldenRing-Save-Manager) - GUI save editor for Elden Ring PC ER0000.sl2 files with a built-in hex-edit mode, item/stat editing, and checksum recalculation.
 - [SL2Bonfire](https://github.com/mi5hmash/SL2Bonfire) - Unpacks, repacks, and re-signs SL2 save-data containers across multiple FromSoftware games, unlike the Elden Ring-specific save editors above.
+- [fs_texture_dumper](https://github.com/dash512/fs_texture_dumper) - Rust CLI that finds TPF binders in a directory, extracts their DDS textures and converts them to a chosen format (eg. TGA), optionally cropping atlases into sprites using the matching layouts, so menu GFX files can be edited in JPEXS.
+- [DCX-Fixer](https://github.com/dash512/DCX-Fixer) - Rust tool that repairs corrupted DCX files so Smithbox no longer crashes on them.
 
 ##### Models, Animation & FLVER
 
@@ -1157,6 +1254,7 @@ See also: [RenderWare](middleware.md#renderware).
 - [TAE Importer/Exporter for Elden Ring](https://github.com/FWang1221/TAE-Importer-Exporter-For-Elden-Ring) - Tool for importing/exporting TAE (Time Act Editor) animation files for Elden Ring.
 - [FBX2FLVER-MTDFIX](https://github.com/infernoplus/FBX2FLVER-MTDFIX) - Tool to import FBX models into Dark Souls 1 flver format with MTD fixing.
 - [FLVER_Editor](https://github.com/asasasasasbc/FLVER_Editor) - Multifunctional editor to edit and view FromSoftware game's FLVER files (Sekiro, Dark Souls, Bloodborne, etc.).
+- [FLVER Editor 2.0](https://github.com/Pear0533/FLVER_Editor) - Rewrite of the FLVER Editor for modifying FLVER models of the mainline FromSoftware games, built on SoulsFormatsNEXT with an FBX importer.
 - [blender-flver](https://github.com/elizagamedev/blender-flver) - Blender addon for importing/exporting FLVER models from FromSoftware games. Supports Dark Souls, Dark Souls: Remastered, Bloodborne, and Sekiro.
 - [FromSoftware-Blender-Importer](https://github.com/FelixBenter/FromSoftware-Blender-Importer) - Blender importer for FromSoftware FLVER formats. Supports Dark Souls 1, 2, 3, and Sekiro: Shadows Die Twice (characters, partsbnds, and maps for DS1/DS3).
 - [soulstruct-blender](https://github.com/Grimrukh/soulstruct-blender) - Blender plugin for soulstruct.
@@ -1182,6 +1280,7 @@ See also: [RenderWare](middleware.md#renderware).
   - [FlverInfoDump](https://github.com/WarpZephyr/FlverInfoDump) - Dumps basic information (without indices or vertices) from MDL4, SMD4, FLVER0 and FLVER2 models to a text file beside the model.
 - [FlverFlow](https://github.com/WarpZephyr/FlverFlow) - Work-in-progress FLVER model importer and exporter with a GUI; its documented workflow targets Armored Core: For Answer models (material.bnd plus model and texture BNDs).
 - [Timspect](https://github.com/WarpZephyr/Timspect) - Unpacks and repacks PlayStation TIM2 textures (to PNG plus an XML of texture properties) and includes a TIM texture viewer, focused on FromSoftware TIM2 files.
+- [Flver-Importer](https://github.com/ClayAmore/Flver-Importer) - Work-in-progress Python Blender add-on for importing FLVER models (including the Sekiro-era FLVER2 layout), with its own DCX, BND4 and TPF/DDS readers.
 
 ##### Maps & Level Editors
 
@@ -1191,6 +1290,8 @@ See also: [RenderWare](middleware.md#renderware).
 - [noclip.website (DarkSouls)](https://github.com/magcius/noclip.website/tree/main/src/DarkSouls) - In-browser Dark Souls map viewer.
 - [noclip.website (Dark Souls collision)](https://github.com/magcius/noclip.website/tree/main/src/DarkSoulsCollisionData) - Separate in-browser viewer for Dark Souls' collision geometry, rendering the hit meshes independently of the visual map data.
 - [MapBuddy](https://github.com/vawser/MapBuddy) - Batch map-edit tool for Elden Ring MSB files: assigns unique entity and entity group IDs to assets, enemies and players, duplicates enemies with filters, and exports map MSB data as CSV. Built on SoulsFormats.
+- [FromSoftMapConverter](https://github.com/Pear0533/FromSoftMapConverter) - C# utility that converts Dark Souls III and Elden Ring map pieces (MSB entries with their FLVER models from BND archives) to OBJ, extracting Dark Souls III map textures from TPF.
+- [NavMeshStudio](https://github.com/Pear0533/NavMeshStudio) - Viewer and editor for navigation meshes and collisions of Dark Souls III and Elden Ring maps (Elden Ring viewing only so far), built on DSMapStudio code.
 
 ##### Scripting, FX, Params & Runtime Modding
 
@@ -1214,6 +1315,9 @@ See also: [RenderWare](middleware.md#renderware).
 - [nightreign-map-extract](https://github.com/focusmade/nightreign-map-extract) - Self-contained Rust CLI that extracts and stitches world map tiles from Elden Ring: Nightreign game archives.
 - [param_field_mapper](https://github.com/tremwil/param_field_mapper) - Reverse engineering utility for Armored Core 6 that uses vectored exception handling to monitor accesses to param memory and generate typed XML paramdefs.
 - [ParamStructGenerator](https://github.com/tremwil/ParamStructGenerator) - Generates C/C++ structs from XML paramdefs and a regulation file; the regulation parsing is hardcoded for Elden Ring.
+- [ERExporter](https://github.com/EldenRingDatabase/ERExporter) - SoulsFormats-based command-line tool that decrypts Elden Ring `regulation.bin` into its `.param` files and unpacks them to Yapped-style CSV using paramdefs, with drag-and-drop usage like Yabber.
+- [RustParamStructs](https://github.com/ClayAmore/RustParamStructs) - C# tool that generates Rust structs from FromSoftware param definition XMLs (Paramdex Elden Ring defs).
+- [GParamStudio](https://github.com/Pear0533/GParamStudio) - Editor for Elden Ring `.gparam` map lighting files, built on SoulsFormats.
 
 ##### Armored Core
 
@@ -1284,3 +1388,4 @@ See also: [RenderWare](middleware.md#renderware).
 - [WSAE](https://github.com/RooMan-GBM/WSAE) - Linux command-line extractor for World's Scariest Police Chases, reading the game disc's police.toc/police.img archive pair.
 - [dob2bmp](https://github.com/RooMan-GBM/dob2bmp) - Extracts textures from World's Scariest Police Chases' .DOB files to BMP.
 - [tex2bmp](https://github.com/RooMan-GBM/tex2bmp) - Converts World's Scariest Police Chases' tex.bin texture files to BMP.
+- [FuturamaLib](https://github.com/barncastle/FuturamaLib) - C# library for the PS2 and Xbox Futurama (2003) game formats: `.fnt` font maps and `.img` archives (including their directory-first variant), with a FileExtractor wrapper.

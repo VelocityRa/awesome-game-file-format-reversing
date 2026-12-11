@@ -44,6 +44,7 @@
 
 - [GalTTT](https://github.com/gdkchan/GalTTT) - TIM (de)compressor for Galerians.
 - [galsdk](https://github.com/descawed/galsdk) - Python editor and utilities for the PS1 game Galerians (1999).
+- [GaleriansTools](https://github.com/marco-calautti/GaleriansTools) - C# toolset for (dis)assembling and (de)compressing the archive files of Galerians for the PlayStation.
 
 #### Game Freak
 
@@ -336,10 +337,19 @@
 - [GenZ-Save-File-Editor](https://github.com/GrimChan/GenZ-Save-File-Editor) - Save file editor for Generation Zero, reading and writing the game's original save data format.
 - [deca](https://github.com/kk49/deca) - Python tool for exploring, extracting and modding Avalanche APEX engine files, mainly Generation Zero and theHunter: Call of the Wild.
 - [apex-resource-index](https://github.com/EonZeNx/apex-resource-index) - Resource index for Avalanche Studio Group games and Apex Engine files: tools, formats and information.
+- [apex-tools-launcher](https://github.com/EonZeNx/apex-tools-launcher) - C# CLI and GUI (.NET 9) for extracting and repacking Avalanche Studios Apex Engine files, with a per-format status table: inline containers, RTPC (v1, v3), AAF, SARC (v2, v3), TOC, ADF v4 and TAB/ARC archives.
+  - Earlier version: [apex-tools](https://github.com/EonZeNx/apex-tools), the C# library for extracting and repacking Avalanche Studios game files that the launcher grew out of.
+- [jc-model-renderer](https://github.com/aaronkirkham/jc-model-renderer) - C++ application for modding Avalanche Engine games (Just Cause series, Generation Zero, Mad Max): views models and supports the common Avalanche file formats from 2015 on, with in-app editing and repacking.
+- [ava-format-lib](https://github.com/aaronkirkham/ava-format-lib) - C++ library that parses Avalanche Studios' proprietary data formats from raw buffers; Just Cause 3 and 4 are the best tested.
+- [ApexToolset](https://github.com/PredatorCZ/ApexToolset) - C++ tools for Apex Engine games: ddscConvert converts between AVTX textures (Just Cause 3/4, Generation Zero, theHunter) and DDS, and R2SmallArchive extracts RAGE 2 `.bl`/`.ee`/`.nl`/`.fl` archives.
+- [ApexMax](https://github.com/PredatorCZ/ApexMax) - Apex Engine model importer plugin for 3ds Max (2012-2020).
+- [Gibbed.JustCause3](https://github.com/gibbed/Gibbed.JustCause3) - Rick Gibbed's Just Cause 3 tools: archive Unpack/SmallPack/SmallUnpack/Uncompress, plus converters for ADF, property, texture, item, task and upgrade data.
+- [rust-jc2-tools](https://github.com/ferrobrew/rust-jc2-tools) - Rust workspace for Just Cause 2 content: `jc2_file_formats` and `jc2_hashing` crates, a stream archive tool, glTF converter, property container and terrain tools, plus Bevy and Godot integration crates.
 
 ##### Mad Max
 
 - [MadMax_Savegame_Editor_Project](https://github.com/Rick-Thompson/MadMax_Savegame_Editor_Project) - Reverse-engineering and save editor project for Mad Max (2015), documenting the save container format (XOR keying, header layout, integrity checksums) and the game's economy/roster tables.
+- [rust-mm-tools](https://github.com/ferrobrew/rust-mm-tools) - Rust tools for Mad Max (2015) content: a file format crate with Kaitai descriptions, hashing, and ADF, effect and XLS converters.
 
 #### Genius Sonority
 
@@ -351,6 +361,7 @@
 - [tdmextractor](https://github.com/NerduMiner/tdmextractor) - Archive extractor and repacker for "The Denpa Men" series (TDM1/TDM2/TDM3/TDMF archives). Can replace the usage of the existing quickbms script for The Denpa Men 3.
 - [Blender HAL DAT Model Addon](https://github.com/StarsMmd/Blender-Addon-Gamecube-Models) - Blender addon for importing and exporting HAL Laboratory's GameCube .dat model format, primarily for Pokemon Colosseum and XD: Gale of Darkness, with compatibility for Super Smash Bros. Melee, Kirby Air Ride, Chibi-Robo!, and Killer7.
 - [CipherSnagemEditor](https://github.com/AdamWentworth/CipherSnagemEditor) - Cross-platform .NET/Avalonia remake of the legacy Colosseum Tool and GoD Tool editors for Pokemon Colosseum and Pokemon XD: Gale of Darkness.
+- [Pokemon-Colosseum-Model-Viewer](https://github.com/KaikoClanworth1/Pokemon-Colosseum-Model-Viewer) - Windows C++ viewer for Pokémon Colosseum (GameCube): browses `.fsys` archives, renders battle, NPC and map models with textures and animations, and exports them to binary FBX with skeleton and animations.
 
 #### Genki
 
@@ -370,6 +381,7 @@
 
 - [GFLMotionConverter](https://github.com/SuomiKP31/GFLMotionConverter) - Converts Girls' Frontline Live2D motion/physics data (extracted from Unity asset bundles via UABE) into standard Live2D Cubism motion3/physics3 files.
 - [GFLFC-decryption-toolkit](https://github.com/LeonNagant/GFLFC-decryption-toolkit) - Scripts and format notes for Girls' Frontline: Fire Control: unpacks the split APKs, decrypts XOR-obfuscated UnityFS AssetBundles, parses the `SubpackageBundleInfo.fb` FlatBuffers manifest, downloads CDN subpackages and exports meshes, textures, materials and animations with UnityPy.
+- [gfl-stc](https://github.com/awaken1ng/gfl-stc) - Rust parser that converts the `.stc` data tables of Girls' Frontline (mobile) to CSV, documenting the binary layout (typed column rows with a jump table) and the `stc_data.dat` update archive.
 
 ##### Girls' Frontline 2: Exilium
 
@@ -410,10 +422,22 @@
 #### Pipeworks Software (Godzilla)
 
 - [GZ-Model-Editor](https://github.com/Digitzaki/GZ-Model-Editor) - Godzilla Blender Converter: exports Pipeworks Godzilla models (Wii/PS2 `*_Shapes.BDG`, GameCube `.CMG`) to FBX, imports edited FBX back into copied BDG/CMG files and extracts textures.
+- [GZBuildr](https://github.com/Digitzaki/GZBuildr) - Python GUI bundle manager that views, extracts and rebuilds Pipeworks bundle files (handling file sizes for you).
+  - Formats: `.BDG` (GameCube/Wii), `.CMG`, `.CMP`/`.CLP`/`.BDP` (PS2), `.CLF`/`.BDL` (Xbox), `.BSF`, `.CCG`.
+  - Games: Godzilla: Destroy All Monsters Melee, Godzilla Unleashed (Wii/PS2), Save the Earth.
+- [GZ-Sound-Manager](https://github.com/Digitzaki/GZ-Sound-Manager) - Python tool that extracts and manages Nintendo DSP audio inside `.uber`/`.sdir` containers and their `.samp` files from Godzilla Unleashed (Wii).
 
 #### RNGeusEX Games (Goodbye Eternity)
 
 - [EXTRActor](https://github.com/Nyarstot/EXTRActor) - Extractor for the YVANetusEX `.extra` archive format used by the visual novel Goodbye Eternity.
+
+#### Graffiti Kingdom
+
+- [rakugaki2](https://github.com/Nisto/rakugaki2) - Python extraction tools for Rakugaki Oukoku 2 (Graffiti Kingdom): an ARC archive extractor and a VFS extractor.
+
+#### IMC Games (Granado Espada)
+
+- [IESparser](https://github.com/Lectem/IESparser) - C++ parser for Granado Espada `.ies` table files, working on a single file or a folder.
 
 #### Cygames (Granblue Fantasy Relink)
 
@@ -435,6 +459,9 @@
 
 - [priconner-bgm](https://github.com/micktu/priconner-bgm) - Extracts music/BGM from the PC version of Princess Connect Re:Dive.
 - [priconne-asset-extractor](https://github.com/lskyset/priconne-asset-extractor) - Downloads, extracts, and converts assets from Princess Connect Re:Dive.
+- [Priconne-Extraction-Tools-Portable](https://github.com/IZH318/Priconne-Extraction-Tools-Portable) - Portable Python GUI toolkit for Princess Connect! Re:Dive client files: restores manifest file names from `manifest.db` hashes, converts `.unity3d` bundles (textures, sprites, meshes to OBJ/MTL, audio, shaders, fonts, animations, MonoBehaviour/TextAsset story data) with an asset browser, converts `.usm` to `.mp4` and `.awb` to `.wav`, and views story data.
+- [Priconne_cysp_To_skel](https://github.com/IZH318/Priconne_cysp_To_skel) - Python tools for converting Princess Connect! Re:Dive `.cysp` animation files to Spine `.skel`, with a CSV header finder for character/boss IDs.
+  - See also [Sprite_Atlas_Extractor](https://github.com/IZH318/Sprite_Atlas_Extractor) for splitting a sprite atlas (PNG + JSON metadata) into individual sprites.
 - [redive_master_db_diff](https://github.com/esterTion/redive_master_db_diff) - Tracks and diffs Princess Connect Re:Dive's master database and asset manifests between TruthVersion updates.
 - [pcr-hash-table-rename](https://github.com/peterli110/pcr-hash-table-rename) - Go tool that renames Princess Connect Re:Dive's hashed master database table names back to their original readable names, using an older human-readable database as reference.
 
@@ -607,6 +634,7 @@
 
 - [deppth](https://github.com/quaerus/deppth) - Python CLI and library to decompress, extract, and pack the package files of Transistor, Pyre, and Hades, including sprite sheets (LZF for Transistor/Pyre, LZ4 for Hades).
 - [CG3H](https://github.com/Enderclem0/CG3H) - Extracts, edits and repacks Hades II 3D models and textures (mesh edits, new meshes, bone weights in Blender, textures, animation curves) into non-destructive Hell2Modding packages.
+- [BastionMod](https://github.com/Lyrositor/BastionMod) - Python/C++ tool for Supergiant Games' Bastion (Linux/Mac `Content` folder layout, not the Windows one) that extracts audio (music and narration) and graphics (tilesets, character animations) from the game data, with a compile mode for inserting edits back.
 
 #### Haggard Games
 
@@ -666,6 +694,7 @@
 - [ssbu-arc-extract](https://github.com/FIX94/ssbu-arc-extract) - Extracts and injects files from Super Smash Bros. Ultimate's data.arc.
 - [BrawlLib](https://github.com/libertyernie/brawltools) - Library for reading/writing file formats from Super Smash Bros. Brawl and other Wii games.
 - [BrawlCrate](https://github.com/soopercool101/BrawlCrate) - BrawlBox fork (BrawlCrateLib) aiming to ease modding of Super Smash Bros. Brawl; the README credits BrawlBox and BrawlLib to Kryal, BlackJax96, and libertyernie.
+  - Plugins: [BrawlCratePlugins](https://github.com/markymawk/BrawlCratePlugins) (BrawlAPI scripts for BRRES/PAC work such as battle portrait and stock icon export, MenuRule CLR0 copying and texture sorting) and the older [BrawlInstallerPlugins](https://github.com/squidgy617/BrawlInstallerPlugins) (installs and extracts BrawlEX characters, costumes, stages and music; superseded by BrawlInstaller).
 - [BrawlBuilder](https://github.com/mogzol/BrawlBuilder) - GUI tool for building modded Super Smash Bros. Brawl ISOs, with support for custom SFX .sawnd files and alternate stages.
 - [Smash-Forge](https://github.com/jam1garner/Smash-Forge) - Open source editor for Super Smash Bros. 4 file formats.
 - [smash3ds-tools](https://github.com/yellows8/smash3ds-tools) - `smash3ds_replaytool.c`, a tool for Super Smash Bros. for 3DS replays stored in extdata, mainly for updating their checksum.
@@ -681,6 +710,8 @@
 - [ArcExplorer](https://github.com/ScanMountGoat/ArcExplorer) - File browser and extractor for Super Smash Bros. Ultimate's data.arc file. Supports Windows, macOS, and Linux with network connection support.
 - [ssbh_data_py](https://github.com/ScanMountGoat/ssbh_data_py) - Python bindings to the ssbh_data Rust library for reading/writing Super Smash Bros. Ultimate's SSBH model, skeleton, animation, and material formats.
 - [ssbh_editor](https://github.com/ScanMountGoat/ssbh_editor) - Application for viewing, editing, and validating Super Smash Bros. Ultimate models, built on the ssbh_wgpu rendering library.
+- [ssbh_wgpu](https://github.com/ScanMountGoat/ssbh_wgpu) - Rust WGPU renderer for Super Smash Bros. Ultimate models, animations and Nutexb textures (`ssbh_wgpu`, `nutexb_wgpu`, plus viewer apps), the rendering library behind ssbh_editor.
+- [wifisafe_anim_splicer](https://github.com/ssbucarlos/wifisafe_anim_splicer) - Rust CLI that splices a modified Super Smash Bros. Ultimate `.nuanmb` animation with the vanilla one so hitbox-bone transform data stays byte-identical ("wifi-safe"), with batch mode.
 - [ultimate_tex](https://github.com/ScanMountGoat/ultimate_tex) - Texture conversion tool for Super Smash Bros. Ultimate's Nutexb texture format.
 - [Smush-Material-Research](https://github.com/ScanMountGoat/Smush-Material-Research) - Research and documentation of Super Smash Bros. Ultimate's material and rendering data (MATL/shader parameters).
 - [Smush-LUT](https://github.com/ScanMountGoat/Smush-LUT) - Tool for creating color-grading 3D LUTs compatible with Super Smash Bros. Ultimate's post-processing format.
@@ -723,6 +754,8 @@
 - [EffectLibrary](https://github.com/KillzXGaming/EffectLibrary) - Library for loading and saving Super Smash Bros. Ultimate's `.eff` particle-effect files, based on research from ultimate-research's eff_lib.
 - [Ultimate-Smasher](https://github.com/Ret-HZ/Ultimate-Smasher) - Save editor for Super Smash Bros. Ultimate, written in Python.
 - [tlst-conv](https://github.com/Sammi-Husky/tlst-conv) - Converts Super Smash Bros. Brawl Track List (`.tlst`) files to and from JSON.
+- [reltools](https://github.com/Sammi-Husky/reltools) - Disassembles and re-assembles Nintendo Relocatable Module (`.rel`) files as used by Super Smash Bros. Brawl, built on BrawlLib.
+- [PSAextractor](https://github.com/djpvstv/PSAextractor) - C++ command-line tool that reads Super Smash Bros. Brawl fighter `.pac` files and lists and decodes PSA subactions, events, subroutines and sound-effect usage as human-readable text; injection is planned.
 
 ##### BoxBoy!
 
@@ -807,6 +840,9 @@
 - [HDATextTool](https://github.com/gdkchan/HDATextTool) - HDA (un)packer and text editing tool for Harvest Moon: Save the Homeland.
 - [hmfomt](https://github.com/not-alons/hmfomt) - Disassembly/decompilation of Harvest Moon: Friends of Mineral Town (Game Boy Advance). See also [StanHash's fork](https://github.com/StanHash/fomt), a parallel decompilation effort for the same game, and [mary](https://github.com/StanHash/mary), an event script compiler for Harvest Moon: (More) Friends of Mineral Town.
 - [HDA-Archiver](https://github.com/DarthKrayt333/HDA-Archiver) - Windows GUI to open, create, modify and repack `.HDA` archives of Harvest Moon: Save the Homeland (PS2), with the game's Smart LZO compression and file type detection.
+- [HMSTHModdingApp](https://github.com/DarthKrayt333/HMSTHModdingApp) - C# Windows GUI suite for Harvest Moon: Save the Homeland (PS2) that opens, edits and rebuilds the game archives, replaces textures and 3D models, converts VAG audio to PSF2 `.BD`/`.HD`/`.SQ` soundbanks, edits dialogue text and repairs or patches PS2 ISOs; based on gdkchan's HDATextTool research.
+- [HMSTHModdingTool](https://github.com/DarthKrayt333/HMSTHModdingTool) - Updated and expanded continuation of HDATextTool: HDA (un)packer for Harvest Moon: Save the Homeland with RDTB/GDTB/SRDB handling, OBJ to GLB conversion and read-only `verify` validation of the formats.
+- [lzsd](https://github.com/Nisto/lzsd) - C LZS decompressors for various Natsume games: Gundam Battle Assault 2 and Gear Fighter Dendoh (PS1), Gintama (Wii), Kaizoku Sentai Gokaiger and Kamen Rider Battle (DS) and Omega Five (XBLA).
 
 ##### Telefang
 
@@ -850,6 +886,7 @@
 - [HeavyModManager](https://github.com/igorseabra4/HeavyModManager) - Mod manager for GameCube and Wii games (Scooby-Doo, Spongebob, Incredibles).
 - [HiHoTool](https://github.com/igorseabra4/HiHoTool) - Tool and library for working with `.HO` archive files in Heavy Iron Studios games (Ratatouille, WALL-E, Up, SpongeBob's Truth or Square, Family Guy).
 - [HipHopTool](https://github.com/igorseabra4/HipHopTool) - Tool and library for working with `HIP/HOP` archive files in Heavy Iron Studios games (Scooby-Doo, SpongeBob BB, Incredibles).
+- [Unhipper](https://github.com/Jellonator/Unhipper) - Rust command-line tool for extracting and packing Heavy Iron `HIP/HOP` archives (SpongeBob SquarePants: Battle for Bikini Bottom).
 - [IndustrialParkHans](https://github.com/igorseabra4/IndustrialParkHans) - Save file editor for Heavy Iron Studios games (Scooby-Doo, SpongeBob BB, Incredibles) on GameCube, PS2, and Xbox.
 - [IndustrialPark](https://github.com/igorseabra4/IndustrialPark) - Viewer and editor for SpongeBob SquarePants: Battle for Bikini Bottom and Scooby-Doo games.
 - [io_scene_bfbb_anm](https://github.com/Psycrow101/io_scene_bfbb_anm) - Blender add-on for importing and exporting SpongeBob SquarePants: Battle for Bikini Bottom (and other Heavy Iron Studios games) animation (.anm) files.
@@ -865,6 +902,8 @@
 - [incredibles](https://github.com/seilc/incredibles) - Decompilation project for The Incredibles (GameCube).
 - [sb2tools](https://github.com/seilc/sb2tools) - Converts the XOR-encrypted dialogue/script files (`.sb2`, `.sb3`, `.sbt`) of SpongeBob SquarePants: Employee of the Month, Battle for Bikini Bottom, and The Movie to and from plain text.
 - [HIP2Json](https://github.com/AidenFliss/HIP2Json) - C# library and CLI that extracts `.HIP`/`.HOP` archives to JSON files, lets you edit them and reimports/repacks the changes.
+- [HoExtractor](https://github.com/barncastle/HoExtractor) - GUI archive browser/extractor (with `HoLib` library) for Heavy Iron `.HO` archives.
+  - Games: Family Guy: Back to the Multiverse, Up, SpongeBob's Truth or Square, WALL-E, Ratatouille.
 
 #### Arrowhead Game Studios (Helldivers 2)
 
@@ -882,6 +921,7 @@
 - [hd2-audio-modder](https://github.com/RaidingForPants/hd2-audio-modder) - Audio and text modder for Helldivers 2 that edits Wwise audio and text data in the game's archives, with vgmstream preview.
 - [HD2_PM_ParticleModder](https://github.com/USKUMMEL/HD2_PM_ParticleModder) - Windows editor for Helldivers 2 `.particle` files and Slim archive resources: edits colour, opacity and intensity data, inspects linked textures and writes mod patches.
 - [helldivers](https://github.com/Zekfad/helldivers) - ImHex patterns for the Bitsquid (Stingray) package, exploded-package and save formats of Helldivers, with package utilities.
+- [hd2-particle-modder](https://github.com/RaidingForPants/hd2-particle-modder) - Python tool for changing Helldivers 2 particle effects/systems, with an ImHex pattern for the particle format.
 
 #### Flagship Studios (Hellgate: London)
 
@@ -1096,6 +1136,7 @@
 ##### Clock Tower
 
 - [ctpsx](https://github.com/Gemini-REbirth/ctpsx) - Decompilation project for Clock Tower: The First Fear, reverse engineering the PC version's virtual machine, map/entity data, and sprite handling while using PlayStation assets for higher fidelity.
+- [clock_tower_vm](https://github.com/lab313ru/clock_tower_vm) - Disassembler/decompiler for Clock Tower's virtual machine (ADC Object File scripts) for Ghidra and IDA Pro, with a Python parser and PC and PlayStation listings.
 
 #### Human Head Studios
 
@@ -1112,6 +1153,11 @@
 ##### Super Mario World (Unlicensed Famicom Port)
 
 - [SMW-NES-Disassembly](https://github.com/palaceswitcher/SMW-NES-Disassembly) - Work-in-progress disassembly of Hummer Team's unlicensed Famicom/NES port of Super Mario World, with a companion Python script that extracts the game's assets from the ROM.
+
+#### Humongous Entertainment
+
+- [openyaga](https://github.com/HerbFargus/openyaga) - Tools and a reimplementation of the Yaga engine behind Humongous Entertainment's last adventure games (Pajama Sam 4, Putt-Putt: Pep's Birthday Surprise, Backyard Sports 2004). Extracts every sprite to PNG sheets/animations plus audio, XML and video, with an engine API reference.
+- [heerip](https://github.com/suppertails66/heerip) - C++ extractor for graphics and sound data from Humongous Entertainment games, tested on the common releases of nearly every title they made.
 
 #### Hungry Ghosts
 
@@ -1145,6 +1191,7 @@
 - [brapack](https://github.com/RikuKH3/brapack) - Unpacker/repacker for the `*.bra` archive format used in Compile Heart games.
 - [neptools](https://github.com/u3shit/neptools) - Modding toolkit for Hyperdimension Neptunia Re;Birth 1-3 and Megadimension Neptunia VII, with rudimentary support for Hyperdevotion Noire: Goddess Black Heart. Includes a `.cl3`/`.gstr`/`.gbin`/`.bin` text/data extractor and importer, plus a runtime loader that applies edited files without repacking the game's `.pac` archives.
 - [fff-adf-datamining](https://github.com/wareya/fff-adf-datamining) - Incomplete datamining tools for Fairy Fencer F Advent Dark Force (partially compatible with other Compile Heart games): `ism2.cpp` converts `col_ground.ism2` map collision, entities and treasure locations to a Wavefront `.obj`, and `gbin.cpp` dumps `dbDungeon`/`dbTreasure`/`dbItems` `.gbin` tables to TSV.
+- [DeathEndReQuest2_Tools](https://github.com/IndacoSub/DeathEndReQuest2_Tools) - Python scripts for Death end re;Quest 2 that extract `.dat` archives, export the text of `.CL3` files to JSON for editing or translation, and rebuild the `.CL3` and `.dat` files, driving neptools' stcm-editor and the extract/replace `.dat` tools.
 
 #### Hypergryph
 
@@ -1153,7 +1200,7 @@
 - [Ark-Unpacker](https://github.com/isHarryh/Ark-Unpacker) - Batch unpacker for Arknights' AssetBundle (AB) game resources.
 - [AK-Buddy](https://github.com/bungaku-moe/AK-Buddy) - Desktop companion app rendering Arknights operator character assets extracted from the game.
 - [Ark-Pets](https://github.com/isHarryh/Ark-Pets) - Desktop pet app rendering Arknights operator character models (base/dorm skins, dynamic portraits) extracted from the game.
-- [Ark-Studio](https://github.com/isHarryh/Ark-Studio) - Integrated asset management studio for browsing, extracting, and converting Arknights game resources.
+- [UniLoom](https://github.com/isHarryh/UniLoom) - Integrated asset management studio for browsing, extracting, and converting Arknights game resources.
 
 ##### Arknights: Endfield
 
@@ -1170,3 +1217,4 @@
 
 - [Hydex](https://github.com/Kazyyk/Hydex) - Reverse-engineered API documentation for Hytale modders.
 - [hytale-internals](https://github.com/Br3nnabee/hytale-internals) - Decompilation of Hytale's client, aimed at building a future modding API.
+- [hytale-unpack](https://github.com/patodois/hytale-unpack) - Rust reader for Hytale's `Assets.zip` from your own install: `.blockymodel` models, `.blockyanim` animations and prefabs to glTF, plus the JSON entity, item and block definitions that link them.

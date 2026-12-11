@@ -1,4 +1,8 @@
 ### P
+#### Pac-Man World 2
+
+- [pmw2-utils](https://github.com/Isaac-Lozano/pmw2-utils) - Rust libraries and tools for Pac-Man World 2 files: readers for the game's NXF and SF formats with print tools and converters to COLLADA (`nxf2collada`, `sf2collada`).
+
 #### 画皮世界 (Painted Skin World)
 
 - [HP.EPK.Tool](https://github.com/Ekey/HP.EPK.Tool) - Tool for extracting EPK archives from the mobile game 画皮世界 (Painted Skin World).
@@ -20,6 +24,10 @@
 
 - [PanzerFront-ModTools](https://github.com/derplayer/PanzerFront-ModTools) - Experimental modding tools for Panzer Front (PS1, Dreamcast), covering model and texture formats.
 - [PanzerFront-DC-Translation-Source](https://github.com/derplayer/PanzerFront-DC-Translation-Source) - Source files for an English fan translation patch of Panzer Front (Dreamcast).
+
+#### Papers, Please
+
+- [Papers-Please-Save-Decryptor](https://github.com/RealDarkCraft/Papers-Please-Save-Decryptor) - Python script that decrypts Papers, Please `.sav` save files.
 
 #### Paradigm Entertainment
 
@@ -114,6 +122,13 @@
 
 - [catzng](https://github.com/sp00nznet/catzng) - C++17 reimplementation of PF Magic's Catz, Dogz and Oddballz (1995-1996) pet engine that reads the original game data files and renders the ball-and-stick creatures.
   - Formats: LNZ breed definitions, BHD/BDT animation index and frame data, SCP behavior scripts (research), CAT save files, NE resource DLLs, WAV/WVV audio, playscene backgrounds; documented in `docs/TECHNICAL.md`.
+- [petz-file-formats](https://github.com/thenickdude/petz-file-formats) - Documentation of the reverse-engineered Petz, Dogz, Catz and Babyz file formats, with live in-browser examples.
+- [petz-scp-reader](https://github.com/J-Sanderson/petz-scp-reader) - Node.js reader that translates .scp behavior scripts from the Petz games into human-readable text.
+- [petz-petfile-reader](https://github.com/J-Sanderson/petz-petfile-reader) - Node.js parser that dumps Petz 3/4 first-generation `.pet` files into human-readable text, built on Reflet's pet file breakdown.
+- [PetzFlmExtractor](https://github.com/mnemoli/PetzFlmExtractor) - C# extractor for Petz .flh files, built on a Kaitai Struct format description.
+- [PetzMatrixReader](https://github.com/mnemoli/PetzMatrixReader) - Kotlin reader for the association matrix in Petz .pet files, generated from a Kaitai Struct description.
+- [PetzThumbnails](https://github.com/mnemoli/PetzThumbnails) - Windows shell extension that shows thumbnails for Petz 2-4 .pet, .dog, .cat, .clo and .toy files.
+- [LnzLive](https://github.com/mnemoli/LnzLive) - Godot web app for editing and previewing Petz LNZ breed files in the browser, with LNZ, BHD and BDT parsers.
 
 #### Phenomic
 
@@ -179,6 +194,7 @@
 - [IDDTool](https://github.com/gdkchan/IDDTool) - Editor for Bayonetta *.idd texture files.
 - [MESTool](https://github.com/gdkchan/MESTool) - Bayonetta text editing tool.
 - [Bayonetta-2-Advanced-Save-Editor](https://github.com/Lakifume/Bayonetta-2-Advanced-Save-Editor) - Python save editor for Bayonetta 2 giving access to unused story-mode features and game checkpoints.
+- [bayonetta_tools (delguoqing)](https://github.com/delguoqing/bayonetta_tools) - Early Python scripts for ripping Bayonetta 1 resources: DAT unpacking, WMB model parsing with a Blender importer, and MOT motion parsing, with XML-driven parser code generation.
 
 ##### Nier: Automata / Replicant
 
@@ -196,8 +212,11 @@
 - [NierPDK](https://github.com/REDxEYE/NierPDK) - Python development kit for working with NieR: Automata file formats.
 - [rein-kuro](https://github.com/190nm/rein-kuro) - Python tools for NieR Reincarnation that decrypt the game's `octocacheevai` asset cache and encrypted resource files (JP/EN and closed-beta builds) and export cache differences to JSON.
 - [NierDocs](https://github.com/ArthurHeitmann/NierDocs) - Collection of tools and documentation for modding Nier: Automata, including CPK and DAT/DTT file contents, map data and links to related tools.
+- [AutomataDatExplorer](https://github.com/EM4Volts/AutomataDatExplorer) - Python script (builds to an exe) that opens NieR: Automata `.dat`, `.dtt` and `.eff` containers as folders from Explorer and repacks them; built on DATrepacker and the nier2blender unpacker.
 - [Nier-Texture-Manager](https://github.com/Banz99/Nier-Texture-Manager) - C# tool to extract and repack textures of the PS3 and Xbox 360 releases of NieR, rearranging internal pointers.
 - [ImHex_NierAutomata](https://github.com/ZeroOne010101/ImHex_NierAutomata) - ImHex pattern file for deciphering NieR:Automata save files.
+- [nier2_tools](https://github.com/delguoqing/nier2_tools) - Python tools for NieR: Automata covering DAT unpacking, WMB model parsing (with a Blender submesh dump) and model replacement, WTA texture parsing and rebuilding, BXM parsing and MOT motion parsing.
+  - See also [fmt_def](https://github.com/delguoqing/fmt_def), the author's small meta-language for describing binary file formats, with a Qt hex viewer and NieR: Automata definitions.
 
 #### Panic (Playdate)
 
@@ -305,6 +324,7 @@
 #### Psygnosis
 - [teambuddies-level-editor](https://github.com/mattiadelfranco/teambuddies-level-editor) - Browser-based level editor and modding toolchain for Team Buddies (PSX, 2000), built from a reverse engineering of the game's data formats.
 - [colony-wars-extractor](https://github.com/AcidicVoid/colony-wars-extractor) - Asset extractor for Colony Wars (PS1, 1997): exports 3D models as textured GLB, textures as PNG and audio as WAV from the extracted CD1/CD2 files.
+- [psygnosis-templates](https://github.com/DASA-KAMOV/psygnosis-templates) - 010 Editor `.bt` templates for Psygnosis game data files (G-Police saves and the PSY_ BMP, FEB, MOT, PAL, RDA/RDI/RDR/RDT/RDX, RIFF, SFXSTR, SKL, TEX and VAG formats); rough and partly incomplete, used to research the formats behind owl and Hangar.
 
 ##### Lemmings
 
@@ -321,6 +341,10 @@
 ##### G-Police
 
 - [owl](https://github.com/DASA-KAMOV/owl) - Rust viewer, extractor and editor for Psygnosis game data: G-Police saved games (`.SAV`) and resource data tables (`.RDT`) on PC and PSX, with partial support for G-Police: Weapons of Justice, Tellurian Defense, Overboard!/Shipwreckers and Assault Rigs.
+
+#### Pulmonear 2
+
+- [pulmonear2-savefiles](https://github.com/luisparravicini/pulmonear2-savefiles) - JavaScript save file reader/writer for Pulmonear 2 with getters and setters for numbers, switches, name and future flag, plus a page that loads and re-saves a file.
 
 #### Pump It Up
 
@@ -358,6 +382,14 @@
 
 - [Quest64-Recomp](https://github.com/Rainchus/Quest64-Recomp) - Static recompilation of Quest 64 (N64) into a native executable.
 - [Quest64-Decomp](https://github.com/Rainchus/Quest64-Decomp) - Matching decompilation of Quest 64 (N64).
+
+#### Quintet
+
+- [quintet](https://github.com/Gemini-REbirth/quintet) - C++ decompressor (`quintdec`, LZ with bitstream decoding) for the compressed data of Quintet's Super Nintendo games.
+- [GaiaLabs](https://github.com/Azarem/GaiaLabs) - Illusion of Gaia (Gaia Gensouki) ROM hacking toolkit in .NET 8: asset extraction and editing, ROM rebuilding, decompressed loading and MSU-1 audio support.
+  - [gaia-core](https://github.com/Azarem/gaia-core) - TypeScript (Node and browser) ROM reading, writing and rebuilding library of the GaiaLabs platform, with a step-by-step guide for mapping other SNES ROMs.
+  - [gaia-mapper](https://github.com/Azarem/gaia-mapper) - Browser-based SNES tileset and tilemap editor for Illusion of Gaia and other Quintet-engine games.
+  - [gaia-spriter](https://github.com/Azarem/gaia-spriter) - Browser-based read-only sprite-set viewer for Illusion of Gaia: bundles, pointer-table sets, frames and parts with their GFX page tiles and palettes.
 
 #### ADvertainment Software (Quiver)
 
@@ -415,6 +447,7 @@
 - [GRF](https://github.com/arminherling/GRF) - C# library for loading Ragnarok Online GRF archive files.
 - [BrowEdit3](https://github.com/Borf/BrowEdit3) - Editor for Ragnarok Online's RSW (world), GND (ground/terrain), and GAT (altitude/collision) map files. Actively maintained successor to the older [browedit](https://github.com/Borf/browedit).
 - [GRFExtractor](https://github.com/Dizzzlectic/GRFExtractor) - Python CLI to inspect, list, extract, verify and repack Ragnarok Online GRF v2/v3 archives, covering stored/zlib entries, legacy DES and supported protected kRO entries.
+- [roBrowserLegacy-RemoteClient-Rust](https://github.com/Flux159/roBrowserLegacy-RemoteClient-Rust) - Single-binary Rust remote client for roBrowserLegacy that serves Ragnarok Online assets extracted from GRF archives on demand.
 
 #### Atari, Inc. (Raiders of the Lost Ark)
 
@@ -445,6 +478,7 @@
 #### Rain World
 
 - [rain-world-save-editor](https://github.com/rostok/rain-world-save-editor) - Python command-line tool that converts a Rain World save file to human-readable text and back, updating the checksum; intended for narrowing down the part of a save that crashes the game.
+- [rainworld-simple-mapper](https://github.com/rostok/rainworld-simple-mapper) - Python script rendering Rain World region geometry (solids, platforms, slopes) as SVG maps, with workshop mod overrides taking priority over vanilla files.
 
 #### Cygnus Studios (Raptor: Call of the Shadows)
 
@@ -472,6 +506,7 @@
 - [Banjo-Kazooie-Floor-Tool](https://github.com/oohnahleevay/Banjo-Kazooie-Floor-Tool) - Tool to modify floor collision properties in Banjo-Kazooie.
 - [Banjo-s-Backpack](https://github.com/RareExports/Banjo-s-Backpack) - Level editor for Banjo-Kazooie (map and object editing).
   - See also [io_scene_obj_rgba](https://github.com/RareExports/io_scene_obj_rgba), a Blender addon adding vertex color support to the OBJ importer for files exported by RareExports's tools above.
+- [BKSaveEditor](https://github.com/MaikelChan/BKSaveEditor) - Cross-platform save editor for Banjo-Kazooie covering Nintendo 64 saves and the Banjo Recompiled PC port, with slot copy and delete.
 - [Bottles_Glasses](https://github.com/RareExports/Bottles_Glasses) - Model and map renderer for Banjo-Kazooie and Banjo-Tooie.
 - [banjo-kazooie (decomp)](https://github.com/n64decomp/banjo-kazooie) - Matching decompilation of Banjo-Kazooie (N64).
 - [BanjoRecomp](https://github.com/BanjoRecomp/BanjoRecomp) - Banjo: Recompiled, a native PC port of Banjo-Kazooie (N64) made by statically recompiling the ROM with N64Recomp and rendering with RT64, with mod support.
@@ -507,6 +542,7 @@
 - [perfect_dark (PC port)](https://github.com/perfect-dark-pc-port/perfect_dark) - Decompilation-based PC port of Perfect Dark (N64), built on n64decomp/perfect_dark and reading original game assets.
 - [perfect_dark (N64 decomp)](https://github.com/n64decomp/perfect_dark) - Matching decompilation of Perfect Dark (N64) that the PC port above is built on (mirror of the canonical GitLab repo).
 - [pd_blendtools](https://github.com/rafccq/pd_blendtools) - Blender addon for editing Perfect Dark (N64) levels and models.
+- [PDSaveEditor](https://github.com/MaikelChan/PDSaveEditor) - Cross-platform Perfect Dark save editor for Nintendo 64 and PC saves that edits the whole save file, copies and deletes slots and converts saves between the two formats.
 
 ##### GoldenEye 007
 
@@ -568,6 +604,10 @@
 
 - [JeopardyNesTextTool](https://github.com/romhack/JeopardyNesTextTool) - Huffman compression tool and text editor for NES Jeopardy! 25th Anniversary Edition and its hacks.
 
+#### Raven Shield
+
+- [Ravenshield-audio-extractor](https://github.com/StenApp/Ravenshield-audio-extractor) - Python tool that extracts all audio from Tom Clancy's Rainbow Six 3: Raven Shield and its expansions, resolving UAX names where possible and decoding SS0 streams through vgmstream-cli.
+
 #### Raven Software
 
 ##### Shadowcaster
@@ -609,6 +649,10 @@
 
 - [RG.BIN.Tool](https://github.com/Ekey/RG.BIN.Tool) - Tool for extracting BIN archives from Ray Gigant.
 - [bra_tool](https://github.com/Chenx221/bra_tool) - Unpacker for Spirit Hunter: NG's `.bra` resource archives.
+
+#### Rayark
+
+- [RayarkMUGKit](https://github.com/jack980517/RayarkMUGKit) - Python scripts for Rayark MUG chart/data files for Cytus and Deemo: chart conversion (c2d/d2c), speed changers and cue text tools.
 
 #### Rebel Act
 
@@ -737,6 +781,10 @@
 
 - [ResonanceTools](https://github.com/formagGinoo/ResonanceTools) - Parses and extracts the custom archive formats used by Resonance Solstice, GAMEDUCHY's real-time trading RPG published by Ujoy Games.
 
+#### Return to Shironagasu Island
+
+- [ReturnToShironagasuIsland_Tools](https://github.com/IndacoSub/ReturnToShironagasuIsland_Tools) - Python tools for the KiriKiri-based Return to Shironagasu Island: batch extraction and rebuild of `locale_en.xp3` and a GUI editor for translating its `.tjs` files.
+
 #### Amnesty Design (Reunion)
 
 - [reunion-save-editor](https://github.com/francis-chiew/reunion-save-editor) - Save game editor for Reunion (1994, DOS), documenting the byte-offset layout of the 41,670-byte `SPIDYSAV.N` save file format (credits, minerals, invention research status, unit stockpiles).
@@ -744,6 +792,8 @@
 #### Revenant
 
 - [Revenant Asset Studio](https://github.com/chrisdev1187/Revenant-Asset-Studio) - Asset browser, viewer and exporter for Revenant (1999): `.i2d` sprites, stitched automaps, character sheets, equipment, spells, WAV/MP3/OGG audio and SMK cinematics.
+- [Revenant (IgorZyktin)](https://github.com/IgorZyktin/Revenant) - Python scripts that stitch the automap `.bmp` tiles from unpacked `.rvm` modules into full maps and convert `.i2d` images to PNG (single frame) or GIF (animated).
+- [RevenantRE](https://github.com/depy/RevenantRE) - Go program that reverse-engineers Revenant's (1998) 2D graphics file formats and displays the game's `.dat` files, using your own copy of the game.
 
 #### BLUEPOCH (Reverse: 1999)
 
@@ -783,6 +833,8 @@
 - [awesome-league](https://github.com/LeagueToolkit/awesome-league) - Curated list of League of Legends modding and reverse-engineering tools and libraries.
 - [trueshot-spec](https://github.com/dacevedo12/trueshot-spec) - Wire protocol specification documenting how a server must communicate with a League of Legends client to connect, load a match, and play, versioned per client build.
 - [ROFL-X](https://github.com/Toastaspiring/ROFL-X) - Rust parser for League of Legends `.rofl` replay files with a written packet catalog, extending Mowokuma/ROFL so patch-to-patch format regressions are detectable.
+- [rman](https://github.com/moonshadow565/rman) - CLI tools for League of Legends manifest (RMAN) and bundle files: check bundles for errors and extract chunks.
+- [lmdb-hashes](https://github.com/RitoShark/lmdb-hashes) - Automated builder packing CommunityDragon's WAD path (xxhash64) and BIN name (FNV1a) hash tables into LMDB databases for League of Legends file path lookups, published as zstd-compressed releases.
 
 ###### WAD Archive & Property File Tools
 
@@ -819,6 +871,11 @@
 - [Ripple](https://github.com/LeagueToolkit/Ripple) - Map editor for League of Legends.
 - [TexSharp](https://github.com/Neinndall/TexSharp) - .NET library for decoding Riot Games `.tex` and DDS textures (BC1-BC7, BGRA8) directly to PNG, with mipmap support and encrypted-TEX detection.
 - [Ritoddstex](https://github.com/Morilli/Ritoddstex) - Converter between DDS and League of Legends `.tex` texture files.
+- [Aventurine](https://github.com/RitoShark/Aventurine-League-Tools) - Blender 4.0+ add-on for importing, editing and exporting League of Legends SKN models, SKL skeletons and animations with their textures.
+- [RitoShark-Maya](https://github.com/RitoShark/RitoShark-Maya) - Maya plugin importing and exporting League of Legends `.skn`, `.skl`, `.anm`, `.scb`, `.sco` and `.mapgeo` files, built on the RitoShark-Crates Rust library.
+- [RitoTex-Photoshop](https://github.com/RitoShark/RitoTex-Photoshop) - Photoshop file-format plug-in (`.8bi`) that opens and saves League of Legends `.tex` and DDS textures directly, with BC1/BC3/BC5/BC7 encoding, mipmap generation and normal-map tools.
+- [Gimp-Tex-Plugin](https://github.com/RitoShark/Gimp-Tex-Plugin) - GIMP 2.x/3.x plugin for loading and exporting League of Legends `.tex` textures.
+- [Paint.NET-Tex-Plugin](https://github.com/RitoShark/Paint.NET-Tex-Plugin) - Paint.NET file type plugin for loading and saving League of Legends `.tex` textures (DXT1, DXT5, BC5, BC7, BGRA8) with mipmap generation and dithering.
 
 ###### Mod Managers & Skin Modding Tools
 
@@ -828,10 +885,20 @@
 - [league-mod](https://github.com/LeagueToolkit/league-mod) - Toolkit for creating, managing, and distributing League of Legends mods.
 - [SentinelAIO](https://github.com/TheKillerey/SentinelAIO) - WPF map-modding tool for League of Legends that creates map mod templates, recolors maps with 3D LUTs, swaps maps and minion/champion skin `.bin` files, fixes DDS compression, and downloads patch files.
   - Includes a UI version of [ReysRitoFixer](https://github.com/TheKillerey/ReysRitoFixer), which extracts `.wad.client` files, converts `.bin` to text, replaces `TextureName` with `TexturePath` to fix white-texture issues in custom skins, then recompiles and repacks the WAD.
+- [Flint](https://github.com/RitoShark/Flint) - Tauri/Rust modding IDE for League of Legends: extracts a skin from the game's WADs into a repathed project, browses Riot manifests, previews and edits SKN/SKL/SCB/SCO models, DDS/TEX textures, BNK/WPK/WEM audio, `.bin`/ritobin, troybin, luabin, RST, inibin and cfgbin files, and exports `.fantome`/`.modpkg` mods.
+- [Quartz](https://github.com/RitoShark/Quartz) - Tauri/Rust League of Legends VFX modding suite: recolors, randomizes and ports particle emitters between champion `.bin` files, explores WAD archives with 3D model and texture preview, extracts skins, edits BNK/WPK/WEM sound banks and repaths finished mods.
+- [Hematite](https://github.com/RitoShark/Hematite) - Rust CLI that repairs outdated League of Legends mods (`.fantome`, `.modpkg`, `.zip`, `.wad.client`, loose `.bin`): fixes changed BIN fields, DDS/TEX textures and old meshes, recovers missing assets from the game install and repaths assets, with a JSON report per repair.
+- [troybin2bin](https://github.com/RitoShark/troybin2bin) - Python converter from legacy League of Legends `.troybin` VFX files (versions 1 and 2) to modern property `.bin` in ritobin text form, mapping 900+ properties through an SDBM hash dictionary.
+- [Sco-to-Scb-converter](https://github.com/RitoShark/Sco-to-Scb-converter) - Drag-and-drop Python tool converting old `.sco` meshes to `.scb` inside `.fantome` mods, `.wad.client` files and folders, updating `.bin` references and WAD chunk hashes.
+- [MipMap-Stripper](https://github.com/RitoShark/MipMap-Stripper) - Drag-and-drop Python tool stripping mipmap chains from `.dds` and `.tex` textures in loose files, `.wad.client` archives and `.fantome`/`.zip` mod packs, working around the 2026 regression where mipmapped textures stop rendering.
 
 ##### Valorant
 
 - [Uiana-MapImporter](https://github.com/djhaled/Uiana-MapImporter) - Unreal Engine plugin that imports Valorant maps (meshes, materials, lighting) directly from the game's archives.
+- [vrfkit](https://github.com/yakisoba0728/vrfkit) - Rust toolkit that parses VALORANT replay files (`.vrf`, Unreal Engine network replay format) with Oodle decompression, streams records through a Rust API and exports them to Parquet.
+- [ValorantReplayParser](https://github.com/michel-giehl/ValorantReplayParser) - C#/.NET parser for VALORANT replay files (`.vrf`) that emits decoded events and replay metadata (VALORANT-specific, not a general Unreal Engine replay parser).
+- [vrfparse](https://github.com/Ka1serM/vrfparse) - C++23 library that reads VALORANT `.vrf` replays into match, roster and round timeline data.
+- [ValorantPorting](https://github.com/Ka1serM/ValorantPorting) - Tool that reads Valorant assets from the game's archives and ports them to Blender and Unreal Engine, updated for the UE5 version of the game.
 
 ##### Legends of Runeterra
 
@@ -868,6 +935,10 @@
 #### Road Rash 64
 
 - [rr64project](https://github.com/shygoo/rr64project) - Hacking notes and tools for Road Rash 64 (N64), including a web-based map/model viewer and a 2D path-data viewer for the game's track and path formats.
+
+#### RoadCraft
+
+- [Game-Save-Editor-Roadcraft](https://github.com/KatahdinOutpost/Game-Save-Editor-Roadcraft) - Standalone browser HTML save editor for RoadCraft `CompleteSave` files that decodes and re-encodes the save to edit cash, XP, company name, difficulty and per-map resources.
 
 #### Roblox
 
@@ -982,6 +1053,8 @@
 - [CPPRP](https://github.com/Bakkes/CPPRP) - C++ Rocket League replay parser.
 - [RocketRP](https://github.com/Drogebot/RocketRP) - C# Rocket League replay parser and generator; also converts custom training pack files to/from JSON.
 - [rattletrap](https://github.com/tfausak/rattletrap) - Original Haskell Rocket League replay parser/generator (archived, but historically the reference implementation several other parsers followed).
+- [octane](https://github.com/tfausak/octane) - Haskell Rocket League replay parser with a command-line interface that outputs JSON (no longer actively developed; superseded by rattletrap).
+- [rl_replay_parser](https://github.com/markhildreth/rl_replay_parser) - Python parser for Rocket League replay files (abandoned; pyrope is recommended instead).
 
 #### Rockstar Games
 
@@ -991,6 +1064,7 @@
 - [snapmatic-image-converter](https://github.com/JJKamilPL-Gaming/snapmatic-image-converter) - Python tool for converting GTA V's Snapmatic snapshot files to JPEG format.
 - [SnapmaticStudio](https://github.com/RaduMC/SnapmaticStudio) - GUI application to preview, rename, and export GTA V's Snapmatic in-game photo files to standard image formats.
 - [Sollumz](https://github.com/Sollumz/Sollumz) - Blender plugin to import CodeWalker converter XML files from GTA V. GTA V modding suite for Blender (RAGE engine formats). [Documentation here](https://docs.sollumz.org). Its import/export layer is published as [szio](https://github.com/Sollumz/szio), a Python library for importing and exporting RAGE assets (drawables, fragments, bounds, cloths, maps, textures, and CodeWalker XML).
+- [gta-model-viewer](https://github.com/rpatty-dev/gta-model-viewer) - Rust viewer and FiveM optimiser for GTA V `.ydr`, `.yft`, `.ydd` and `.ytd` resources (RSC7, legacy and FiveM), on Windows, macOS and Linux.
 - [pyrpfiv](https://github.com/gmroder/pyrpfiv) - Python library for parsing and manipulating GTA IV's RPF (Resource Package Format) archives. Supports file extraction, modification, and encrypted TOC handling.
 - [noclip.website (Grand Theft Auto III)](https://github.com/magcius/noclip.website/tree/main/src/GrandTheftAuto3) - In-browser Grand Theft Auto III viewer.
 - [openrw](https://github.com/rwengine/openrw) - Open source recreation of the classic Grand Theft Auto III game executable (Open ReWrite).
@@ -1055,8 +1129,32 @@
 - [ragekit](https://github.com/RatPrez/ragekit) - C++20 library for reading and writing Grand Theft Auto V (RAGE, Legacy and Enhanced) files: models, textures, collision, map files, meta/PSO data, audio data and RPF archives.
 - [vice-lens](https://github.com/Librett0/vice-lens) - Desktop explorer (Linux and Windows) for the Xbox Series data (1.0.2.1) of Grand Theft Auto VI, reading your own copy in place: map placements, 3D models, vehicles, animated people, textures, movies, audio, archives and game text.
 - [rpf9-explorer](https://github.com/breadbbbb/rpf9-explorer) - Cross-platform desktop explorer for RPF9 archives (GTA VI), browsing nested archives with model, texture, audio and video previews, asset export and replacement projects; format findings in its docs.
+- [SixNG](https://github.com/holdmysocks/SixNG) - Rust asset extractor (CLI and desktop app) for your own GTA VI Xbox Series install: browses and searches RPF9 archives, previews items, and exports models to glTF, textures and map data.
+- [forge9](https://github.com/nineforge0/forge9) - Rust CLI and library for RPF9 archives: decrypt, inspect, extract, search and repack with hash-guarded patches and full TOC re-encryption, plus an RPF9 format reference, GLB model and texture preview, and texture mip-budget estimates.
+- [OpenRPF9](https://github.com/shrewbrewsh/OpenRPF9) - Lightweight Windows tool that carves deflate streams out of RPF9 archives despite the encrypted TOC, with hex and text preview, TTPF texture viewing and per-stream export.
+- [PercyStar](https://github.com/rpatty-dev/PercyStar) - Rust explorer for RAGE 9 RPF9 (`9FPR`) and TTPF archives with a 3D model viewer, RDNA2 texture decoder, shader disassembler, Bink2 player and ADAT Opus audio decoder.
+- [rpfx](https://github.com/R1y3n/gta5rpf) - Standalone Python browser and exporter for GTA V RPF archives with an interactive shell (nested `.rpf` as folders), AES key extraction from `gta5.exe` and GLB/OBJ export of models such as `.ydr`.
+- [bcpack-rs](https://github.com/Ahmet-Dedeler/bcpack-rs) - Rust decoder (with a Python reference decoder and written spec) for BCPack, the rANS codec of the Xbox Series Media Decompression Unit used for block-compressed textures: decodes BC1, BC3, BC4, BC5 and BC7, and exports GTA VI `.ttpf` textures to DDS/PNG.
 - [wazz-android-editor-gxt](https://github.com/shawawah12-alt/wazz-android-editor-gxt) (taken down) - Editor for GXT text format files used in the Android ports of the GTA series.
 - [mh-replayed](https://github.com/66rival/mh-replayed) (taken down) - Static recompilation/decompilation effort for Manhunt (RenderWare engine), running the original game data natively.
+- [GXT-Extractor](https://github.com/CookiePLMonster/GXT-Extractor) - Extracts the `.gxt` text tables of GTA 2, GTA III, Vice City (UTF-16) and San Andreas (ASCII and UTF-16).
+- [GXT-compiler](https://github.com/Sergeanur/GXT-compiler) - C++ tool that compiles TXT source files into GTA `.gxt` text containers and decompiles them back using the original TXT syntax.
+- [obb_lcs](https://github.com/Sergeanur/obb_lcs) - Tools to unpack and repack the OBB archives of the Android version of GTA: Liberty City Stories.
+- [SfxUnpakSA](https://github.com/Sergeanur/SfxUnpakSA) - Three tools that unpack the audio data (SFX banks and streams) of the PC version of GTA: San Andreas, with naming of banks and files from a list.
+- [txd_studio](https://github.com/Mid2q/txd_studio) - Editor for RenderWare TXD texture archives of GTA III, Vice City and San Andreas, with archive browsing, per-texture editing and quick image tools.
+- [GTA-TXD-Merger](https://github.com/MadGamerHD/GTA-TXD-Merger) - Python/Tkinter tool that parses, merges, deduplicates and exports textures from RenderWare `.txd` files across PC/PS2/Xbox/GameCube variants (GTA III/VC/SA, Manhunt, Bully, Sonic GameCube).
+- [GTA-SA-Audio-Editor](https://github.com/MadGamerHD/GTA-SA-Audio-Editor) - Python tool to decrypt and parse GTA San Andreas stream files and SFX packs, export or replace OGG/WAV audio and rebuild the files with automatic re-encryption.
+- [GTA-SA-Binary-IPL-Inspector](https://github.com/MadGamerHD/GTA-SA-Binary-IPL-Inspector) - GUI tool for inspecting, editing as text and rebuilding binary (`bnry`) `.ipl` files, with their `INST` and `CARS` sections.
+  - See also [GTAScenesync](https://github.com/MadGamerHD/GTAScenesync), a Blender add-on that exports GTA San Andreas IDE and ASCII IPL files from a scene.
+- [GTA DAT Toolkit](https://github.com/MadGamerHD/-GTA-DAT-Toolkit-Inspector-Chase-Nodes-Converter) - GUI and CLI utility for inspecting GTA San Andreas `nodes.dat` and `chase.dat` files and converting `chase.dat` (20- and 28-byte variants) into `nodes.dat`.
+  - See also [GTA-SA-Path-Nodes-Editor](https://github.com/MadGamerHD/GTA-SA-Path-Nodes-Editor), a Blender add-on that imports, edits and exports the `nodes.dat` path node files.
+- [Water-IO-SA_Import-Export](https://github.com/MadGamerHD/Water-IO-SA_Import-Export) - Blender add-on that imports and exports GTA San Andreas `water.dat` zones with per-vertex parameters.
+  - See also [Water-IO-III-VC-Import-Export](https://github.com/MadGamerHD/Water-IO-III-VC-Import-Export) for the binary `waterpro.dat` of GTA III and Vice City, and [ZON-Importer-Export-GTASA](https://github.com/MadGamerHD/ZON-Importer-Export-GTASA) for San Andreas `.zon` zone files.
+- [COL-File-Reorganizer](https://github.com/MadGamerHD/COL-File-Reorganizer) - GUI tool that parses `.col` collision files of GTA III, Vice City and San Andreas and re-sorts their model blocks by size.
+- [Open-Format-OBJ-Convert-GTA-4](https://github.com/MadGamerHD/Open-Format-OBJ-Convert-GTA-4) - Python converter from GTA IV `.odr` models (maps and weapons) to Wavefront `.obj` with `.mtl` materials.
+- [2DFX-Tool](https://github.com/MadGamerHD/2DFX-Tool) - Tool by DK22PAC that generates 2DFX effect data (lights, particles, ped attractors, enter/exit markers, road signs, slot machine wheels, cover points and more, with flags) for GTA San Andreas DFF models.
+- [gta-flow](https://github.com/Dryxio/gta-flow) - Blender-based authoring tool that creates, imports and edits GTA San Andreas traffic route networks (`nodes` files) and exports them with validation.
+- [INU_Check-GTA](https://github.com/INU-ez/INU_Check-GTA) - Offline checker for GTA SA/VC/III folders that walks gta.dat, IMG archives and model/map data in game load order to find problems before launch, with a 3D world editor and model lighting tools.
 
 #### Cellar Door Games (Rogue Legacy)
 

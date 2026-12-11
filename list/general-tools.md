@@ -15,6 +15,8 @@
 - [Noesis-Plugins (leeao)](https://github.com/leeao/Noesis-Plugins) - Collection of Noesis Python scripts for various game models and textures.
   - Games: Evil Dead: Regeneration, Harry Potter and the Chamber of Secrets (PS2), Haunting Ground (PS2), Kingdom Under Fire 2, Pokémon Master, Trapt (PS2), Artifex Mundi games, Mega Man Zero/ZX Legacy Collection (PC), Onimusha 3, Patapon 2 (PSP), The Punisher (Xbox), Eastward, Tales of Symphonia (Xbox 360), Angry Birds Star Wars (Wii), Angry Birds Trilogy (Wii/Wii U), Beat Down: Fists of Vengeance (PS2), BishiBashi Online, Double Dragon II: Wander of the Dragons (Xbox 360), Dream League Soccer, JoJo's Bizarre Adventure, Just Dance (Wii), Keyboard Mania (Arcade), Lost Kingdoms 2 (GameCube), Manhunt (PC), Manhunt 2 (Wii), Monster Hunter Explore (Android), Moshi Monsters Village (iOS), Mortal Kombat Mythologies: Sub-Zero (PSX), Mortal Kombat: Special Forces (PSX), Need for Speed: Hot Pursuit (Wii), Naruto: Uzumaki Chronicles 2, Para Para Paradise, Road Trip Adventure (PS2), Star Wars: Bounty Hunter (GameCube), Twisted Metal: Black (PS2), Vector Unit games (Android), Yu Yu Hakusho Forever (PS2), Tony Hawk's Pro Skater series (PS2).
 - [NifSkope](https://github.com/niftools/nifskope) - Tool for opening and editing the NetImmerse/Gamebryo NIF format used by Morrowind, Oblivion, Skyrim, Fallout 3/NV/4, and more. See also [hexabits' fork](https://github.com/hexabits/nifskope) with Starfield support.
+  - See also [fo76utils' fork](https://github.com/fo76utils/nifskope), based on 2.0.dev9 with Starfield material rendering, current Fallout 4/76 and Starfield format updates, and glTF import/export for Skyrim SE, Fallout 4/76 and Starfield.
+  - See also [PyFFI](https://github.com/niftools/pyffi), the Python library for block-structured files behind NifTools (NIF and other formats), and [nif-format-tools](https://github.com/Dexesttp/nif-format-tools) for analyzing and improving the `nif.xml` format description.
 - [CastImporter](https://github.com/o-Astral-o/CastImporter) - Unreal Engine plugin for importing SEModel, SEAnim, and Cast files. Commonly used with Call of Duty asset extractors.
 - [CastModelViewer](https://github.com/echo000/CastModelViewer) - Cross-platform Rust viewer/previewer for Cast (`.cast`) model files.
 - [ModelMerger](https://github.com/Scobalula/ModelMerger) - Merges SEModel and Cast model files together (e.g. weapon parts, character body + head), repositioning parts to a shared root.
@@ -33,6 +35,7 @@
 - [assimp](https://github.com/assimp/assimp) - The Open Asset Import Library, loading 40+ 3D model formats into one unified data structure. Widely used as the backend for game-format model converters and viewers. See also [Assimp.Net](https://github.com/StirlingLabs/Assimp.Net) below for a .NET wrapper.
 - [Nif-Explorer](https://github.com/Dark-Rising-Studios/Nif-Explorer) - Python tool (using PyFFI) that recursively scans a directory for .nif files containing specific NetImmerse/Gamebryo Block Types or Block Type Properties, copying matches to a results folder.
 - [Noesis-Py](https://github.com/atrzaska/noesis_py) - Cross-platform (Linux/macOS) reimplementation of Noesis able to load plugins written for the original Noesis, aiming for API compatibility so existing Noesis plugins work unmodified.
+- [GmoEditor](https://github.com/pionome/GmoEditor) - Windows editor for PSP GMO models: edits bones, materials, motions, parts, layers, render states and blind data chunks. Built on the author's [PiosGmoLibrary](https://github.com/pionome/PiosGmoLibrary) C# GMO reader/writer.
 
 #### Textures & Images
 
@@ -42,8 +45,10 @@
   - Platforms: PSP, PS2, PS3, PS4, Xbox (unswizzling support).
   - Features: Decompression (RLE, PackBits, ZLIB), export to DDS/PNG/BMP.
 - [BCDec](https://github.com/neptuwunium/bcdec) - All-in-one C++ texture decoding library and tool for BC1-BC7, ETC1/2, and ASTC formats.
+- [bcn-decode](https://github.com/patodois/bcn-decode) - `no_std` Rust decoder for BC1-BC7 (including BC6H and BC7) block-compressed textures, written from the public Direct3D and Khronos specifications.
 - [swizzleinator](https://github.com/v4nguard/swizzleinator) - Library for detiling/deswizzling various image formats. `no_std`-friendly. Supports PS3, PS4, and X360 texture swizzling/unswizzling.
 - [Rainbow](https://github.com/marco-calautti/Rainbow) - Texture format converter for different consoles' graphics formats, supporting TIM2, Super Robot Wars MX, The 3rd Birthday, and more.
+- [GJConv](https://github.com/pionome/GJConv) - .NET 6 converter, with a GJView texture viewer, for console texture formats: imports and exports TMX, GIM, TIM2, TGA, TXN/RWTEX (RenderWare PS2 TextureNative) and limited DDS, plus PNG/BMP/JPG/GIF/TIFF.
 - [DolphinTextureExtraction-tool](https://github.com/Venomalia/DolphinTextureExtraction-tool) - .NET command-line tool that extracts textures from GameCube and Wii discs, matching Dolphin's texture hashes so results can be used directly as texture packs, and can also unpack the supported container formats.
   - Companion library: [AuroraLib.Pixel.Formats](https://github.com/Venomalia/AuroraLib.Pixel.Formats) (read/write PNG, BMP and DDS, plus GameCube/Wii BTI, TPL and Pikmin TXE textures with Dolphin texture-hash generation).
 - [RAW pixels viewer](https://www.kernellabs.com/rawpixels/) - Web-based tool for analyzing raw image data. Displays memory dumps of frame buffers, video buffers, and uncompressed video files. Allows interactive exploration of color formats and image parameters (width, height, offset, flip, invert, zoom) to help identify unknown pixel formats.
@@ -51,6 +56,7 @@
 - [detex](https://github.com/hglm/detex) - Low-level library for decompression and manipulation of texture blocks.
   - Formats: BC1/DXT1/S3TC, BC2-BC3, BC4/RGTC1, BC5/RGTC2, BC6 (BPTC_FLOAT), BC7 (BPTC), ETC1, ETC2 family, KTX, DDS.
   - Features: Texture decompression, pixel format conversion.
+- [Blender-DDS-Addon](https://github.com/matyalatte/Blender-DDS-Addon) - Blender add-on for importing DDS textures as TGA or HDR and exporting textures as DDS, with many DXGI formats (BC6, BC7, ASTC) and cubemap, array and volume textures.
 - [PyNVTT](https://github.com/Hancapo/PyNVTT) - Python wrapper for NVIDIA Texture Tools (NVTT). Enables DDS texture format conversion and compression for game asset extraction and modding.
 - [TextureFinder](https://github.com/Gravemind2401/TextureFinder) - Binary texture extraction utility supporting multiple game texture formats including DXGI and Xbox formats. Helps identify and extract embedded texture data from game binaries.
 - [lfgfx](https://github.com/ethteck/lfgfx) - Python tool for reverse-engineering and analyzing N64 graphics data blobs (display lists, vertex data, textures, palettes).
@@ -87,6 +93,8 @@
 - [BGR555](https://github.com/orangeglo/BGR555) - Converts between RGB hex codes and the 15-bit BGR555 color palette format used by the SNES, GBC, and GBA.
 - [texscan](https://github.com/xRopers/texscan) - Rust CLI and GUI that finds DDS and KTX2 textures inside any binary file or archive, extracts them (also as PNG) and packs edited textures back.
 - [3DS-Texture-Forge](https://github.com/ZoomiesZaggy/3DS-Texture-Forge) - Python toolkit that extracts and decodes textures from Nintendo 3DS ROMs (GARC/SARC/ZAR/CPK archives; BCH/CGFX/CTPK/IMGC textures; PICA200 pixel formats) to PNG for emulator texture packs, with a plugin registry for new formats. Written with AI assistance, as its README discloses.
+- [tex_codec](https://github.com/hearhellacopters/tex_codec) - Dependency-free C++ library (flat C API, WebAssembly build) that decodes and encodes GPU texture formats (BC1-BC7, ETC/EAC, PVRTC1/2, ASTC, ATC, PICA200 3DS ETC1) and unswizzles/reswizzles console texture layouts.
+  - Predecessor: [tex-decoder](https://github.com/hearhellacopters/tex-decoder), a pure TypeScript texture decoder for Node and browsers (ETC, DXTn/BCn, ATI, ATC, PVRTC, ASTC, FXT1, Crunch) with unswizzling and TGA/PNG output.
 
 #### Sprites, Tiles & Tilemaps
 
@@ -100,6 +108,7 @@
   - Formats: NCLR, NCGR, NSCR
   - Compression: LZ, RLE, Huffman, LZX
   - See also [ptexconv](https://github.com/Garhoogin/ptexconv) for a command-line-only version of its texture and background converter.
+- [NSBMD_Dumper](https://github.com/idealexe/NSBMD_Dumper) - Python tool that extracts 3D models from Nintendo DS NSBMD files (and their NSBTX textures), including LZ77 (0x10/0x11) compressed ones.
 - [nds_texcompress](https://github.com/kusma/nds_texcompress) - Texture compression tool for Nintendo DS texture formats.
 - [Nintendo_DS_Compressors](https://github.com/PeterLemon/Nintendo_DS_Compressors) - Collection of compressors for formats used on Nintendo GBA/DS.
 - [BMP2BNR](https://github.com/Cuyler36/BMP2BNR) - Converts BMP images to GameCube banner format (BNR).
@@ -111,6 +120,7 @@
 - [smstilemap](https://github.com/mrcook/smstilemap) - Go library/CLI converting raster images into Sega Master System tile, palette, and tilemap (name table) data.
 - [png2tile](https://github.com/raphnet/png2tile) - Converts PNG images into Sega Master System / Mega Drive tile format, with duplicate-tile removal and mirroring optimization. See also the same author's [png2snes](https://github.com/raphnet/png2snes), which generates SNES CGRAM/VRAM palette and tile data from indexed PNG files.
 - [Tile Molester](https://github.com/toruzz/TileMolester) - Multi-format, user-extensible graphics data editor for viewing and editing tile-based graphics in arbitrary binary files from game consoles.
+- [TileCodecs](https://github.com/Yepoleb/TileCodecs) - Python library decoding retro console tile graphics into PIL images, with codecs ported from Tile Molester.
 - [ImageMagitek](https://github.com/stevemonaco/ImageMagitek) - .NET library, with the TileShop GUI in progress, for viewing, editing and organizing retro videogame system graphics, aimed at graphics embedded in binaries without recognizable headers.
 - [tmxlite](https://github.com/fallahn/tmxlite) - Lightweight C++14 parser for Tiled Map Editor's TMX/TSX tilemap format, used by many indie and hobbyist games.
 - [rawtex](https://github.com/hitchhikr/rawtex) - GIMP 2.x save plugin for creating raw texture files for PC, PSP, NDS, PS2, and other architectures handling chunky or compressed pixel data. See also [raw2iff](https://github.com/hitchhikr/raw2iff), a plugin-driven tool converting RAW pictures to the Amiga IFF ILBM picture format.
@@ -119,6 +129,7 @@
 - [png2hicolorgb](https://github.com/bbbbbr/png2hicolorgb) - Updated cross-platform console version of Glen Cook's "hicolour.exe", converting PNG images into the Game Boy Color's "Hi-Color" scanline-palette-swap technique; now also bundled in GBDK-2020.
 - [celpix](https://github.com/YoriKv/celpix) - Cross-platform (Python/Qt) graphics viewer and editor for ROM hacking and research: many pixel formats and compression schemes, tilemaps, and a plugin system for rarer formats.
 - [TileBravo](https://github.com/taihendarou/tilebravo) - Web-based tile editor for ROM hacking and translation of classic tile-based games, with selectable codecs and strides, drawing tools and a built-in hex editor; an alternative to Tile Molester and YY-CHR.
+- [PixelPet](https://github.com/Prof9/PixelPet) - Scriptable image processing tool for retro game modding that converts PNGs to and from the binary tile/palette formats of the Game Boy Advance and Nintendo DS.
 
 #### Fonts
 
@@ -140,6 +151,7 @@
 - [Guilty_Hell_Sprite_Veiwer](https://github.com/coreynguyen/Guilty_Hell_Sprite_Veiwer) - GPU-accelerated viewer for Unity `Texture2D`/AssetStudio sprite sheets, with Real-ESRGAN AI upscaling.
 - [mxs_xnaLara_converter](https://github.com/coreynguyen/mxs_xnaLara_converter) - MaxScript for importing XNALara/XPS `.xps`/`.mesh` model files into 3ds Max.
 - [TextureAtlas-Toolbox](https://github.com/MeguminBOT/TextureAtlas-Toolbox) - All-in-one tool for extracting sprites from texture atlases/spritesheets into organized frame collections and GIF/WebP/APNG animations, generating optimized atlases from frames, and converting between 15+ atlas formats (including Unity and Godot).
+- [unpacker](https://github.com/xiejingfa/unpacker) - Python (PIL) command-line tool that splits a TexturePacker texture atlas (plist plus PNG) into its individual sprites.
 - [dae-cleanup](https://github.com/3e2j/dae-cleanup) (taken down) - Blender add-on for cleaning and post-processing DAE (Collada) files exported from Switch Toolbox, improving compatibility and reducing file size.
 
 ### 📦 Archive Extractors
@@ -269,9 +281,11 @@
 - [ObserverModules](https://github.com/refaim/unpackrat) - Extension modules for the Observer plugin of FAR Manager that open game archives as folders: Ren'Py `.rpa` (RPA-2.0/3.0), RPG Maker VX Ace `.rgss3a`, and ZanZarah: The Hidden Portal `.pak` (original and Steam versions).
 - [mkpsarc](https://github.com/shimamura-sakura/mkpsarc) - Python extractor and creator for the PlayStation archive (PSARC) format, with an experimental multithreaded version.
   - See also [rpsarc](https://github.com/shimamura-sakura/rpsarc), a simple Rust PSARC utility that lists, extracts (writing a manifest for recreating the archive) and creates archives.
+- [psarc-tool](https://github.com/AlexAltea/psarc-tool) - Windows (MSVC) port of Matthieu Milan's open PSARC extractor for PlayStation 3 archives.
 - [zscan](https://github.com/xRopers/zscan) - Rust replacement for offzip and packzip: finds gzip, zlib, raw deflate, zstd, xz, bzip2 and lz4 streams (brotli, LZO, Oodle optional) inside any file, extracts, edits and repacks them via a JSON manifest, with a GUI.
 - [UniPyX](https://github.com/smiRaphi/UniPyX) - Python universal extractor for many game and console container formats, bundling tools such as hac2l (Switch NCA) and psvpfsparser (Vita PFS).
 - [unPAKer](https://github.com/mxtherfxcker/unPAKer) (taken down; [mirror](https://github.com/Breadlabs-Dev/unPAKer)) - Generic PAK archive unpacker for game asset extraction.
+- [ancient](https://github.com/temisu/ancient) - C++ decompressors and CLI for old Amiga/Atari-era compression formats (ByteKiller, CrunchMania, DMS, File Imploder, PowerPacker and others) with automatic format detection; handles packed data files from 80s/90s games and demos, not archive containers.
 
 ### 🔊 Audio Tools
 
@@ -284,6 +298,7 @@
   - Formats: BRSTM, BCSTM, BFSTM, IDSP, HPS, DSP (Nintendo formats).
 - [vgm_ripping](https://github.com/hcs64/vgm_ripping) - Sources for game music ripping tools.
 - [adplug](https://github.com/adplug/adplug) - Hardware-independent AdLib/OPL sound player library used by many DOS-era games' music formats (.sng, .lds, .rol, .cmf, .imf, .amd, .rad, .hsc, and dozens more).
+- [98fmplayer](https://github.com/myon98/98fmplayer) - PC-98 FM driver emulation that plays PMD and FMP (PLAY6) music files, with a tone viewer, built as a byproduct of reverse-engineering the formats.
 - [adlconvert](https://github.com/slaapliedje/adlconvert) - Converts DOS AdLib (OPL2/OPL3) music and sound effects to audio playable on Atari ST/STE/TT/Falcon and Amiga, importing DOSBox DRO and id Software IMF files and playing Miles XMIDI (`.XMI`) songs with AIL `.AD` timbre banks.
 - [wwiseutil](https://github.com/hpxro7/wwiseutil) - Tool for manipulating Wwise SoundBank and File Package files. Works with any game using Wwise audio middleware.
   - Formats: .bnk, .nbnk (SoundBank), .pck, .npck (File Package), WEM (audio).
@@ -302,6 +317,7 @@
 - [LoopingAudioConverter](https://github.com/libertyernie/LoopingAudioConverter) - Tool for converting many game audio formats to looping WAV, OGG, or FLAC files. Supports many console formats through VGAudio and vgmstream.
 - [BassoonTracker](https://github.com/steffest/BassoonTracker) - Web-based old-school Amiga music tracker in plain JavaScript. Plays and edits Amiga Mod files and FastTracker XM files.
 - [DSP2BRSTM](https://github.com/onepiecefreak3/DSP2BRSTM) - Converter and multichannel creator for DSP to BRSTM. Merges multiple DSP files into one multichannel BRSTM. Also supports DSP to WAV conversion.
+- [OpenRevolution](https://github.com/ic-scm/openrevolution) - C++ tools to decode, encode, play and convert Nintendo audio formats: lossless conversion between BRSTM, BCSTM, BFSTM, BWAV, BCWAV and BFWAV (reads IDSP), with up to 8 tracks and 16 channels.
 - [fsb5_split](https://github.com/CyberBotX/fsb5_split) - Tool to split a multi-stream FSB5 into multiple single-stream FSB5s.
 - [Fmod5Sharp](https://github.com/Masusder/Fmod5Sharp) - Managed C# library for decoding FMOD 5 sound banks (FSB files).
  - Formats: PCM8, PCM16, PCM32, GCADPCM, IMAADPCM, VORBIS
@@ -341,6 +357,7 @@
 - [psf-shellext](https://github.com/henke37/psf-shellext) - Windows shell extension displaying tag metadata for PSF/miniPSF (PlayStation Sound Format) files in Explorer property sheets.
 - [vgmtrans](https://github.com/vgmtrans/vgmtrans) - Video Game Music Translator; converts proprietary game audio sequence/soundfont formats from many games/consoles into standard MIDI/DLS/SF2.
 - [midistar2mid](https://github.com/Sembiance/midistar2mid) - Converts DOS-game-era MIDI-like sequence formats (HMI, HMP, LDS, MUS, XMI, SYX) to standard MIDI files.
+- [XMI2MID](https://github.com/mattseabrook/XMI2MID) - Converts Miles Design AIL2 XMI sequences used by DOS games to standard MIDI (single sequence or `--list`), a 2026 refactor of the original XMI2MID.EXE with header-only implementation and XMI specification notes.
 - [sgt2wav](https://github.com/marselas/sgt2wav) - Windows command-line utility that converts Microsoft DirectMusic segment (`.sgt`), RMI and MIDI files used by games to WAV by playing them back in real time and capturing the audio mixer output; needs an audio device and an OS version that still ships DirectMusic (Windows 7/8/Vista or early Windows 10).
 - [nus3audio](https://github.com/jam1garner/nus3audio) - Nus3audio container extractor and rebuilder (use vgmstream to handle the extracted idsp/opus streams). Archived but still functional.
 - [OPL3BankEditor](https://github.com/Wohlstand/OPL3BankEditor) - Cross-platform editor for OPL3 FM instrument bank formats used by numerous DOS-era games and sound drivers (IBK, OP2/GENMIDI, TMB, WOPL, and others).
@@ -348,6 +365,7 @@
 - [MDXtract](https://github.com/Optiroc/MDXtract) - Python tools for extracting instrument and sample data from files used by the MXDRV and PMD sound drivers, common across many Japanese PC-88/PC-98 games.
 - [pmdmini](https://github.com/mistydemeo/pmdmini) - C/C++ library for playing back PMD/MXDRV chiptunes from the NEC PC-98, used by many PC-98-era games' Yamaha YM2203/YM2608 soundtracks.
 - [adpcm](https://github.com/superctr/adpcm) - ADPCM encoder/decoder library and CLI covering game/arcade sound-chip codecs: Yamaha ADPCM-A/B (YM2610/Y8950/YM2608), Yamaha AICA (Dreamcast), Oki/Dialogic VOX (MSM6295 arcade sound chip, MSM6258 X68000), Brian Schmidt BSMT2000/QSound (arcade), and YMZ280B.
+- [gc_adpcm](https://github.com/Kriskras99/gc_adpcm) - Rust crate decoding the DSP ADPCM bitstream used by Nintendo on the GameCube, Wii and Wii U, with an iterator `Decoder` API and a lower-level `DspState` API.
 - [XboxADPCM](https://github.com/Sergeanur/XboxADPCM) - Command-line converter of WAV files between Xbox ADPCM and PCM, detecting the direction automatically.
 - [nesadpcm](https://github.com/furrykef/nesadpcm) - VOX (Oki MSM6295-style) ADPCM player for the NES.
 - [nsfplay](https://github.com/bbbradsmith/nsfplay) - NSF (Nintendo Sound Format) player and library for NES/Famicom game-music rips, including expansion-audio chip emulation and command-line WAV rendering/metadata utilities.
@@ -437,6 +455,11 @@
 - [audscan](https://github.com/xRopers/audscan) - Rust CLI and GUI that finds audio inside any binary file by header, extracts it and puts edited sounds back.
   - Formats: WAV, Wwise WEM/BNK/PCK (WEM to Ogg/WAV), FMOD FSB4/FSB5, Ogg.
 - [gbs2midi](https://github.com/Thysbelon/gbs2midi) - Converts GBS (Game Boy music) files to MIDI using gbsplay, for editing Game Boy game music and playing it back through an emulated APU.
+- [PS2AudioStudio](https://github.com/DarthKrayt333/PS2AudioStudio) - C# Windows audio editor, builder and converter for PS2 game modding: reads and writes VAG, ADX and PSF2 banks (HD/BD/SQ) and AFS archives, with loop point support.
+- [musyx-extract](https://github.com/Nisto/musyx-extract) - Python extractor for GameCube MusyX sound files (`.sdir`/`.samp`) that dumps samples to DSP files and can pack them back.
+- [psfisolate](https://github.com/Nisto/psfisolate) - C tool that isolates the audio samples of PSF1 (PlayStation) music files into separate mini/PSF files. See also [psf2isolate](https://github.com/Nisto/psf2isolate) for PSF2 (PlayStation 2).
+- [ps2-bankmod](https://github.com/Nisto/ps2-bankmod) - Python tool that extracts and replaces samples inside PlayStation 2 `.HD`/`.BD` sound banks.
+- [BD2WAV](https://github.com/pionome/BD2WAV) - Converts PS2 `.bd` sound data to WAV, reading each clip's sample rate from the matching `.hd` file (or a given rate, default 32000 Hz).
 
 ### 🌐 Translation & Localization
 
@@ -461,6 +484,7 @@
 - [filetranslate](https://github.com/UserUnknownFactor/filetranslate) - Python pipeline for collaborative machine translation of game text: extracts strings and attributes with per-engine regexp presets (Tyrano `.ks`, Kirikiri `.ks`/`.tjs`, RPG Maker MV `.json`, RPG Maker VX Ace scripts/YAML, Godot `.tscn`/`.gd`/Dialogic JSON, Win32 `.rc` resources) into `.csv` files, then applies translations back to the original files; also OCRs image text with PaddleOCR.
 - [GameTranslator](https://github.com/wattostudios/GameTranslator) - Java language-file translation assistant from the GameExtractor author, using per-game plugins (dozens in the source tree) to read and write game text files. Unmaintained per its README.
 - [RPGMTL](https://github.com/MizaGBF/RPGMTL) - Browser-based translation patch tool for RPG Maker (MV/MZ JSON and JavaScript, XP to VX Ace Ruby Marshal data, RGSSAD archives) and other games via CSV, INI and TXT files.
+- [Atlas](https://github.com/stevemonaco/Atlas) - Text script insertion utility for translating retro games, with custom text tables, a scripting language of 45+ commands, pointer tables, lists and embedded pointers, and per-block statistics.
 
 ### 🔍 Hex Editors
 
@@ -493,6 +517,7 @@
 - [010-Editor-Templates](https://github.com/tge-was-taken/010-Editor-Templates) - Collection of 010 Editor binary templates for game file format analysis.
 - [GameRes010Templates](https://github.com/miccTronic/GameRes010Templates) - 010 Editor templates for reading resource files from various games.
   - Games: LithTech 5/Monolith (F.E.A.R. 2, Condemned 2), Asura Engine/Rebellion (Aliens vs. Predator 2010), Unreal Engine 1/2 (Thief: Deadly Shadows, Deus Ex: Invisible War), Incubation (Blue Byte, 1997), Nocturne/Demon Engine/Terminal Reality (Nocturne, Blair Witch I/II/III), King's Quest VIII: The Mask of Eternity.
+- [010editor](https://github.com/fesh0r/010editor) - 010 Editor templates for formats including BioWare ERF and GFF, FEZ (FezFX, XNB), Unity, XNA XNB/XWB/XSB, Xbox 360 XEX, DDS, TM2, NBT, Just Cause 2 and Planet Coaster OVL.
 - [mafia-formats](https://github.com/pudingus/mafia-formats) - 010 Editor templates for Mafia: The City of Lost Heaven file formats.
 - [hogsy/formats](https://github.com/hogsy/formats) - Collection of reversed binary format specifications in [Rehex](https://github.com/solemnwarning/rehex) Binary Template format, covering games from many studios.
   - Studios/Games: Acclaim (Vista 3D engine: Turok Evolution; Unknown engine: Burnout?), Blitz Games/BlitzTech 1 (Glover, Chicken Run, Frogger 2, Action Man), BottleRocket (The Mark of Kri, Rise of the Kasai, Xiaolin Showdown), Core Design (Project Eden, Herdy Gerdy), Computer Artworks (The Thing, Evolva), Creative Reality (Martian Gothic: Unification), Gee Whiz! (Zombie Wars), Guerrilla Cambridge / Millennium Interactive (C-12: Final Resistance), Infogrames/Gremlin Interactive (Hogs of War), Lucasfilm Games (Ares Engine), Midway Studios Austin / Inevitable Entertainment (The Hobbit 2003, Area 51), nStigate/Nihilistic (Vampire: The Masquerade – Redemption), Oddworld Inhabitants (Stranger's Wrath), SCE Studio Cambridge (Primal), SingleTrac (Outwars), Tate Interactive, Team Ico, Traveller's Tales (Haven: Call of the King), Appeal S.A. (Outcast).
@@ -507,6 +532,7 @@
 - [010-Editor-Templates (godofknife)](https://github.com/godofknife/010-Editor-Templates) - Large personal collection of 010 Editor binary templates for video game and console formats.
   - Games: Persona 3/4/5 (and Royal/Portable/Reload variants), Persona Q/Q2, Shin Megami Tensei, Bully, Sonic Adventure 2, Yakuza, Spyro 5, Skylanders Ring of Heroes, Metal Gear Rising, and Tekken (BCD) data, among many others.
   - Formats: Atlus proprietary containers (BF/BED/TBL/FBN/HBN/GFD/CAR/PMD), CRI CPK archives, GameCube DSP audio, PS2 TM2/GIM/GMO textures, Xbox XACT audio banks, and Unreal Engine 4.27 UAsset/UToC/UCas container formats.
+- [010-Editor-Templates (pionome)](https://github.com/pionome/010-Editor-Templates) - Personal 010 Editor binary templates for console and game formats: Atlus (Persona 3/4 `.bf`, `.bed`, `.bmd`, `.rmd`, `.spr`, `.tmx`, `.epl` and save/map files), CRI ADX/AFS/SFD, Touhou ANM/DAT/STD, Sky Arena GPK/MOM, Sol Trigger TPK, Kirikiri XP3, PS2 TM2, PSP GIM/GMO, PS4 GNF, Metal Gear Solid 3 PC CTXR/CMDL, 3DS CGFX, DDS and TGA.
 - [Dody's Research](https://github.com/TheDodylectableX/Research) - Collection of 010 Editor binary templates and standalone/Blender/Noesis scripts documenting file formats (models, textures, archives, and more) across multiple PC and console games.
 - [palimpsest](https://github.com/kenrinzero/palimpsest) - Machine-validated catalogue of game-era media container headers, covering formats not in the other 010/Kaitai template collections above.
   - Formats: Smacker, Bink, Westwood VQA, Interplay MVE, FLIC, RoQ, DPX, AIFF, VOC.
@@ -663,8 +689,8 @@
 - [RecompCore](https://github.com/aharonahdoot/RecompCore) - Static-recompilation CPU core for Dolphin, running GameCube games as native code with transparent interpreter fallback. Paired with [GXRuntime](https://github.com/aharonahdoot/GXRuntime), a game-agnostic runtime (CPU semantics, devices, GX renderer) for the resulting recompiled executables; its worked-example game is Super Mario Strikers (see StrikersRecomp in the Nintendo section).
 - [cdirecomp](https://github.com/mstan/cdirecomp) - Static recompiler for Philips CD-i game code.
 - [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp) - General-purpose static recompiler for the PlayStation 1 (part of the R.A.I.D. community's RetroPortingToolkit collective), turning a PS1 disc into a native executable with widescreen, mods, live language switching, and a launcher; runs on the bundled open-source OpenBIOS or a compatible retail BIOS.
-- [z80-recomp-core](https://github.com/mstan/z80-recomp-core) - Shared Zilog Z80 static-recompiler runtime contract and instruction semantics, used across multiple Z80-based static recompilation projects.
-- [m68k-recomp-core](https://github.com/mstan/m68k-recomp-core) - Shared clean-room Motorola 68000-family static-recompiler frontend used by Genesis/Mega Drive recompilation projects.
+- [z80-recomp-core](https://github.com/RetroPortingToolKit/z80-recomp-core) - Shared Zilog Z80 static-recompiler runtime contract and instruction semantics, used across multiple Z80-based static recompilation projects.
+- [m68k-recomp-core](https://github.com/RetroPortingToolKit/m68k-recomp-core) - Shared clean-room Motorola 68000-family static-recompiler frontend used by Genesis/Mega Drive recompilation projects.
 - [ps1-recomp](https://github.com/PS1Recomp/ps1-recomp) - Static recompiler translating PlayStation 1 MIPS R3000A machine code into native C++ executables for PC ports.
 - [RecompOne](https://github.com/BlackLabelHQ/RecompOne) - Static recompiler and runtime for PlayStation 1 (MIPS) game code, converting binaries into native executables.
 - [NHL 14 Recomp](https://github.com/tpalko420-tech/nhl14-recomp) - Static recompilation of NHL 14 (Xbox 360) into a native PC executable, with reverse-engineered Be a GM mode support.
@@ -751,6 +777,7 @@
 - [vutrace](https://github.com/chaoticgd/vutrace) - PlayStation 2 vector unit tracing debugger.
 - [SPRXPatcher](https://github.com/NotNite/SPRXPatcher) - Modern PlayStation 3 ELF patcher for loading SPRX plugin files into decrypted executables.
 - [TrophyPrompt](https://github.com/TYFALY/TrophyPrompt) - Editor for PS3 trophy sets: decrypts a trophy folder's `TROPTRNS.DAT`/`TROPUSR.DAT` PFD files, exports trophy data to JSON for editing unlock timestamps, then re-encrypts and re-signs the PFD. Ported from [PS3TrophyIsGood](https://github.com/darkautism/PS3TrophyIsGood).
+- [pkg-to-anyps5](https://github.com/awake-devel/pkg-to-anyps5) - Rust tool that extracts PS5 debug `.pkg` packages (FIH header, PFS image) or game folders, unwrapping SELF executables to ELF, into the layout the AnyPS5 relinker expects.
 - [xbedump](https://github.com/XboxDev/xbedump) - Tool for dumping and analyzing header information and signing original Xbox XBE (executable) files.
 - [ghidra-xbe](https://github.com/XboxDev/ghidra-xbe) - Ghidra extension adding a loader for original Xbox XBE (executable) files.
 - [xbox-reversing](https://github.com/emoose/xbox-reversing) - Tools and documentation for reverse engineering Xbox 360 file formats. Includes IDA Pro loaders and 010 Editor templates for STFS, GDFX, XDBF, and XEX format analysis.
@@ -828,6 +855,7 @@
 - [Assimp.Net](https://github.com/StirlingLabs/Assimp.Net) - C# .NET Core wrapper for the Open Asset Import Library (Assimp) for importing 3D models.
 - [asset-importer](https://github.com/Latias94/asset-importer) - Comprehensive Rust binding for Assimp (v6.0.5), covering 71+ import and 22+ export 3D formats (OBJ, FBX, glTF, DAE, etc.) with safe, idiomatic Rust wrappers over the C API.
 - [ooz](https://github.com/powzix/ooz) - Open-source decompressor for Oodle compression formats used in many modern games. Supports Kraken, Mermaid, Selkie, Leviathan, LZNA, Bitknit.
+- [lztans](https://github.com/patodois/lztans) - Safe, dependency-free Rust decoder for the Kraken, Mermaid/Selkie and Leviathan block formats (LZ77 with Huffman, tANS and run-length coding), with bounded allocations and no panics on malformed input.
 - [Oodle-Tools](https://github.com/Tamely/Oodle-Tools) - Oodle compression and decompression bindings for C#. Useful for working with modern games that use Oodle.
 - [linoodle](https://github.com/McSimp/linoodle) - Linux wrapper for the (Windows-only) Oodle Data Compression library, letting Linux-native tools call into Oodle for decompressing modern game assets. Used by [Smithbox-For-Linux](https://github.com/SrDeTs/Smithbox-For-Linux) above for automated Oodle setup.
 - [Syroot.BinaryData](https://gitlab.com/Syroot/BinaryData) - .NET library for easy binary data reading/writing with support for various endianness and encodings.
@@ -884,6 +912,7 @@
 - [chd-rs](https://github.com/SnowflakePowered/chd-rs) - Pure Rust implementation of MAME's CHD (Compressed Hunks of Data) disc/ROM image format, usable as a drop-in replacement for libchdr.
 - [AuroraLib.Compression](https://github.com/Venomalia/AuroraLib.Compression) - .NET library and CLI (Auracomp) implementing 50+ compression algorithms used in games, split into general-purpose (LZO, LZ4, aPLib, FastLZ, Snappy), Nintendo (LZ10/11/40/60/77, Yaz0/Yay0, MIO0, HUF20, BLZ, Level5, and more), Sega (PRS, AKLZ, CNX2), and an extended set covering many studio-specific formats (CRILAYLA, RefPack, WFLZ, and others).
 - [patchwright](https://github.com/MortisClub/patchwright) (taken down) - Library and CLI for writing save editors that make targeted, in-place edits to MessagePack-serialized Unity/C# game saves without a full file rebuild, preserving each field's original serialized byte width so games that expect fixed-width msgpack fields don't break from auto-minification.
+- [libsmacker](https://github.com/greg-kennedy/libsmacker) - C library for decoding RAD Game Tools Smacker (`.smk`) video, used in over 2,600 1990s titles, with driver programs that dump frames/audio and convert to AVI.
 
 ### 📂 Script Collections & Multi-Game Tools
 
@@ -901,11 +930,13 @@
 - [diii4a](https://github.com/glKarin/com.n0n3m4.diii4a) - Multi-engine Android/desktop port collection for idTech-derived games, reading each game's original assets.
   - Games: DOOM 3, Quake 4, Prey (2006), Quake 1/2/3, RTCW, ETW, RealRTCW, GZDoom, OpenJK (Jedi Knight), Serious Sam, Icarus, Skin Deep, Quadrilateral Cowboy.
 - [Toolbox.Core](https://github.com/KillzXGaming/Toolbox.Core) - Cross-platform (.NET Standard) rewrite of the plugin and rendering framework behind Switch-Toolbox above, with a redesigned plugin-loading system that auto-registers file-format and model-renderer interfaces.
+- [EveryFileExplorer](https://github.com/Gericom/EveryFileExplorer) - Original plugin-based file browser and editor, with plugins for 3DS, NDS, Lego Pirates of the Caribbean and Mario Kart formats.
 - [EveryFileExplorer (KillzXGaming fork)](https://github.com/KillzXGaming/EveryFileExplorer) - Plugin-based multi-game file browser and editor; bundled plugins cover 3DS, NDS, Lego Pirates of the Caribbean, and Mario Kart formats (including KCL collision), plus common archive/compression containers. Actively maintained continuation of Gericom/EveryFileExplorer, inactive since 2021.
 - [Omega Studio](https://github.com/Team-BrewSearch/OmegaStudio) - Cross-platform (Avalonia, Windows/Linux) desktop browser/editor for game asset archives whose formats arrive as plugins, with viewport, texture, audio and animation panes plus extract/replace/export (PNG, glTF).
   - Bundled plugins: Suzumiya Haruhi no Chourantou/Gekitou (PC `data/*.bin` models, textures, skeletons, animation), the Kartz GDA/GDF/GDT archives (Hot Wheels: Battle Force 5, Pimp My Ride, Monster Jam: Path of Destruction, Madagascar Kartz, DreamWorks Super Star Kartz; also inside DS ROMs), and Nintendo DS ROM file systems, headers and banners.
 - [DTS_Skinner](https://github.com/shadoh420/DTS_Skinner) - Browser-based viewer and reskinner for models and maps of Tribes, Quake, Unreal, Wolfenstein and other classic shooters, importing from your own installs and exporting GLB or OBJ.
 - [3DHeat GameFiles](https://github.com/Holdi601/3DHeat-GameFiles) - Builds 3D race tracks and levels as glTF from installed game files, with Unreal pak/IoStore, Unity and Source 2 VPK readers plus Forza Horizon, BeamNG.drive, Assetto Corsa Rally, Battlefield 6 and Arma Reforger map readers; also exports cars and terrain.
+  - Companion converters that read your own install or replay files: [ACC](https://github.com/Holdi601/3DHeat-Ext-ACC), [Assetto Corsa](https://github.com/Holdi601/3DHeat-Ext-AssettoCorsa), [Arma 3](https://github.com/Holdi601/3DHeat-Ext-Arma3), [DCS World](https://github.com/Holdi601/3DHeat-Ext-DCS), [IL-2](https://github.com/Holdi601/3DHeat-Ext-IL2) and [Rainbow Six Siege maps](https://github.com/Holdi601/3DHeat-Ext-R6-Maps) (maps and tracks), plus replay readers for [Rainbow Six Siege `.rec`](https://github.com/Holdi601/3DHeat-Ext-R6), [Dota 2 `.dem`](https://github.com/Holdi601/3DHeat-Ext-DotaReplay), [War Thunder `.wrpl`](https://github.com/Holdi601/3DHeat-Ext-WarThunder) and [League of Legends/VALORANT](https://github.com/Holdi601/3DHeat-Ext-Riot).
 
 #### Cross-Game Libraries & Extractors
 
@@ -1047,6 +1078,9 @@
 - [Visual-Novel-Resource-Tool](https://github.com/sqcyx123-cmyk/Visual-Novel-Resource-Tool) - Windows tool that browses, previews and extracts images from visual novel resources: Ren'Py RPA 2.0/3.0/3.2, KiriKiri XP3, RPG Maker MV/MZ encrypted assets and `data.pak`, Hunks Workshop DPMX containers and Enigma Virtual Box RPG Maker executables.
 - [dade](https://github.com/Tatsh/dade) - Python CLI that extracts and converts assets from many PC and console games, with a subcommand per title: Amplitude and FreQuency (PS2), Interstate '76/'82, Incoming (PC/Dreamcast), Max Payne 1-2, Extreme-G 1-2 (N64/PC), Tony Hawk's Pro Skater 2 (PC), The Sopranos: Road to Respect, Tone Sphere, jubeat plus, REFLEC BEAT plus, pop'n rhythmin and Marmalade SDK titles.
 - [Niche-Studio-Weirdo](https://github.com/Jannabie/Niche-Studio-Weirdo) - Toolset for extracting, translating and rebuilding Japanese visual novel resources across many engines (Alicesoft, Buriko, Diesel, EntisGLS, FVP, Leaf, Luca System, Malie, Minato, Minori, N2System, YU-RIS, rUGP, HuneX Tsukihime/Mahoyo, Lithium 3DS and more).
+- [Nisto/extractors](https://github.com/Nisto/extractors) - Assorted Python extraction scripts for individual games.
+  - Games: Elder Gate (SDD), Harvest Moon (ARC), Lost Kingdoms (PPS), Nanobreaker (IRXPACK), Nintendo Puzzle Collection (MusyX), Silent Hill 3 and 4 (SD), Skies of Arcadia (info), Suikoden 4 (TRG).
+- [allrip](https://github.com/suppertails66/allrip) - C++ suite of resource extractors for Microsoft Atlas framework files (Davidson educational games such as Math Blaster), Candy Land Adventure, Humongous Entertainment SCUMM titles, The Indian in the Cupboard, Lego Island (mostly broken) and the later Mohawk-engine Carmen Sandiego games.
 
 #### Noesis / 3ds Max / Format Script Packs
 
@@ -1107,6 +1141,7 @@
 - [ps3iso-utils](https://github.com/bucanero/ps3iso-utils) - Command-line utilities for extracting, rebuilding, splitting, and firmware-patching PS3 ISO disc images (`extractps3iso`/`makeps3iso`/`splitps3iso`/`patchps3iso`), including FAT32-compatible 4GB splitting.
 - [randovania](https://github.com/randovania/randovania) - A randomizer platform for a multitude of games, generating patched game files with randomized item/location placement.
 - [apollo-ps4](https://github.com/bucanero/apollo-ps4) - Apollo Save Tool for PS4, decrypting and editing save data for a wide range of games. See also [apollo-ps5](https://github.com/bucanero/apollo-ps5) for PS5 and [apollo-saves](https://github.com/bucanero/apollo-saves), the online save-game database backing the Apollo Save Tool family (PS3/PS4/PS5).
+- [apollo-psp](https://github.com/bucanero/apollo-psp) - Apollo Save Tool for PSP, from the same author as the PS3/PS4/PS5 versions.
 - [XGP-save-extractor](https://github.com/Z1ni/XGP-save-extractor) - Python script that extracts/backs up savefiles from Xbox Game Pass for PC (UWP/WGS container) games, producing a ZIP per save that can usually be dropped straight into the Steam/Epic version's save directory.
   - Games: 40+ titles including Forza Horizon 5, Starfield, Palworld, Persona 5 Royal/Tactica, Lies of P, Hades, Doom Eternal, Final Fantasy XV, Yakuza 0, Manor Lords, and more.
 - [XblContainerReader](https://github.com/LukeFZ/XblContainerReader) - CLI tool and library (LibXblContainer) to parse and interact with UWP/Xbox Game Pass save game containers (`containers.index`), covering many different games that use this container format.
@@ -1123,7 +1158,16 @@
 - [PSXMC](https://github.com/Uncle-Uee/PSXMC) - .NET desktop memory card tool for PS1 (DuckStation) and PS2 (PCSX2) cards: dual-pane editor to copy and move saves, plus creation of new cards (raw/GME/VGS/PSX; PS2 8-64 MB or folder).
 - [arcadeutils](https://github.com/DragonMinded/arcadeutils) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FDragonMinded%2Farcadeutils)) - Python utilities for working with various arcade binaries, including generic binary patching and compression helpers used across several arcade-game modding projects.
 - [save-file-converter](https://github.com/euan-forrester/save-file-converter) - Web-based converter for the save files of retro consoles, to and from the formats used by emulators, flash cartridges and MiSTer.
+- [psx_mc_cli](https://github.com/G4Vi/psx_mc_cli) - Cross-platform Perl command-line utilities (CPAN `PlayStation::MemoryCard`) for working with PS1 memory card files.
+- [ra_mp64_srm_convert](https://github.com/drehren/ra_mp64_srm_convert) - Rust converter between RetroArch Mupen64+ `.srm` files and separate N64 saves (`.eep`, `.mpk`, `.sra`, `.fla`), with GUI and web companions.
+- [saveswap](https://github.com/ssokolow/saveswap) - Python tool for swapping the endianness of save data dumped from Nintendo 64 cartridges.
+- [gbaconv-web](https://github.com/Thysbelon/gbaconv-web) - WebAssembly build of gbaconv, converting libretro VBA-M/VBA-Next saves and 44vba `.4gs`/`.4gz` saves to standard GBA `.sav` and back.
+- [SED-PC](https://github.com/BrianBTB/SED-PC) - PC (Windows/Linux) PSP savedata encrypter/decrypter, built on libkirk and PPSSPP's sceChnnlsv.
+- [ClassicEditionTools](https://github.com/JanErikGunnar/ClassicEditionTools) - Python scripts converting NES Classic Edition SRAM saves (zero-padded with a SHA-1 prefix) to and from common emulator saves such as FCEUX.
+- [ES3KeyExtractor](https://github.com/Henry1887/ES3KeyExtractor) - C tool that scans a Unity game's data folder or APK for the default EasySave3 encryption key, for decrypting `.es3` save files.
 - [3DS-Save-Editors-Library](https://github.com/Brionjv/3DS-Save-Editors-Library) - Visual Basic .NET collection of 3DS save editors for several games (Cave Story 3D, Battleground Z, Team Kirby Clash Deluxe, Marketcrashers, AR Games and the 3DS Camera/Sound data), for use with JKSM-extracted saves.
+- [CHDSharp](https://github.com/purelogiccode/CHDSharp) - Pure C# reader and writer for MAME CHD (Compressed Hunks of Data) images (versions 1 to 5, all codecs, parent/child chains, metadata, extraction and creation).
+- [VideoGameFileSystemParser](https://github.com/purelogiccode/VideoGameFileSystemParser) - .NET library that parses the file systems of console disc images (CHD, ISO and raw sectors) for 35 formats including PlayStation, Xbox, Dreamcast, CD-i, 3DO and Pippin.
 
 #### Emulators & TAS Tools
 

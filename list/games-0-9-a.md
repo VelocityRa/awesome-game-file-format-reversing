@@ -378,16 +378,21 @@
 - [io_thps_scene](https://github.com/denetii/io_thps_scene) - Blender import/export addon for the Tony Hawk's Pro Skater (THPS) scene format.
 - [THPS-Level-Editor](https://github.com/Vadru93/THPS-Level-Editor) - Level editor for Tony Hawk's Pro Skater games.
 - [WAD-Tool](https://github.com/DCxDemo/WAD-Tool) - Packer/unpacker for Neversoft's "Big Guns" engine WAD files.
+- [Queen-Bee](https://github.com/Nanook/Queen-Bee) - C# editor and explorer for Neversoft `.pak` archives and QB script/data files (zlib-compressed, endian-aware) from Guitar Hero and Tony Hawk games.
 - [LegacyThps](https://github.com/DCxDemo/LegacyTHPS) - Collection of Neversoft THPS tools accumulated over the years, including ThpsQScriptEd (qScript compiler/decompiler), ThpsFontEd (bitmap font editor), and ThpsTrigEd (TRG trigger-file parser for the "Big Guns" engine).
 - [KAT2WAV](https://github.com/DCxDemo/KAT2WAV) - Converts the KAT and XSB soundbank container formats used by Treyarch's Dreamcast and Xbox ports of Tony Hawk's Pro Skater and THPS2X to WAV.
 - [rme-formats](https://github.com/Kalmarv/rme-formats) - Rust library that reads Tony Hawk: Shred (PS3, 2010) game files from Robomodo's RME engine.
   - Formats: PAK v4, level meshes (`.scp`, `.mlp`, `.mmp`, `.mgp`), skin meshes, material banks, texture headers (`.thp`, `.txp`), `MAIN.DB`.
 - [qb-tools](https://github.com/chc/qb-tools) - Tools for Neversoft QB script and archive formats (tested on THPG and THAW PC): converts between the token-dump and symbol-dump QB formats, decompiles QB to readable Q, unpacks and builds PAK/PAB/PRE archives and extracts PS2 HED/WAD files.
+- [NeverScript](https://github.com/byxor/NeverScript) - Go compiler for NeverScript, a language targeting Neversoft's QB scripting engine (tested on THUG2 and THPS4, aimed at THPS3, THPS4, THUG1 and THUG2), with a PRE/PRX archive generator. The QB decompiler is not implemented.
+- [qb (THUG 2)](https://github.com/LeonBlade/qb) - C++ compiler/decompiler for Tony Hawk's Underground 2 QB script files, with a documented opcode table.
+- [thug2parked](https://github.com/LeonBlade/thug2parked) - C tool for building Tony Hawk's Underground 2 parks outside the in-game editor (eg. stacking pieces), working on the park file structures; work in progress.
 
 ##### Ghostbusters
 
 - [Gibbed.Ghostbusters](https://github.com/gibbed/Gibbed.Ghostbusters) - Tools and code for use with Ghostbusters: The Video Game (2009).
 - [gbtvgr-py](https://github.com/ghostbusters-modding/gbtvgr-py) - Python package and CLI with codecs for Ghostbusters: The Video Game Remastered: `.POD` archives, `.tex` textures (DDS/PNG), `.smb` meshes (OBJ), `.bst` sets, `.lvl` levels and `.cib` character definitions.
+- [dante-toolkit](https://github.com/ghostbusters-modding/dante-toolkit) - Python assembler, disassembler, decompiler, compiler and headless VM for the compiled Dante scripting modules (`world/*.dante` in `COMMON.POD`) of Ghostbusters: The Video Game Remastered; round-trips all 21 modules byte-identically.
 
 ##### A Series of Unfortunate Events
 
@@ -398,6 +403,11 @@
 - [spidey-decomp](https://github.com/krystalgamer/spidey-decomp) - Decompilation of Neversoft's Spider-Man (PC port), useful for studying formats and game internals.
 - [spidey-tools](https://github.com/krystalgamer/spidey-tools) - Companion tools for Neversoft's Spider-Man (PS1/PSX), alongside spidey-decomp.
   - Tools: PKR/PSX file extractors, texture repacker, save editor, TRG dumper/disassembler (WIP).
+- [spidey2000-tools](https://github.com/KaikoClanworth1/spidey2000-tools) - Blender add-on (`io_spiderman2000`) and extraction tools for Spider-Man (2000, PC): browses `data.pkr`, imports maps, models and textures, and extracts audio and video.
+
+##### Spider-Man: Shattered Dimensions (Beenox)
+
+- [decompress_pkz](https://github.com/kran27/decompress_pkz) - Python script that decompresses Spider-Man: Shattered Dimensions `.pkz` files, detecting and removing fragments automatically.
 
 ##### Spider-Man: The Movie (Treyarch)
 
@@ -456,6 +466,10 @@
 
 - [twinspri-rom-extractor](https://github.com/DrRetroMod/twinspri-rom-extractor) - Python script to extract MAME-compatible ROM archives from the DotEmu re-release of Twinkle Star Sprites.
 
+#### Age of Mythology
+
+- [Age-Of-Mythology-Retold-Modding-Scripts](https://github.com/robert-d-schultz/Age-Of-Mythology-Retold-Modding-Scripts) - Blender scripts importing and exporting Age of Mythology: Retold `.tmm` models and `.tma` animations, with 010 Editor templates for the formats.
+
 #### Snail Games (Age of Wushu)
 
 - [wushu-utils](https://github.com/Ersanio/wushu-utils) - Wushu.Utils.Package tool to unpack and repack Age of Wushu's `.package` archive files.
@@ -471,6 +485,7 @@
 #### DivoGames (AirStrike 3D)
 
 - [airstrike3d-tools](https://github.com/e-gleba/airstrike3d-tools) - Reverse-engineering toolkit for the AirStrike 3D series (AirStrike 2, AirStrike 2 D3D8, AirStrike II: Gulf Thunder, Space Strike): Python scripts for the `.apk` archive format, bidirectional `.mdl` model/OBJ conversion, a level viewer, and save file decryption and preview, plus Ghidra projects for engine analysis.
+- [as3dtools](https://github.com/modeco80/as3dtools) - C++ libraries and tools for AirStrike 3D game files, with libas3d reading and writing PAK archives (as3dpak) and SCR structures, plus an ImHex pattern.
 
 #### Akella
 
@@ -496,6 +511,7 @@
 #### Acquire (Akiba's Trip)
 
 - [Akiba-Tools](https://github.com/Aclios/Akiba-Tools) - Modding tools for Akiba's Trip, including a volume archive extractor/repacker.
+- [samurai](https://github.com/descawed/samurai) - Rust tools for Way of the Samurai (2002): list/unpack/pack `volume.dat` and `MODULE.BIN`, convert textures, and convert and format script files.
 
 #### Alchemy Factory
 
@@ -513,6 +529,11 @@
 
 - [Allods Resource Exporter](https://github.com/enoly/allods-resource-exporter) - Python library and CLI that inspects and exports Allods Online resources: PAK/LocPack archives, meshes to OBJ, textures to PNG/DDS, models, terrain and animations to GLB, UI definitions, atlases and texts.
 - [Allods Data Viewer](https://github.com/DarkyAndSparky/allods-data-viewer) - Rust viewer, extractor and converter for Allods Online archives, localization, textures, audio, video and models; CLI plus Tauri desktop app (early development).
+- [AllodsOnlineEditorTools](https://github.com/paulus-allods/AllodsOnlineEditorTools) - C# CLI that unpacks Allods Online client `.bin` databases (from folders or `.pak` archives) to JSON/XML across client versions 1.1.02.0 to 14.0 with cross-version struct casting, inspects them, converts `.bin` textures to DDS/PNG, and zlib-compresses/decompresses game files.
+- [AllodsOnlineDatabaseUnpacker](https://github.com/paulus-allods/AllodsOnlineDatabaseUnpacker) - C# unpacker for the Allods Online 1.1.02.0 client databases, built against the community Helper archive.
+- [allods blender-import](https://github.com/paulus-allods/blender-import) - Blender add-on (tested on 2.90) that imports Allods Online `.bin` geometry using its `.xdb` metadata file.
+- [AODataViewer](https://github.com/mrkriv/AODataViewer) - C# viewer for Allods Online client resources: text, geometry (without skeleton) and textures.
+- [AllodsTextsEditor](https://github.com/Sorok-Dva/AllodsTextsEditor) - Electron tool that reads and edits the text files inside Allods Online's `Texts.pak` and recompiles the archive.
 
 #### Alone in the Dark
 
@@ -618,6 +639,7 @@
 #### Ape, Inc
 
 - [CoilSnake](https://github.com/pk-hack/CoilSnake) - EarthBound mod-making tool that deconstructs the game's assets into individual text and PNG files and builds a modified ROM from them.
+  - [EbProjectEditor](https://github.com/pk-hack/EbProjectEditor) - Java GUI editor for CoilSnake projects, distributed as part of CoilSnake.
 - [earthbound-script-dumper](https://github.com/CataLatas/earthbound-script-dumper) - EarthBound text script dumper.
 - [ebtexted](https://github.com/PKHackers/ebtexted) - Tomato's EarthBound text editor.
 - [EBME](https://github.com/Supremekirb/EBME) - GUI editor for EarthBound's overworld areas.
@@ -694,6 +716,11 @@
 
 - [A2.APK.Tool](https://github.com/Ekey/A2.APK.Tool) - Tool for extracting APK archives from Archlord 2.
 - [mu-file-viewer](https://github.com/beater-studios/mu-file-viewer) - Web-based viewer for MU Online game assets; browse and preview textures, 3D models, images, audio, and fonts directly in the browser.
+- [mu-importer](https://github.com/Duude92/mu-importer) - Unity plugin that imports MU Online resources (BMD, OBJ, OZJ, OZT and ATT files) into a project.
+
+#### Ares Chronicles
+
+- [AresChroniclesDumper](https://github.com/barncastle/AresChroniclesDumper) - Extracts and converts the customised Unity AssetBundles of Ares Chronicles (bit-twiddled header replacing the standard Unity one, XOR-ciphered block info).
 
 #### Argentum Online
 
@@ -771,6 +798,9 @@
 
 - [kn5-converter](https://github.com/RaduMC/kn5-converter) - Command-line 3D model converter for Assetto Corsa's KN5 format.
 - [AcTools](https://github.com/gro-ove/actools) - C# libraries and apps for Assetto Corsa, including the Content Manager launcher: AcTools reads and edits common AC files (KN5 models, car and track data), with showroom renderers for skins and previews, content repair, and an FMOD soundbank player.
+- [AssettoCorsaFmodParser](https://github.com/compujuckel/AssettoCorsaFmodParser) - Rough .NET tool parsing Assetto Corsa FMOD `.bank` sound banks: extracts samples, writes structure and sample reports, and rebuilds a bank with near-identical stereo samples downmixed to mono.
+- [io_import_accsv](https://github.com/leBluem/io_import_accsv) - Blender add-on that imports and exports Assetto Corsa AI lines (`ideal_line`, `fast_lane`, `pit_lane` `.ai`) and `side_l`/`side_r`/`groove` CSV files.
+- [ac_tools_cmd](https://github.com/leBluem/ac_tools_cmd) - Command-line tools for Assetto Corsa: `acd_file` packs and unpacks car `data.acd`, `kn52fbx` converts `.kn5` models to FBX, `kn5FIX_by_INI` patches material alpha and transparency flags, plus `KN5Join` and the ksEditor wrapper for building KN5s from FBX.
 
 #### Atlus
 
@@ -864,6 +894,8 @@
 - [MassPACReplacer](https://github.com/ShrineFox/MassPACReplacer) - Command-line tool that mass extracts or replaces files across multiple Atlus archives (`.bin`, `.arc`, `.pac`, `.pak`) at once, built on AtlusFileSystemLibrary.
 - [P4GPS_ModelEditor](https://github.com/ShrineFox/P4GPS_ModelEditor) - Edits values in Persona 4 Golden's `ps_model.bin` (from `facility/cmbroot.arc`), including Persona offset, scale, rotation, opacity and color for the Fusion and Compendium views.
 - [PersonaSpriteTools](https://github.com/Secre-C/PersonaSpriteTools) - Scripts that deconstruct Atlus SPD and SPR sprite containers into separate sprite entries and textures, plus a Python library for the sprite file formats.
+- [P5R-Shop-Editor](https://github.com/Secre-C/P5R-Shop-Editor) - C# GUI for editing the regular shops of Persona 5 Royal in `FCLTABLE.BIN`.
+- [EvtDumper](https://github.com/Secre-C/EvtDumper) - C# CLI that decompiles all Persona 5 `.evt`, `.ecs` and `.lsd` event files from unpacked CPKs into text files using EvtTool.
 - [P5-Table-Editor](https://github.com/SeppNel/P5-Table-Editor) - Tool for editing Persona 5 `.ftd` and `.ctd` table files, e.g. for translation.
 - [P5RTableEditor](https://github.com/AlexanderCarlisi/P5RTableEditor) - Java app for editing Persona 5 Royal PC data tables. Supports `PERSONA.TBL` (Persona registry, party member Personas) and `UNIT.TBL` (party members, enemy data).
 - [P5FTDStringConverter](https://github.com/DeathChaos25/P5FTDStringConverter) - Converts to and from Persona 5 pointer-based text FTD files, using Amicitia.IO and Atlus-Script-Tools.
@@ -874,11 +906,18 @@
 - [BamEditor](https://github.com/pionome/BamEditor) - Unpacker/repacker for BAM and BAM2 model archives found in Persona Q, Persona Q2, SMT IV, SMT IV Apocalypse and Etrian Odyssey games.
   - [AmdTools](https://github.com/pionome/AmdTools) - Tools for unpacking Persona 4 Golden AMD files and the files inside them.
   - [BedTools](https://github.com/pionome/BedTools) - Tools for unpacking Persona 3 and Persona 4 `bed`, `epl` and `effect_epl` files.
+- [P4GFusionEditor](https://github.com/pionome/P4GFusionEditor) - Editor for Persona 4 Golden's `fclCombine` fusion table `.ftd` files from `init_free.bin`.
+- [PersonaMapEditor](https://github.com/pionome/PersonaMapEditor) - Editor for Persona 3 map files (Persona 4 planned), with a map display and bundled Persona 3 FES data.
+- [pomidor](https://github.com/pionome/pomidor) - Mass-replaces character models in Persona 4 Golden from their `.mds` files while keeping the original animations.
+- [RmdTextureFix](https://github.com/pionome/RmdTextureFix) - Fixes broken in-game shadows caused by custom textures in `.rmd` model files.
+- [SprExtractor](https://github.com/pionome/SprExtractor) - Extracts all sprites from a Persona 3/4 `.spr` file as image files.
+- [nocturne-unpack](https://github.com/patodois/nocturne-unpack) - Rust library and CLI for Shin Megami Tensei III Nocturne HD Remaster (Steam): reads the UnityFS asset bundles (including DLC) and exports demons and fields with skeletal animation to glTF.
 - [plgtools](https://github.com/alama/plgtools) - Initial research into Atlus' PLG format: `plgthing` converts PLG objects to PNG/SVG/PLY, plus a `plg.bt` 010 Editor binary template.
 - [plgtool](https://github.com/rirurin/plgtool) - Converts JSON exports of Persona 3 Reload PLG files (exported from Blender) to the `.uasset` format.
 - [smtv.saveutil](https://github.com/zarroboogs/smtv.saveutil) - Save decryption and encryption utility for Shin Megami Tensei V (`SysSave`, `GameSaveXX`, `AutoSaveXX`).
   - [smt3hdpc.saveutil](https://github.com/zarroboogs/smt3hdpc.saveutil) - Save decryption and encryption utility for the PC version of Shin Megami Tensei III HD Remaster (`SMT3HDDATA.sav`).
 - [Anm-Color-Editor](https://github.com/teolicht505/Anm-Color-Editor) - GUI editor for the colors stored in Persona 3 FES `.anm` files, with drag and drop.
+- [persona-3-reload-save-editor](https://github.com/RealDarkCraft/persona-3-reload-save-editor) - Python command-line save editor for Persona 3 Reload (PC): edits money, names, character stats, playtime, social rank and position, with automatic backups. Written for older saves; newer saves reportedly shifted their IDs.
 
 #### ATOM Team (Atom RPG)
 

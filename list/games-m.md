@@ -34,6 +34,15 @@
 - [mvl_preview](https://github.com/Manicsteiner/mvl_preview) - GUI viewer for MAGES. engine `.mvl` character tachie/sprite files from console releases (2016 onward), also reading Kaleido ADV Workshop's decompiled `.psb.m` character JSON exports; a console-focused counterpart to ChaosChildPCTools' PC-version `.mvl` handling above.
 - [RNE_image_converter](https://github.com/Manicsteiner/RNE_image_converter) - Image conversion tool for several MAGES./5pb. PS3 and PS Vita releases from 2012-2014, including Robotics;Notes, Chaos;Head Love Chu Chu, Memories Off 6/7, and multiple Steins;Gate PS3 editions; adapted and extended from wetor's original script.
 
+#### Magic & Mayhem
+
+- [MMSprite](https://github.com/sapphire-bt/MMSprite) - JavaScript and Python plugins that read the image data of Magic & Mayhem (Duel: The Mage Wars) `.spr` sprite files, ported from a C routine, with notes on the `.ani`, `.map`, `.evt` and `.mps` files and a map format write-up.
+
+#### Magic School Bus
+
+- [msb-knowwonder-research](https://github.com/HerbFargus/msb-knowwonder-research) - Notes and Python tools for KnowWonder's six Magic School Bus mTropolis games: readers for mTropolis data objects, Miniscript modifier disassemblers and KnowWonder plug-in payload parsers.
+- [msb-solar-system-research](https://github.com/HerbFargus/msb-solar-system-research) - Research notes and Ghidra scripts on The Magic School Bus Explores the Solar System (Microsoft, 1994) and its Microsoft Picture Animation Manager (MSPAM) runtime, data and scripting.
+
 #### Magicraft
 
 - [Game-Save-Editor-Magicraft](https://github.com/KatahdinOutpost/Game-Save-Editor-Magicraft) - Browser-based save editor for Magicraft that decodes the XOR-encrypted `WorldData` save files to JSON for editing and re-encrypts them on save.
@@ -53,6 +62,11 @@
 #### Marvel Heroes
 
 - [MHDataParser](https://github.com/Crypto137/MHDataParser) - C# parser for the client data files of Marvel Heroes (tested mainly on 1.52.0.1700, other 2016-2017 versions should work) that writes them out as human-readable TSV/JSON; includes ImHex `.hexpat` patterns for every file type.
+- [OpenCalligraphy](https://github.com/Crypto137/OpenCalligraphy) - C# read-only data browser for the Calligraphy data framework of Marvel Heroes, with search and locale support; works with client versions from 1.9 on.
+- [MHSqlitePakRepacker](https://github.com/Crypto137/MHSqlitePakRepacker) - C# converter from the legacy SQLite-based Gazillion pak archives (`mu_cdata.sip`) of older Marvel Heroes versions to the pak format used from 1.29 on.
+- [MHTextureManager](https://github.com/AlexBond2/MHTextureManager) - C# GUI for retexturing Marvel Heroes Omega 1.52: opens `TextureFileCacheManifest.bin`, exports and imports DDS/PNG textures, and applies or reverts texture mods.
+- [MHUpkManager](https://github.com/AlexBond2/MHUpkManager) - C# manager for Marvel Heroes Unreal Engine `.upk` packages (LZO-compressed bulk data, exported objects) with built-in DDS texture handling and an OpenGL preview.
+- [MHString2JSON](https://github.com/mikwaldo/MHString2JSON) - C# drag-and-drop converter between Marvel Heroes `.string` localisation files and JSON.
 
 #### Supersonic Software (Mashed)
 
@@ -118,6 +132,8 @@
 
 - [Simitone](https://github.com/riperiperi/Simitone) - Re-implementation of The Sims 1 based on FreeSO, parsing original Sims game data files (IFF/FAR proprietary formats).
 - [SimObliterator Suite](https://github.com/DnfJeff/SimObliterator_Suite) - Python IFF editor and analyzer for The Sims 1 (Windows desktop app plus browser viewers): parses IFF, FAR1, FAR3 and DBPF archives with 38 chunk parsers, disassembles BHAV behaviors, edits object SLOT/TTAB data and saves, exports sprites (PNG) and meshes (glTF/GLB), and audits STR# localization.
+- [SimsFileExplorer](https://github.com/DnfJeff/SimsFileExplorer) - Lightweight read-only explorer for The Sims 1 `.far` archives and `.iff` resource contents, with metadata and raw data inspection.
+- [TheSimsOpenTechDoc](https://github.com/DnfJeff/TheSimsOpenTechDoc) - Technical documentation for The Sims (2000) file formats, resource structures (FAR archives, IFF) and modding workflows.
 
 ##### The Sims Bustin' Out
 
@@ -140,12 +156,14 @@
 - [Sims-4-Modding-Docs](https://github.com/zmilla93/Sims-4-Modding-Docs) - Archive of official Maxis/EA Sims 4 modding documentation (the original Custom Content Guide, forum discussions, and binary templates for .package resource formats), preserved from now-defunct forum pages via the Internet Archive.
 - [Sims4Tools](https://github.com/s4ptacle/Sims4Tools) - The Sims 4 modding library and tool suite (S4PE package editor and related tools) for reading/writing DBPF .package resource files; actively maintained continuation of the now-deprecated [Kuree/Sims4Tools](https://github.com/Kuree/Sims4Tools).
 - [Binary-Templates](https://github.com/Llama-Logic/Binary-Templates) - 010 Editor binary templates for Sims 4 resources (CAS parts, object definitions, tuning, geometry, clips, string tables), with notes on game file geography and locale codes.
+- [LlamaLogic](https://github.com/Llama-Logic/LlamaLogic) - Modernised .NET libraries for The Sims 4: LlamaLogic.Packages reads and writes `.package` files (successor to s4pi in Sims4Tools) and LlamaLogic.Protobuf handles the game's protobuf data; published on NuGet.
 
 ##### The Sims Online
 
 - [Project Dollhouse](https://github.com/Afr0Games/Project-Dollhouse) - Reconstruction of The Sims Online from the ground up in C#, requiring the original TSO client assets to run alongside its Docker-based server implementation.
 - [FreeSO](https://github.com/riperiperi/FreeSO) - Open-source re-implementation of The Sims Online, reading the original game's client assets.
   - [TSO-Version-Patcher](https://github.com/riperiperi/TSO-Version-Patcher) - .NET Core filesystem patcher (based on bsdiff) for patching a The Sims Online client back to an earlier version (e.g. v1.1239.1.0 to N&I) needed to run against FreeSO.
+- [SimsCraft](https://github.com/tonytins/SimsCraft) - Open-source Swift reimplementation of The Sims Online (Beta, Base Game and New & Improved) with independent packages for the file formats, content and the SimAntics VM.
 
 ##### MySims
 
@@ -198,6 +216,8 @@
 - [mercs2-wad-simulator](https://github.com/Mercenaries-Fan-Build/mercs2-wad-simulator) - Rust workspace for Mercenaries 2 WAD analysis, asset extraction and Xbox-to-PC conversion, including a `wad_simulator` validator for WAD structure and asset hashes and the `qm` linter/builder for Shipment mod packages.
 - [mercs2-tools-gfxforge](https://github.com/loganw234/mercs2-tools-gfxforge) - Stdlib-only Python tool for authoring Scaleform GFx 2.x `.gfx` movies (vector shapes, text, AVM1 scripts) without Adobe tools, built for Mercenaries 2 HUD/UI modding.
 - [notes-on-the-released-game](https://github.com/Mercenaries-Fan-Build/notes-on-the-released-game) - Research notes, format documentation and tooling for Mercenaries 2 (PC), including a legacy Python pipeline that decodes WAD assets to glTF/PNG, from the same author as mercs2-wad-simulator.
+- [mercs2-tools-gfxtool](https://github.com/loganw234/mercs2-tools-gfxtool) - Rust CLI that locates, inspects, extracts and re-injects Scaleform `.gfx`/SWF movies in the Mercenaries 2 (PC) `vz.wad`, writing a `vz-patch.wad` overlay; builds on the `mercs2_formats` crate of mercs2-wad-simulator.
+- [mercs2-modkit](https://github.com/Mercenaries-Fan-Build/mercs2-modkit) - Tauri (Rust + Vue) desktop mod manager that loads mods (manifest.json plus raw assets), detects asset types from UCFX headers, flags assets claimed by several mods (Pandemic hash keys), and assembles SGES-compressed `vz-patch.wad` files with the mercs2_formats crate, validated with wad_simulator.
 
 #### MercurySteam
 
@@ -215,6 +235,9 @@
 ##### Scrapland
 
 - [ScrapHacks](https://github.com/ReScrap/ScrapHacks) - Reverse-engineering notes and tools for Scrapland: `scrapper.py` extracts and repacks `*.packed` archives, a work-in-progress parser for the game's chunked model/animation/map format, a save-to-JSON converter, and Frida and radare2 scripts plus Python documentation for the in-game scripting system.
+- [level_viewer](https://github.com/ReScrap/level_viewer) - Rust/Bevy viewer for American McGee's Scrapland: loads `.packed` archives, parses the SM3, CM3, DUM, AMC and EMI formats, renders levels with materials and lightmaps, inspects nodes and collision, and exports to Blender.
+- [Localizer](https://github.com/ReScrap/Localizer) - Rust CLI that decodes and encodes Scrapland localisation files (UTF-16BE characters with a `0x01` prefix) so non-ASCII text can be edited; replaces the older Python [Scrapland-Localisation-Tools](https://github.com/ReScrap/Scrapland-Localisation-Tools).
+- [Notes](https://github.com/ReScrap/Notes) - mdBook notes on Scrapland engine internals, including the chunked formats, `.packed` archives, AI nodegraph and MultiSpriteTable file formats.
 
 #### Archetype Interactive (Meridian 59)
 
@@ -234,6 +257,7 @@
 #### Mewgenics
 
 - [mewgenics_analysis](https://github.com/p0lymeric/mewgenics_analysis) - Scripts and ImHex patterns for Mewgenics game data and saves: a Python save parser matching the patterns, dumps and reverse engineering of the pedigree hash and inbreeding calculations, plus a hook DLL for in-game data exploration.
+- [mewgenics-cat-rig-creator](https://github.com/leonmustdie/mewgenics-cat-rig-creator) - Python tool that reads Mewgenics `resources.gpak` and `.sav` files and turns the cats in a save into posable Adobe Animate (XFL) rigs, resolving coat colours from the save and optionally including the game's own animations.
 
 #### Microids
 
@@ -251,6 +275,7 @@
 
 - [Civilization (SNES) Static Recomp](https://github.com/Junior-Jones/Civilization-SNES-Static-Recomp) - Static recompilation of the SNES port of Sid Meier's Civilization into a native Windows executable; no ROM included.
 - [civ7-save-parser](https://github.com/pydt/civ7-save-parser) - Node.js parser for Civilization VII `.Civ7Save` files, usable as a module.
+- [civ6-save-parser](https://github.com/pydt/civ6-save-parser) - Node.js parser for Civilization VI `.Civ6Save` files that outputs the decoded save data and the compressed payload.
 
 ##### X-COM (UFO Defense / Terror from the Deep)
 
@@ -378,6 +403,7 @@
 - [Composer (XboxChaos)](https://github.com/XboxChaos/composer) - Extracts audio from Halo 4's `soundbank.pck` and `soundstream.pck`, with bundled helper utilities to convert the extracted files to common formats.
 - [aera](https://github.com/paleauraaaa/aera) - Standalone renderer for Halo 1 maps, reading original Xbox build (`cachebeta.exe`) map files with in-progress support for Gearbox PC and MCC map formats.
 - [Composer (Sigmmma)](https://github.com/Sigmmma/composer) - Standalone music player that reads and plays Halo 1's `sound`/`sound_looping` tag files directly, reproducing the game's dynamic music system outside the game.
+- [Halo-1-sound-tag-converter](https://github.com/StenApp/Halo-1-sound-tag-converter) - Python GUI that scans folders of Halo: Combat Evolved (PC 1.10) sound tags extracted with invader-extract and converts them to OGG/WAV, cutting loops and multipart sounds into single pieces or joining them.
 
 ###### Map Editing, Modding & DCC Tools
 
@@ -409,6 +435,8 @@
   - Built on [Reclaimer (Sigmmma)](https://github.com/Sigmmma/reclaimer) (Python library for creating/modifying Halo tag content), [Binilla](https://github.com/Sigmmma/binilla) (its generic visual editor for structures defined with the [Supyr Struct](https://github.com/Sigmmma/supyr_struct) binary serialization library), and [Arbytmap](https://github.com/Sigmmma/arbytmap) (bitmap conversion library handling raw and DXT1-5/DXN texture formats, swizzling, and mipmap generation).
   - Related: [Refinery](https://github.com/Sigmmma/refinery) (extractor for compiled Halo 1 Xbox/PC/CE/Demo/Yelo maps), [Librarian](https://github.com/Sigmmma/Librarian) (Halo CE tag <-> YAML converter for version-controlling mod projects), [Blendkrieg](https://github.com/Sigmmma/Blendkrieg) (Halo model importer/exporter for Blender), [Ghostbuster](https://github.com/Sigmmma/ghostbuster) (detects and fixes phantom BSP collision artifacts in `scenario_structure_bsp` tags), and [MEK](https://github.com/Sigmmma/mek) (installer bundling this whole toolchain).
 - [Halo 3 Map Variant Editor](https://github.com/twist84/map_variant_yaml_test) - Browser-based editor for Halo 3 Forge map variants that opens `.map`, `.mvar`, `.bin` or `.blf` files as YAML via a Rust/WebAssembly codec, resolves object and quota indices to tag names, and exports a new map-variant binary.
+- [Halo Map Studio](https://github.com/Sopitive/HaloMapStudio) - Standalone Rust map viewer and Forge editor for Halo: Reach, Halo 3, Halo 4 and Halo 2 Anniversary from the Master Chief Collection on PC: reads the game's own `.map` cache files, renders them with reverse-engineered lighting/materials, edits and saves `.mvar` map variants, and plays back Reach saved films.
+- [MVAR Studio](https://github.com/Sopitive/MapVariantEditor) - C# desktop editor for Halo: Reach Forge map variant `.mvar` files: edits object transforms, teams, labels and map metadata/boundaries, re-encodes MCC/Xbox-compatible files and exports object data to JSON.
 - [Alteration](https://github.com/Xenomega/Alteration) - Halo 3 modding tool (created in 2008) used by the modding community to research the game's file formats and modify or extract its assets, with map package support. Also includes HaloDevelopmentExtender, a library for talking to Xbox 360 development units over the debug socket (TCP 730).
 - [ScaleformTools](https://github.com/Sopitive/ScaleformTools) - Desktop editor for Halo MCC Scaleform UI assets: inspects and edits GFX/SWF layouts, decompiles and recompiles AS3 (AVM2) scripts, and edits UFG `.perm.bin`/`.temp.bin` texture packs with PNG/DDS import and export.
 - [AnvilDedicatedServer](https://github.com/yokimklein/AnvilDedicatedServer) (taken down; [mirror](https://github.com/Drakdodare/AnvilDedicatedServer)) - Modification for Halo Online (build 11.1.604673 cert_ms29) restoring missing dedicated-server hosting features, part of the Anvil Station project reviving the original Halo Online game.
@@ -470,10 +498,17 @@
   - Features: Model/instance placement, vertex buffer layout support, DDS texture repacking without re-encoding.
 - [forzatech-formats](https://github.com/Kalmarv/forzatech-formats) - Rust library that reads Forza Horizon 6 (ForzaTech) game files: encrypted containers, GeoChunk track archives, Grub bundles (`.modelbin`, `.swatchbin`, `.materialbin`, `.shaderbin`) and track placements (`.pgeo`, `.plib`, `.pvs`).
 - [ForzaPartTool](https://github.com/ryry2515/ForzaPartTool) - Windows editor for Forza Horizon 1 cars (Xbox 360, Xenia): 3D carbin viewer, part and custom model editing and DLC export, with Python libraries for the game's file formats.
+- [forza-xds-tool](https://github.com/ryry2515/forza-xds-tool) - Windows tool to view, convert and edit Forza Horizon 1 (Xbox 360) `.xds` textures and `.xdc` profile thumbnails (DXT5 and 8888 to PNG and back).
+- [forza-str-tool](https://github.com/ryry2515/forza-str-tool) - Dependency-free Python command-line tool to read, search, diff and edit Forza Horizon 1 `.str` (LSB2) string tables.
 - [driversf-forza](https://github.com/xob0t/driversf-forza) - Python pipeline that converts cars from Forza Horizon and Forza Motorsport 4 disc images into Driver: San Francisco (PC) cars.
 - [FH1-Map-Manager](https://github.com/CuteTenshii/FH1-Map-Manager) - Qt 6/C++20 viewer for the world of Forza Horizon (Xbox 360) read from an extracted disc: overlays gameplay objects, routes, collision, nav nodes and AI routes parsed from the game's XML, `.nav` and `.owt` files on its satellite map.
 - [carbin-garage](https://github.com/ItsNotPaths/carbin-garage) - Alpha cross-game car-archive editor for Xbox 360 era Forza titles (Forza Motorsport 4, Forza Horizon): imports cars, swaps parts between donors, retextures and deploys as a Forza Horizon DLC package.
 - [forzatech-localization-toolkit](https://github.com/7akeem0/forzatech-localization-toolkit) (taken down) - Reverse engineering documentation and tools for ForzaTech engine's text/localization system (string tables, font formats, UI archives), covering Forza Horizon 4/5/6 and Forza Motorsport.
+- [fh1-mapdecomp](https://github.com/ItsNotPaths/fh1-mapdecomp) - Python extractor for the Colorado open-world map of Forza Horizon 1 (Xbox 360): decodes the formats scattered across the disc's `bin.zip` (230,057 entries), reconstructs the world and exports a Blender scene plus JSON/NPZ intermediates.
+- [forza4mania](https://github.com/ItsNotPaths/forza4mania) - Nim GUI that ports Forza Motorsport 4 tracks to Trackmania 2020 maps: reads FM4 geometry (Forza-X360-IO, libmspack LZX), chunks it spatially, exports FBX through headless Blender and builds `.Item.Gbx` and `.Map.Gbx` files with tm2020-freeporter.
+- [ForzaCarCloner](https://github.com/soulbrix/ForzaCarCloner) - Python toolset for Forza Motorsport 4 (Xbox 360) that clones cars and edits car, engine and upgrade data inside the game's `.SLT` (SQLite) databases, handling dependent tables, ID collisions and backups.
+  - [FM4CarDatabaseEditor](https://github.com/soulbrix/FM4CarDatabaseEditor) - Windows follow-up from the same author for editing and extending cars, engines, drivetrains and upgrade levels across the MAIN and DLC SLT databases, including creating new databases.
+- [forza-career-overhaul](https://github.com/snakeed/forza-career-overhaul) - Python/C# tooling and docs for building a career mod for Forza Motorsport (2023, Steam): spec-to-kit generators that edit the installed gamedb and cache files (with the game's CMS crypto and hash-manifest handling), AI field, car and series data.
 
 ##### Age of Empires
 
@@ -548,6 +583,7 @@
 
 - [HydroThunderTool](https://github.com/pakahenepy/HydroThunderTool) - Single-file stdlib Python tool for Hydro Thunder (PC, Midway/Eurocom 2000): unpacks `Hydro.fsd` (EDL1 Huffman+LZ codec), recovers 536 of 542 original filenames from `HYDRO.EXE` and converts the EGF UI, world and track-surface textures (3dfx Glide formats) to PNG.
 - [HydroThunder-TimeTool](https://github.com/AkBKukU/HydroThunder-TimeTool) - Exports and imports the high-score times of Hydro Thunder Arcade as CSV by reading the raw data stored at the end of a full hard-drive image (not CHD).
+- [HydroTexture_Hurricane](https://github.com/pakahenepy/HydroTexture_Hurricane) - Noesis Python script that views the textures of Hydro Thunder Hurricane (Xbox 360) in standard formats, after isolating them from the main APF file with HyperLib's extractor.
 
 ##### Mortal Kombat
 
@@ -557,6 +593,7 @@
 - [SSFExplorer](https://github.com/ermaccer/SSFExplorer) - Tool to view and edit Mortal Kombat PS2-era archive files.
 - [rewolf-mortal-kombat](https://github.com/rwfpl/rewolf-mortal-kombat) - Parser for Mortal Kombat's GRA graphics resource files (compressed sprites and palettes). See also the companion [rewolf-mortal-kombat-viewer](https://github.com/rwfpl/rewolf-mortal-kombat-viewer), a viewer for the uncompressed GRA files it produces.
 - [mksf-modding-tools](https://github.com/Drak3Dev/mksf-modding-tools) - Blender add-on and tools for Mortal Kombat: Special Forces (PS1) that import character models (`.skn`), textures, levels, collision, enemies, items and lights from the disc image and write edits back to a copy of it.
+- [mksftool](https://github.com/ermaccer/mksftool) - File extractor and converter for Mortal Kombat: Special Forces (PS1): CDF archives, TXD texture dictionaries (to BMP) and SKN character models (to OBJ + MTL).
 
 ##### NARC
 
@@ -687,16 +724,23 @@
 - [libanvil](https://github.com/majestic53/libanvil) - C++ library for reading and writing Minecraft's Anvil region-file format. (Archived.)
 - [rpw (Resource Pack Workbench)](https://github.com/mcRPW/rpw) - Standalone application for editing and managing Minecraft resource packs.
 - [MCEdit-Unified](https://github.com/Podshot/MCEdit-Unified) - Combined MCEdit and Pymclevel world editor for Minecraft Java Edition; reads and edits chunk/region world save data for large-scale terrain and structure editing.
+- [MCEdit](https://github.com/mcedit/mcedit) - Original MCEdit 1.0 Python world editor for Minecraft (no longer developed), the base of MCEdit-Unified.
+- [pymclevel](https://github.com/mcedit/pymclevel) - Python library for reading and editing Minecraft Alpha, Indev and Creative levels, with the `mce.py` command-line editor; the world-format library behind MCEdit.
 - [Amulet Editor](https://github.com/Amulet-Team/Amulet-Map-Editor) - Actively maintained Minecraft world editor/converter supporting all versions since Java 1.12 and Bedrock 1.7, the spiritual successor to MCEdit. Reads and writes world/chunk save data through its own library stack: [Amulet-Core](https://github.com/Amulet-Team/Amulet-Core) (Java/Bedrock save format I/O), [PyMCTranslate](https://github.com/Amulet-Team/PyMCTranslate) (cross-version block/entity/biome translation), [Amulet-NBT](https://github.com/Amulet-Team/Amulet-NBT) (binary/stringified NBT library), and [Minecraft-Model-Reader](https://github.com/Amulet-Team/Minecraft-Model-Reader) (block model/resource pack reader).
   - In-development rewrite: [Amulet-Editor](https://github.com/Amulet-Team/Amulet-Editor) reimplements the same editor on a new modular library stack — [Amulet-Level](https://github.com/Amulet-Team/Amulet-Level) (world/structure API), [Amulet-Anvil](https://github.com/Amulet-Team/Amulet-Anvil) (Java Anvil region format), [Amulet-LevelDB](https://github.com/Amulet-Team/Amulet-LevelDB) (Mojang's modified LevelDB for Bedrock worlds), [Amulet-Game](https://github.com/Amulet-Team/Amulet-Game) (per-version data translation), and [Amulet-Resource-Pack](https://github.com/Amulet-Team/Amulet-Resource-Pack) (resource pack parsing) — and documents a new cross-version [Construction schematic format](https://github.com/Amulet-Team/construction-specification) for exchanging world sections between editors.
 - [Mineways](https://github.com/erich666/Mineways) - Actively maintained Minecraft world exporter, reading Java and Bedrock world save data directly to produce 3D-printable or renderable models (OBJ, VRML, USD, and other formats), with terrain/schematic export and texture-atlas generation.
 - [MiEx](https://github.com/BramStoutProductions/MiEx) - Modern Minecraft (and Hytale) world exporter for high-fidelity rendering, reading world save data and resource packs directly to produce renderable models.
+- [mc-unpack](https://github.com/patodois/mc-unpack) - Rust reader for Minecraft: Java Edition block and item models (blockstates, parent inheritance, UVs), textures (PNG with animation `.mcmeta`) and world saves from your own client jar, with glTF export.
 - [minecraftfinder](https://github.com/edward4096/minecraftfinder) - Tool to locate Minecraft installation and world files on disk, adapted from the author's RuneScape cache-finding work for the rs-archive preservation project.
 - [LCE-MultiTool](https://github.com/AITYunivers/LCE-MultiTool) - Work-in-progress suite of tools for previewing Minecraft Legacy Console Edition files (preview-only, no editing yet), based on file formats documented by Team LodeStone and the OMI Filetype Library.
 - [bedrock-viz](https://github.com/bovercash/bedrock-viz) - Minecraft Bedrock Edition world visualization and reporting tool with a web app frontend, reading Bedrock's LevelDB-based world save data. Active fork (206 commits ahead) of the original [paulgrahek/bedrock-viz](https://github.com/paulgrahek/bedrock-viz), which has been stale since 2020.
 - [nbtui](https://github.com/respectZ/nbtui) - Terminal viewer and editor for Minecraft Bedrock Edition `.mcstructure` NBT files, with a 3D block-grid navigator, block-palette editing, validation, and undo/redo.
 - [brarchive-extractor](https://github.com/LPaicen/brarchive-extractor) - TypeScript CLI (`brax`) that extracts Minecraft Bedrock `.brarchive` files and restores MCB binary documents to JSON using schemas exported from BDS or the client.
 - [MC3DS-Model-Editor](https://github.com/Cracko298/MC3DS-Model-Editor) - Python GUI for editing Minecraft: New Nintendo 3DS Edition BJSON models in 3D, with scaling, texture mapping and OBJ/STL/JSON export.
+- [mc-nbtdoc](https://github.com/Yurihaia/mc-nbtdoc) - Machine- and human-readable schemas (nbtdoc format) of Minecraft's NBT data for entities, blocks and items, for validation by language services.
+- [mca2nbt](https://github.com/HubTou/MCA2NBT) - C utility that splits a Minecraft Anvil `.mca` region file into a directory of uncompressed per-chunk NBT files.
+- [MinecraftRegionScanner](https://github.com/HubTou/MinecraftRegionScanner) - Java command-line utility to analyze and mass-edit Minecraft 1.7.10 region files (including Lord of the Rings mod data), reporting mob spawner tile entities, with fix options for unknown blocks and item stacks.
+- [BlockMap](https://github.com/piegamesde/BlockMap) - Java/JavaFX world renderer and viewer for Minecraft 1.13-1.18 saves with shaders, color maps and pins for players and structures.
 
 ##### Minecraft Dungeons
 
@@ -724,6 +768,11 @@
 - [ltar](https://github.com/cmbasnett/ltar) - Python CLI for I/O on LTAR archive files found in games using the Lithtech Jupiter engine.
 - [Lithtech Jupiter Ex FX Decompiler (F.E.A.R.)](https://www.moddb.com/games/fear/downloads/lithtech-jupiter-ex-fx-decompiler)
 - [FEAR3_DSPack_Toolkit](https://github.com/foursecondfivefour/FEAR3_DSPack_Toolkit) - Read-only C++20 CLI/GUI extractor for F.E.A.R. 3 (Despair Engine) `.dsPack` archives, decoding LZD and zlib resources.
+- [fear-arch00-tool](https://github.com/foursecondfivefour/fear-arch00-tool) - Python CLI (with experimental C++ CLI and GUI) for listing, validating, extracting and repacking F.E.A.R. LTAR v3 `.Arch00` archives.
+
+##### Condemned: Criminal Origins
+
+- [Condemned-Criminal-Origins-Mapkit](https://github.com/JungleEmperorLeo/Condemned-Criminal-Origins-Mapkit) - Map-making kit for Condemned: Criminal Origins: the LithTech Jupiter DEdit source ported with terrain tools and a lighting preview, plus WorldEdit, Winpacker and build/run scripts.
 
 ##### Condemned 2: Bloodshot
 
@@ -748,6 +797,7 @@
 - [Blood 2 Modding tools](https://www.moddb.com/games/blood-2-the-chosen/downloads/blood-2-modding-tools) - Complete modding toolkit for Blood 2: The Chosen, including ABC exporter and other essential tools.
 - [Blood 2 Toolset 64 bit fix](https://www.moddb.com/games/blood-2-the-chosen/downloads/blood-2-toolset-64-bit-fix) - 64-bit compatible version of Blood 2 toolset. The default installer doesn't work on 64-bit Windows, so these are the extracted files.
 - [Milkshape ABC Plugin (Blood 2: The Chosen)](https://www.moddb.com/games/blood-2-the-chosen/downloads/milkshape-abc-plugin) - Milkshape ABC plugin for Blood 2. Includes import/export plugins
+- [NitroEdit-for-LT1.0](https://github.com/JungleEmperorLeo/NitroEdit-for-LT1.0) - DEdit-based level editor adapted to read and write the LithTech 1.0 level and texture formats of Blood 2 and Shogo.
 
 ##### No One Lives Forever
 
@@ -758,6 +808,10 @@
 - [No One Lives Forever (Source Code)](https://github.com/osgcc/no-one-lives-forever) - Official source code release (v1.003) of No One Lives Forever, containing game engine code with file format implementations.
 - [ps2rezdecoder](https://github.com/haekb/ps2rezdecoder) - PS2 REZ format decoder and extractor for Lithtech games.
 - [io_scene_abc](https://github.com/cmbasnett/io_scene_abc) - Blender addon for importing ABC model files from Lithtech 2.1 engine games.
+
+##### Tron 2.0
+
+- [tron_explorer](https://github.com/rholdorf/tron_explorer) - Python tools and Unity viewer for walking Tron 2.0 (LithTech Jupiter) levels on macOS: extracts `.rez` archives, converts DAT v85 levels and `.ltb` models.
 
 ##### Shogo: Mobile Armor Division
 
@@ -795,6 +849,7 @@
 - [recordkeeper](https://github.com/roccodev/recordkeeper) - Save file editor for Xenoblade Chronicles 3 and Future Redeemed.
 - [xeno-lvb](https://github.com/roccodev/xeno-lvb) - Extracts gimmick disposition data from `.lvb` files in Xenoblade Chronicles 2 and 3, dumping enemy/field gimmick placement data to JSON by hash ID, name, or BDAT ID.
 - [xc3fr-unlock-kit-balance](https://github.com/roccodev/xc3fr-unlock-kit-balance) - Edits Xenoblade Chronicles 3: Future Redeemed's unlock kit distribution by patching a BDAT dump (extracted with bdat-rs above) to make kits character-specific, then repacking for use with xcnx-file-loader above.
+- [fontdump](https://github.com/modeco80/fontdump) - C++ dumper for Xenoblade 2/DE FNTC font files that writes all glyphs to a single PNG.
 
 #### Monster Jam
 

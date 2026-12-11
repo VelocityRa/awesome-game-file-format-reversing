@@ -28,6 +28,12 @@
 - [Frames-Manager-TM-2020](https://github.com/heaven-hm/Frames-Manager-TM-2020) - Plugin to manage in-game camera frames for Trackmania (2020).
 - [gbx-formats](https://github.com/Kalmarv/gbx-formats) - Rust reader for Nadeo GameBox (`.Gbx`) files and TrackMania Nations Forever `.pak` packs: maps, MediaTracker clips, ghosts, Plug solids/meshes/materials, and TMUnlimiter chunks.
 - [nadeo-exporter-ce](https://github.com/StupsKiesel/nadeo-exporter-ce) - Blender add-on that imports Trackmania (2020) maps and GBX assets for renders and cinematics (import and preview only, no GBX writing).
+- [tm2020-freeporter](https://github.com/ItsNotPaths/tm2020-freeporter) - Nim command-line replacement for NadeoImporter.exe and blendermania's .NET map tool that runs natively on Linux: converts Blender-exported FBX into Trackmania 2020 `.Mesh.Gbx`, `.Shape.Gbx` and `.Item.Gbx`, places items into a `.Map.Gbx`, extracts a map back into a `.Macroblock.Gbx` and dumps Gbx files for debugging.
+- [tm3-mod-exporter](https://github.com/bozbez/tm3-mod-exporter) - C++ GUI tool that converts PNG/JPEG skin and mod textures to DDS (BC1/BC3/BC5 chosen from the filename suffix) for Trackmania 2020, using NVTT 3 and writing a folder or an archive.
+
+#### Namco Museum
+
+- [tipdump](https://github.com/modeco80/tipdump) - C++ texture dumper and libtip reader for the .TIP files of the Namco Museum PS1 games.
 
 #### NanaOn-Sha
 
@@ -52,6 +58,11 @@
 #### Natsuiro no Sunadokei
 
 - [Natsuiro-no-Sunadokei-PAC](https://github.com/Manicsteiner/Natsuiro-no-Sunadokei-PAC) - Extractor for the PS2 game Natsuiro no Sunadokei's (SLPM-65136) signature-less, headerless `PAC`/`PAC.HED` archive pair, decoding its TM2 texture images.
+
+#### Naughty Bear
+
+- [seam-ripper](https://github.com/leonmustdie/seam-ripper) - GUI toolkit for the Xbox 360 Naughty Bear and Naughty Bear: Panic in Paradise: opens `.lu` containers to edit and reinject Lua scripts and text, extracts textures, models and sound, and shares mods as patch files.
+- [lu-documentation](https://github.com/leonmustdie/lu-documentation) - Reverse-engineered documentation and sample tooling for the Naughty Bear `.lu`/`.cu` containers, `.pip`, meshes, textures, skeletons and script formats (superseded by Seam Ripper).
 
 #### NCSoft
 
@@ -98,6 +109,7 @@
 ##### Marvel Rivals
 
 - [MarvelRivals-Forge](https://github.com/SenjuWoo/MarvelRivals-Forge) - Command-line forge for Marvel Rivals skin mods: extracts and edits textures, materials, body-shape meshes, jiggle physics and sounds, then builds, validates and packages the mod.
+- [Repak-X](https://github.com/X-zant/Repak-X) - Tauri (Rust/React/C#) mod installer and manager for Marvel Rivals: handles Legacy PAK and IO Store bundles with Oodle compression, extracts assets from mod bundles with an asset tree browser, and formats Skeletal Mesh, Static Mesh, StringTable and Texture assets.
 
 ##### NeoX Engine
 
@@ -115,6 +127,11 @@
 ##### NetEase Multi-Title Unpackers
 
 - [NeteaseUnpackTools](https://github.com/binronn/NeteaseUnpackTools) - Python and C++ tools for decrypting/unpacking NetEase game files: `.nxs` decoder, `.npk` unpacker and `.pyc` converter.
+
+#### Amazon Game Studios (New World)
+
+- [nw-datasheet-reader](https://github.com/Kattoor/nw-datasheet-reader) - Node.js reader that converts New World `.datasheet` files to CSV or JSON, using Oodle bindings for decompression.
+- [nw-model-miner](https://github.com/Kattoor/nw-model-miner) - Node.js pipeline that converts New World model (CGF) and texture assets to glTF using cgf-converter, texconv and COLLADA2GLTF.
 
 #### Kalisto Entertainment (New York Race)
 
@@ -142,6 +159,13 @@
 - [WzVisualizer](https://github.com/izarooni/WzVisualizer) - C# desktop viewer for MapleStory `.wz` and `.img` files with searchable tables of properties and images, CSV export, and cached binary data to skip repeated WZ decryption.
 - [nxfs](https://github.com/Francesco149/nxfs) - Read-only FUSE filesystem for MapleStory's NX file format, based on tinynx; exposes nodes as directories with integer, string, real and vector values printed as valid JSON.
 - [go-wztonx-converter](https://github.com/ErwinsExpertise/go-wztonx-converter) - Go port of NoLifeStory's wztonx that converts MapleStory WZ files to the NX format, with LZ4-compressed bitmaps and audio.
+- [WzBrowser](https://github.com/izarooni/WzBrowser) - Web-based browser and editor for MapleStory `.wz` files: a Windows C# API built on MapleLib reads and writes the WZ data locally, with a static web front end for drag-and-drop editing, multi-image extraction and a cash shop commodity editor.
+  - [CashCommodities](https://github.com/izarooni/CashCommodities) - Earlier C# editor for the Cash Shop commodities in `Etc.wz` (price editing, per-equipment categories, automatic SN generation), superseded by WzBrowser.
+- [MSIT](https://github.com/angelsl/MSIT) - .NET command-line tool that extracts images and animations from MapleStory WZ files (GMS, EMS/KMS and BMS WZ versions) to PNG, APNG or GIF.
+- [NoLifeStory](https://github.com/NoLifeDev/NoLifeStory) - C++ project group for MapleStory with NX (PKG4) and WZ reader libraries, the wztonx converter, nxedit and a client.
+- [NoLifeNx](https://github.com/NoLifeDev/NoLifeNx) - C++ library for reading MapleStory NX files (nodes, bitmaps, audio).
+- [nx-rs](https://github.com/NoLifeDev/nx-rs) - Rust library for reading MapleStory NX files with minimal memory use.
+- [wztonx-rs](https://github.com/NoLifeDev/wztonx-rs) - Rust command-line converter from MapleStory WZ archives to NX, handling the BMS, GMS and KMS encryption keys.
 
 ##### MapleStory 2
 
@@ -180,6 +204,7 @@
   - See also [plana-flatbuffers](https://github.com/arisu-archive/plana-flatbuffers), the same for the game's second data set.
 - [BA-Modding-Toolkit](https://github.com/Agent-0808/BA-Modding-Toolkit) - UnityPy-based toolkit for updating, porting and extracting Blue Archive mods and assets across the Steam, Android and iOS builds of the Global and JP versions.
 - [Kozeki](https://github.com/Ascellayn/TSN_Kozeki) - Cross-platform tool for extracting the Steam release's obfuscated `.molru` and MXMC `.bytes` files (repacking planned).
+- [BlueArchive_AssetModifyTool](https://github.com/hexstr/BlueArchive_AssetModifyTool) - Tool for extracting and repacking Blue Archive FlatBuffers data: exports `MediaCatalog.bytes` and `ExcelDB.db` to JSON and packs them back, with Traditional/Simplified Chinese conversion. See also [BlueArchiveFlatData](https://github.com/hexstr/BlueArchiveFlatData), `.fbs` schemas and generated C# FlatData classes for the Global and JP clients.
 
 #### GameHouse (Nickelodeon Jigsaw)
 
@@ -216,6 +241,7 @@
 - [AC-Audiobank-Dumper](https://github.com/Cuyler36/AC-Audiobank-Dumper/tree/main/AC%20Audiobank%20Dumper) - Tool for extracting audio from Animal Crossing audio banks.
 - [ACNESCreator](https://github.com/Cuyler36/ACNESCreator) - NES ROM editor for Animal Crossing.
 - [ACWC24](https://github.com/SunakazeKun/ACWC24) - Creates distributable DLC files (items, patterns, and letters) for Animal Crossing: City Folk as U8 archives, with WC24 encryption when the user supplies the keys, for use with RiiConnect24. (Archived.)
+- [ACHHD-savefile-checksum-fix](https://github.com/ic-scm/ACHHD-savefile-checksum-fix) - Command-line tool that recomputes the checksums in an Animal Crossing: Happy Home Designer save file (`takumi.dat`) after editing.
 - [LibACNH](https://github.com/Slattz/LibACNH) - C++ library for parsing file formats and algorithms used by Animal Crossing: New Horizons.
 - [CylindricalEarth](https://github.com/Treeki/CylindricalEarth) - Tools for researching the internals of Animal Crossing: New Horizons, by Ash Wolf (Ninji).
   - Formats: BCSV (binary CSV data tables), MSBT (message archives), PBC (island collision/heightmap data), savefile schema (encrypted savefile field/type hashes, SaveIO structure dumps).
@@ -315,6 +341,9 @@
 - [pik2cutscene](https://github.com/RenolY2/pik2cutscene) - Tool for working with Pikmin 2's cutscene (STB) files.
 - [pikminBMG](https://github.com/RenolY2/pikminBMG) - Converter between Pikmin 2 BMG message files and JSON text files.
 - [pikConfig](https://github.com/RenolY2/pikConfig) - Python module for reading and writing Pikmin 2 config files.
+- [caveripper](https://github.com/mayabyte/caveripper) - Rust reimplementation of the Pikmin 2 cave generation algorithm that reads the extracted game assets (cave info files) to render sublevel layouts and search seeds; CLI, Python module and WASM web demo.
+- [Pikmin2SaveFileConverter](https://github.com/mayabyte/Pikmin2SaveFileConverter) - Rust tool converting Pikmin 2 `.gci` save files between game regions.
+- [CaveGen](https://github.com/JHawk4/CaveGen) - Java cave generation and viewer tool for Pikmin 2 that renders cave layouts for a seed from the game's cave files, with CaveGen3 as the newer Rust/web rewrite.
 
 ##### Pikmin 3
 
@@ -373,6 +402,7 @@
 - [dynlistdumper](https://github.com/tehzz/dynlistdumper) - Rust tool that dumps the binary dynlists used by the Super Mario 64 Press Start head screen into assembler (GAS) macros, with generators for the matching assembler and C macro definitions.
   - Companion: [facevtxdump](https://github.com/tehzz/facevtxdump), which dumps the face, vertex, and animation data structures of the same head screen from a binary.
 - [sm64eep](https://github.com/bryc/sm64eep) - Super Mario 64 save editor with accompanying documentation of the console's EEPROM save format.
+- [SM64SaveEditor](https://github.com/MaikelChan/SM64SaveEditor) - Cross-platform save editor for Super Mario 64 covering Nintendo 64 saves and the PC port, with recovery of corrupt slots and a 100% completion unlock.
 - [Mario-64-Randomizer](https://github.com/aGlitch/Mario-64-Randomizer) - Randomizes warps, objects, music, and Mario's colors directly in a Super Mario 64 ROM; works with vanilla and romhacks, and includes an optional star-requirement-removing sequence randomizer patch.
 
 ##### Super Mario 64 DS
@@ -442,6 +472,7 @@
 - [mizuna-utils](https://github.com/tetraxile/mizuna-utils) - Scripts for games built on Nintendo's ActionLibrary (AL) engine, including an object search tool across a game's romfs stages and readers/writers for Yaz0, SARC/SZS, BYML, and MSBP files.
   - Games: Super Mario Odyssey, Super Mario 3D World.
 - [Autumn](https://github.com/Jenrikku/Autumn) - Work-in-progress C# stage editor for Super Mario 3D Land (Nintendo 3DS) with a 3D renderer and a class database for the game's objects, cameras, fog and lights.
+- [3DWLanguageExtractor](https://github.com/Souperman9/3DWLanguageExtractor) - C# tool that extracts the language files of both versions of Super Mario 3D World and Captain Toad: Treasure Tracker for use in Spotlight (MSBT and Yaz0 handling).
 
 ###### Mario Kart
 
@@ -491,6 +522,7 @@
 - [marioparty4 (decomp)](https://github.com/mariopartyrd/marioparty4) - Matching decompilation of Mario Party 4.
 - [MPLibrary](https://github.com/KillzXGaming/MPLibrary) - Library for reading and writing Mario Party file formats.
 - [Party-Studio](https://github.com/MapStudioProject/Party-Studio) - Board editor for Mario Party Superstars (and planned support for older games), by the same developer as the original [KillzXGaming/Party-Studio](https://github.com/KillzXGaming/Party-Studio); more actively maintained.
+- [MarioPartyCompression](https://github.com/MaikelChan/MarioPartyCompression) - C# (.NET Standard) library that compresses and decompresses the compressed data of Mario Party (Nintendo 64), with a bundled MarioPartyTools command-line program for NTSC-J, NTSC-U and PAL ROMs.
 - [BEA-Library-Editor](https://github.com/KillzXGaming/BEA-Library-Editor) - Library and editor for rebuilding, adding, and removing files in Bezel Engine Archive (.bea) files, used by the Super Mario Party series.
 - [partyboard](https://github.com/mariopartyrd/partyboard) - Work-in-progress PC port of Mario Party 4 that loads the original game's assets.
 - [MP8RE](https://github.com/furrz/MP8RE) - Reverse engineering and language tools for Mario Party 8, converting the game's "mess" language files between JSON and binary with documented control-code and encoding tables.
@@ -575,15 +607,21 @@
 - [M-LTool](https://github.com/efimandreev0/M-LTool) - Tool to extract archives from Mario & Luigi: Partner's in Time and Mario & Luigi: Bowser's Inside Story (NDS).
 - [mnlscript.py](https://github.com/MnL-Modding/mnlscript.py) - Compiler and decompiler between the Mario & Luigi scripting language and Python, for Bowser's Inside Story (NDS) and Dream Team (3DS) cutscene scripts.
   - Related: [mnllib.py](https://github.com/MnL-Modding/mnllib.py) (Python library for the games' formats, including Bowser's Inside Story and Dream Team), [mnllib.rs](https://github.com/MnL-Modding/mnllib.rs) (Rust library with compression and map handling), [QtMnL](https://github.com/MnL-Modding/QtMnL) (outdated node-graph script editor for Bowser's Inside Story, superseded by mnlscript.py) and [BIS-docs](https://github.com/MnL-Modding/BIS-docs) (scripts and YAML cutscene command documentation for Bowser's Inside Story generated from in-game code).
+- [Spritoglobin-DX](https://github.com/MnL-Modding/Spritoglobin-DX) - Python sprite viewer for Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey and a growing list of other 3DS Mario & Luigi games.
 - [PartnersInTime-Decomp](https://github.com/Rainchus/PartnersInTime-Decomp) - Matching decompilation of Mario & Luigi: Partners in Time (NDS).
 - [MLSS_SE](https://github.com/Cefo14/MLSS_SE) - Save editor for Mario & Luigi: Superstar Saga (3DS remake). See also [MLSSE](https://github.com/GoobyCorp/MLSSE), another save editor for the same 3DS release.
 - [MLDT_SE](https://github.com/Cefo14/MLDT_SE) - Save editor for Mario & Luigi: Dream Team (3DS).
 - [MLDTBSE](https://github.com/MacClelland/MLDTBSE) - Save editor for Mario & Luigi: Dream Team (3DS), based on the source of the New Super Mario Bros. 2 save editor.
+- [BG4-Tool](https://github.com/MnL-Modding/BG4-Tool) - Python viewer and editor for BG4 archive files used by the Mario & Luigi games.
+- [Cheatoglobin](https://github.com/MnL-Modding/Cheatoglobin) - Python save editor for Mario & Luigi: Bowser's Inside Story, with player stats, inventory and abilities tabs.
+- [Dataglobin](https://github.com/MnL-Modding/Dataglobin) - Python battle data editor for Mario & Luigi: Bowser's Inside Story, with an enemy data tab.
+- [mnltools.py](https://github.com/MnL-Modding/mnltools.py) - Python tools for the Mario & Luigi games: an NDS ROM unpacker/packer using the mnllib directory standard, plus Dream Team DSP to RSD conversion and sound repacking.
 - [ML1](https://github.com/turtle-insect/ML1) - Save data editor for Mario & Luigi RPG1 DX (3DS), the Superstar Saga + Bowser's Minions remake.
 - [PartrickSharp](https://github.com/ca1e/PartrickSharp) - Decrypts/encrypts course data from Super Mario Maker 2. See also [SMM2CourseDecryptor](https://github.com/simontime/SMM2CourseDecryptor).
 - [partrick](https://github.com/jonbarrow/partrick) - NodeJS module for decrypting, parsing, editing, and encrypting Super Mario Maker 2 course data; referenced by PartrickSharp above.
 - [smm2-level-viewer](https://github.com/jonbarrow/smm2-level-viewer) - Barebones course viewer for Super Mario Maker 2, rendering decrypted level data with partial game-style/theme support.
 - [LazyShell](https://github.com/CaptainSwag101/LazyShell) - Editor for Super Mario RPG, based on Giangurgolo's original Lazy Shell with recreated source changes.
+- [LAZYSHELL++](https://github.com/Yakibomb/LAZYSHELL-UPDATED) - Updated source of the LAZYSHELL++ Super Mario RPG editor (version 2.1.6) with editors for levels, event scripts, monsters, formations, items, sprites, animations, dialogues, world maps, menus and audio.
 - [cttt-decomp (decomp)](https://github.com/shibbo/cttt-decomp) (taken down; [mirror](https://github.com/cualquiercosa327/cttt-decomp), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fshibbo%2Fcttt-decomp)) - Matching decompilation of Captain Toad: Treasure Tracker for Nintendo Switch.
 ###### Classic & Portable Mario Recompilations
 
@@ -640,6 +678,9 @@
 - [newsouper](https://github.com/RootCubed/newsouper) - Riivolution mod builder for New Super Mario Bros. Wii code hacks, patching the game's original files directly via Riivolution. See also two example mods built with it: [BetterIGT](https://github.com/RootCubed/BetterIGT) (adds 3 decimal places to the in-game timer) and [ShakeWithB](https://github.com/RootCubed/ShakeWithB) (replaces controller-shake input with a button press).
 - [NewerSMBW](https://github.com/Newer-Team/NewerSMBW) - Source code and tools for Newer Super Mario Bros. Wii, a total-conversion mod built on the game's original engine and BRRES/level file formats.
   - Companion tools: [Level-Info-Editor](https://github.com/RoadrunnerWMC/Level-Info-Editor) (level info file editor), [Newer-Credits-Editor](https://github.com/RoadrunnerWMC/Newer-Credits-Editor) and [Newer-DS-Credits-Editor](https://github.com/RoadrunnerWMC/Newer-DS-Credits-Editor) (credits data editors), [Newer-Messages-Editor](https://github.com/RoadrunnerWMC/Newer-Messages-Editor) (in-level message box text editor), [Newer-Tileset-Animations-Tool](https://github.com/RoadrunnerWMC/Newer-Tileset-Animations-Tool) (tileset animation import/export), [Koopuzzle-Tileset-Generator](https://github.com/RoadrunnerWMC/Koopuzzle-Tileset-Generator) (compiled Koopuzzle tileset texture editor).
+- [Puzzle Next](https://github.com/Developers-Collective/Puzzle-Next) - Python/Qt tileset editor for New Super Mario Bros. Wii, with tile animation and randomization editors; successor to Puzzle Updated.
+- [NSMBW-BMG-Editor](https://github.com/Developers-Collective/NSMBW-BMG-Editor) - PyQt editor for the BMG text inside New Super Mario Bros. Wii `Message.arc` files without extracting the archive first (uses wbmgt).
+- [LHCompressor](https://github.com/Developers-Collective/LHCompressor) - C command-line compressor for the LH (LZ + Huffman) format used by several Wii games.
 
 ##### Zelda
 
@@ -684,6 +725,7 @@
 - [OoTMM](https://github.com/OoTMM/OoTMM) - Combo randomizer for The Legend of Zelda: Ocarina of Time and Majora's Mask, merging both games into a single ROM and randomizing item/location placement across both.
 - [zelda64_compare](https://github.com/Decompollaborate/zelda64_compare) - Version comparison scripts for Zelda64 decompilation projects, extracting and diffing baseroms across regions/versions for Ocarina of Time, Majora's Mask, and Animal Forest to assist with matching decompilation.
 - [zelda64](https://github.com/jgazeley/zelda64) - Command-line save game name editor for The Legend of Zelda: Ocarina of Time and Majora's Mask N64 save files.
+- [Majora-Demonic-Utility](https://github.com/Lyrositor/Majora-Demonic-Utility) - Python/PySide editor for The Legend of Zelda: Majora's Mask ROMs (including compressed ones) that edits, adds and deletes dialog blocks and modifies Ocarina songs and their playback.
 
 ###### Zelda 64 Generic Tools & Decomp Infrastructure
 
@@ -763,6 +805,8 @@
 - [ZeldaTOTK](https://github.com/turtle-insect/ZeldaTOTK) - Save data editor for The Legend of Zelda: Tears of the Kingdom (Switch).
 - [botw-editor](https://github.com/handsomematt/botw-editor) - Editor for The Legend of Zelda: Breath of the Wild game files. Includes dungeon editor and world viewer components. Supports BLWP and BFRES formats.
 - [Totk-ZstdTool](https://github.com/TotkMods/Totk-ZstdTool) - Simple tool for decompressing .zs (Zstandard) files from The Legend of Zelda: Tears of the Kingdom.
+- [TOTK_BWAV2Opus](https://github.com/NanobotZ/TOTK_BWAV2Opus) - Python tool that re-encodes existing Tears of the Kingdom `.bwav` audio files with the Opus encoder (overwrites the input file).
+- [bfstp-fixer](https://github.com/NanobotZ/bfstp-fixer) - Python script that fixes `.bfstp` files produced by BCFSTM-BCFWAV-Converter for Breath of the Wild by reorganising their internal structure and trimming them to the original size.
 - [totk-meshcodec](https://github.com/UltimateBomb/totk-meshcodec) - Python library and CLI that inspects and packs Tears of the Kingdom `.bfres.mc` model files, writing the FMSH geometry section the game requires; includes a documented format specification.
 - [Totk.HashCalculator](https://github.com/TotkMods/Totk.HashCalculator) - Command-line tool that scans The Legend of Zelda: Tears of the Kingdom game files to generate the hash table and strings list used to decode RSTB/RESTBL hashes; the repository ships string tables for game versions 1.0.0 to 1.2.1.
 - [botw_chest_manager](https://github.com/mathias4833/botw_chest_manager) - GUI tool to manage chest contents in The Legend of Zelda: Breath of the Wild, faster than editing via Ice Spear.
@@ -790,6 +834,17 @@
   - [RSTBPatcher](https://github.com/ShrineFox/RSTBPatcher) - ResourceSizeTable (RSTB) parser and patcher for Nintendo Switch games.
 - [TOTKActorRepacker](https://github.com/ShrineFox/TOTKActorRepacker) - Batch editor for values in Tears of the Kingdom actorpack BYML files.
 - [PhysicsTool](https://github.com/KB0MB/PhysicsTool) - Avalonia editor and previewer for cloth, helper-bone, ragdoll and collision data of Breath of the Wild (HKCL) and Tears of the Kingdom (BPHCL), with BotW to TotK conversion and experimental Ocarina of Time cloth support.
+- [AinbFormat](https://github.com/KB0MB/AinbFormat) - Experimental typed C# reader and writer for a subset of Tears of the Kingdom AINB (version 0x407) files.
+- [AsbLibrary](https://github.com/KB0MB/AsbLibrary) - C# models and binary readers/writers for Tears of the Kingdom ASB (versions 0x40f and 0x417) and BAEV files.
+- [BFSKA-Creator](https://github.com/KB0MB/BFSKA-Creator) - Converts FBX skeletal animations directly to native `.bfska` files for Breath of the Wild (Wii U and Switch) and Tears of the Kingdom, choosing compact keyframe representations.
+- [asb](https://github.com/dt-12345/asb) - Python scripts and basic GUI for converting Tears of the Kingdom ASB and BAEV files, usable as a library.
+- [AINB](https://github.com/dt-12345/AINB) - Python library and CLI (`pip install ainb`) for loading Nintendo EPD AINB (AI node binary) files and saving them as JSON, with optional node-graph rendering through Graphviz.
+  - See also [ainb-old](https://github.com/dt-12345/ainb-old), the earlier script collection (AINB 4.7 from Tears of the Kingdom, 4.4 from Splatoon 3 and Nintendo Switch Sports) with a format write-up and JSON/YAML converters.
+- [xlink2](https://github.com/dt-12345/xlink2) - C++ command-line tool for editing XLink2 (ELink/SLink VFX and sound emission) database files used by Nintendo EPD Switch-era games, converting them to an editable text syntax; Tears of the Kingdom by default, other games via `--game`.
+- [MeshCodec](https://github.com/dt-12345/MeshCodec) - C++ reimplementation of Tears of the Kingdom's MeshCodec format (Zstandard, meshoptimizer index buffers and custom encodings) that decodes the `.bfres.mc` model files (decoding only).
+- [material_parser](https://github.com/dt-12345/material_parser) - C++ command-line Material Tool (`mat-tool`) that dumps material data from Tears of the Kingdom models to JSON and searches or inspects the BFSHA material shader archive.
+- [BARS](https://github.com/dt-12345/BARS) - Work-in-progress command-line tool for Nintendo BARS audio resource archives with a patch command, built on a DSP-ADPCM codec library.
+- [Tag.Product-Tool](https://github.com/MediaMoots/Tag.Product-Tool) - Editor for Tears of the Kingdom `Tag.Product` files (BYML/`.zs`) for standalone armor and item sorting mods.
 
 ###### Classic & Handheld Zelda
 
@@ -839,6 +894,7 @@
 - [lozsrame](https://github.com/jdratlif/lozsrame) - SRAM save data editor for The Legend of Zelda (NES).
 - [z2se](https://github.com/jdratlif/z2se) - SRAM save data editor for Zelda II: The Adventure of Link (NES).
 - [TLOZ-A-Link-Between-Worlds-Save-Editor](https://github.com/Brionjv/TLOZ-A-Link-Between-Worlds-Save-Editor) - Save editor for The Legend of Zelda: A Link Between Worlds (3DS) that edits `Save_*.bin` files: hearts, current world and sector, rupees and inventory.
+- [ZeldaDSTextModding](https://github.com/IndacoSub/ZeldaDSTextModding) - Text modding suite for The Legend of Zelda: Phantom Hourglass and Spirit Tracks (NDS): ndspy-based Python scripts that dump every string from BMG files, reimport edited BMGs and replace files in the ROM, plus a C# BMG randomizer with a GUI version.
 
 ##### Wii Sports
 
@@ -1000,6 +1056,8 @@
 - [stadiumfrag](https://github.com/tehzz/stadiumfrag) - Documents and maps the binary formats used by Pokémon Stadium (US, N64): Fragments, PresJPEG, PERS-SZP, and Yay0-compressed data.
 - [Pokemon-Legends-Z-A-Tools](https://github.com/zbirow/Pokemon-Legends-Z-A-Tools) - Format notes and Python unpackers for Pokemon Legends Z-A on Switch: NSP (PFS0) containers, NCA files, and the `data.trpfs`/`data.trpfd` ONEPACK archive (pack names are matched by FNV-1a hash), with a table of extracted file types (BNTX textures, BNSH shaders, fonts, TRSKL/TRSLP textures).
 - [PKSM](https://github.com/FlagBrew/PKSM) - Save/box editor for Pokemon games on 3DS and Switch, with cloud storage, event injection, and legality checking.
+- [pk-savereader](https://github.com/hzla/pk-savereader) - Browser-native TypeScript parsers for Pokemon save files (party and boxes, with Showdown export), covering vanilla games and registered ROM hacks.
+- [G3-Binary-Rom-Exporter](https://github.com/hzla/G3-Binary-Rom-Exporter) - Static browser app that exports data from Gen 3 `.gba` Pokemon ROMs and ROM hacks using a Hex Maniac Advance-style `.toml` layout file.
 - [PHBank](https://github.com/gocario/PHBank) - Homebrew Pokémon Bank for the Nintendo 3DS, reading/writing Pokémon save data to store and transfer Pokémon like the official Bank service.
 - [shinpokered-save-editor](https://github.com/VdustR/shinpokered-save-editor) - Browser editor for Shin Pokémon and Gen 1 Game Boy 32 KiB battery saves with byte-exact round-trip and checksum repair: trainer data, party, boxes, inventory, Pokédex, story flags and Hall of Fame, plus PKHeX-compatible `.pk1` import/export.
 - [PKSM-Core](https://github.com/FlagBrew/PKSM-Core) - Core save-editing library extracted from PKSM, handling the Pokémon save data parsing shared across PKSM's platforms.
@@ -1020,6 +1078,8 @@
 - [EmeraldRecomp](https://github.com/mstan/EmeraldRecomp) - Static recompilation of Pokemon Emerald (GBA) into native code.
 - [FireRedLeafGreenRecomp](https://github.com/mstan/FireRedLeafGreenRecomp) - Static recompilation of Pokemon FireRed and LeafGreen (GBA) into native code.
 - [PokemonStadiumRecomp](https://github.com/mstan/PokemonStadiumRecomp) - Static recompilation of Pokemon Stadium (N64) into native code.
+- [Pokemon3DStoUnity](https://github.com/opeious/Pokemon3DStoUnity) - Unity package (URP) that imports Pokemon 3DS binary model and animation files and exports them as Unity prefabs.
+- [rhh-docs](https://github.com/rh-hideout/rhh-docs) - Kaitai Struct schemas for Pokemon binary formats: 3DS (GFModel, GFLibMotion), Gen V DS, GameCube (Genius Sonority) and Switch (with FlatBuffers/protobuf definitions), plus Unity-based mobile titles.
 - [pokepicross](https://github.com/aquova/pokepicross) - Detailed retrospective documenting the reverse engineering of the unreleased, leaked Pokemon Picross (Game Boy Color, ~2000) ROM, tracing its penalty-timer logic through RAM analysis and ASM patching.
 - [KM Editor](https://github.com/KotMatrosk1n/KM-Editor) - Windows modding toolkit for Pokémon Sword/Shield, Scarlet/Violet, and Legends Z-A; editors for Pokémon, moves, trainers, items, encounters, raids, and other game-data tables, plus CSV/TSV/JSON import and mod-merging workflows.
 - [pkmn-chest](https://github.com/Universal-Team/pkmn-chest) - Pokemon Bank for the 3rd through 5th generation Pokemon games on Nintendo DS(i).
@@ -1036,6 +1096,10 @@
 - [contentreform](https://github.com/BananaSoviet/contentreform) - Toolkit for Pokemon Pokopia data mods: reader, writer and byte-exact repacker for the `LD_C0_R.BIN` + `LI_C0_R.IDX` data container (game version 2.0.1a), with a declarative mod manifest and a save reader/writer for save version 2.0.1.
 - [Pokeweb-Serverless](https://github.com/hzla/Pokeweb-Serverless) - Browser-based Gen 5 ROM editor for Pokemon Black, White, Black 2 and White 2, with a NARC file system browser, map header and overworld editing and bundled code injection (serverless port of pokeweb).
 - [PocketMonstersStadiumRecomp](https://github.com/mstan/PocketMonstersStadiumRecomp) (taken down; [Wayback copy](https://web.archive.org/web/20260815043438/https://github.com/mstan/PocketMonstersStadiumRecomp)) - Static recompilation of Pocket Monsters Stadium (N64) into native code.
+- [scrcmd-database](https://github.com/DS-Pokemon-Rom-Editor/scrcmd-database) - JSON database of script commands, movement commands, macros, sounds, flags and vars for Gen 4 ROM hacking tools (Diamond/Pearl, Platinum, HeartGold/SoulSilver), used by DSPRE.
+- [uxie](https://github.com/KalaayPT/uxie) - Data fetching library for Pokémon Gen 4 romhacking that reads ROM data from DSPRE projects and decompilation sources (pokeplatinum, pokeheartgold) through one interface.
+- [pbsf2](https://github.com/Nisto/pbsf2) - Python generator that turns Pokémon Box `.wt` wave tables into sfubar-compatible configs for SF2 soundfonts.
+- [TriggersPC](https://github.com/trigger-segfault/TriggersPC) - C# bank and save manager for Generation 3 Pokemon save files (Ruby, Sapphire, Emerald, FireRed, LeafGreen, Colosseum, XD).
 
 ##### Punch-Out!!
 
@@ -1063,6 +1127,12 @@
 - [Spoon-Save-Editor](https://github.com/tvyrval/Spoon-Save-Editor) - Qt/C++ save editor for Splatoon (Wii U) `save.dat` files covering player stats and appearance, weapons, gear, Hero Mode progress and flags, plaza inklings, amiibo challenges, minigame scores, Spyke orders and raw bit flags.
 - [HoianViewer](https://github.com/nvnprogram/HoianViewer) - C# viewer for Splatoon 3 player parts and other models that reproduces the game's rendering, with a material and shader-variation editor (built on Cafe Shader Studio's BFRES handling) and a Phive cloth collision editor.
 - [NintendoSwitchRESTAPI](https://github.com/ZekeSnider/NintendoSwitchRESTAPI) - Reverse-engineered REST API used by the Nintendo Switch companion app for iOS, including documentation of Splatoon 2's API.
+- [NintendAUX](https://github.com/ashbinary/NintendAUX) - GUI editor for Nintendo EPD audio formats: BARS and BWAV files (partial AMTA support), for Splatoon 3 and Tears of the Kingdom.
+- [ParameterIlliterate](https://github.com/ashbinary/ParameterIlliterate) - CLI that converts Splatoon 2 `.bprm` parameter files to readable JSON with hashed parameter names resolved (JSON back to `.bprm` is not supported).
+- [fastbcat](https://github.com/ashbinary/fastbcat) - BCAT (Background Content Asymmetric Transmission) decryptor and encryptor for Splatoon 3, working on single files or whole directories, with optional zstd handling.
+- [OatmealDome.NinLib.Nisasyst](https://github.com/OatmealDome/OatmealDome.NinLib.Nisasyst) - C# implementation of the nisasyst encryption used by Splatoon 2 game data and Splatoon 3 BCAT data.
+- [BarsTool](https://github.com/nvnprogram/BarsTool) - C# command-line tool for Splatoon 2 `.bars`/`.barslist` audio archives: lists, adds and extracts BFWAV, BFSTM and BFSTP (prefetch) assets and AMTA metadata, with WAV conversion.
+- [PhiveConverter](https://github.com/nvnprogram/PhiveConverter) - C++ command-line converter between Splatoon 3 Phive collision files (`.bphsh`) and OBJ meshes plus JSON material info, reimplemented from the game's Havok conversion functions. Its emulator-based predecessor [FiveX](https://github.com/nvnprogram/FiveX) is kept as an archive.
 
 #### Nintendogs + Cats
 
@@ -1084,6 +1154,7 @@
 - [NisAnim](https://github.com/xdanieldzd/NisAnim) - Work-in-progress viewer and exporter for Disgaea 4: A Promise Unforgotten (PS3) files such as images (`*.txf`) and 2D animations (`anm*.dat`).
   - [Desco](https://github.com/xdanieldzd/Desco) - Unpolished renderer for Disgaea 4 `.obf` model files, as found in map archives.
 - [D5ModKit](https://github.com/eraser4521/D5ModKit) - Modding studio for Disgaea 5 Complete (PC) that reads the game's own files (characters, classes, skills, items, stages, sprites, music, dialogue, scripts) and packs edits into self-installing mods, with a 3D skill-animation and stage preview and custom music loops.
+- [Disgaea-5-Notes](https://github.com/MoonlitDeath/Disgaea-5-Notes) - Notes and wiki database on the files of Disgaea 5 (PC): animation, map, movie, object, script, skit and sound folders.
 
 ##### Yomawari
 
@@ -1092,6 +1163,7 @@
 ##### Process of Elimination
 
 - [ProcessofElimination_CHS](https://github.com/kurikomoe/ProcessofElimination_CHS) - Proof-of-concept Chinese translation tooling for Process of Elimination, documenting and extracting/reimporting text from the game's `Talk.dat` file (entry table with offset-delimited, length-prefixed UTF-8 string records).
+- [ProcessOfElimination_Tools](https://github.com/IndacoSub/ProcessOfElimination_Tools) - Python tools for the Nintendo Switch version of Process of Elimination: extract dialogue from NIS `.dat` files (`Talk.dat` included) to pipe-separated CSV, analyze the `Talk.dat` bytecode (opcode statistics, command patterns) and repack translated dialogue while rebuilding the index offsets.
 
 ##### Lapis Re Abyss
 
@@ -1123,6 +1195,7 @@
 
 - [NMS Mod Installer for macOS](https://github.com/Enki013/nms-mod-installer-macos) - Command-line mod installer for No Man's Sky on macOS, extracting and repacking HGPAK `.pak` archives (LZ4 compression) with EXML/MBIN support, working around the game's mod folder not functioning on macOS.
 - [NMS-Save-Parser](https://github.com/UNOWEN-OwO/NMS-Save-Parser) - Python GUI and `convert.py` converter that reads No Man's Sky `.hg` save files (LZ4 block-compressed JSON), maps their obfuscated keys to readable names, and writes edited saves back.
+- [NMSSaveEditor](https://github.com/goatfungus/NMSSaveEditor) - Java save editor for No Man's Sky.
 
 #### Grasshopper Manufacture (No More Heroes, Killer7)
 
@@ -1157,6 +1230,9 @@
 #### NovaLogic
 
 - [NovaResearch](https://github.com/Novahq-net/NovaResearch) - File format research and documentation for NovaLogic games (Armored Fist, Comanche, Delta Force series, Tachyon, F-16 Multirole Fighter, F-22 Lightning 3, M29 Fulcrum, Joint Operations).
+- [NovaPff](https://github.com/Novahq-net/NovaPff) - C# GUI for reading, writing and creating NovaLogic PFF archives (PFF0-PFF4 variants used by Delta Force 1/2/Xtreme/Xtreme 2, Land Warrior, Task Force Dagger, Black Hawk Down, Joint Operations, Comanche 3/4, Armored Fist 3, Tachyon, F-16/F-22/MiG-29 titles), with texture and audio preview, in-archive text editing, decrypted-file export/re-import and dead-space optimization.
+- [Nova3di](https://github.com/Novahq-net/Nova3di) - C++ converter from NovaLogic 3DI (v2-v10, GPM/GPS/GPP, 3DI3), 3DO and 3DPK `.PAK` models, including the composite OCF and AI files, to Wavefront OBJ; covers Delta Force, Joint Operations, Black Hawk Down, Comanche, Armored Fist 3, Tachyon and F-22 titles, with texture post-processing for correct viewer rendering.
+- [NHQTools](https://github.com/Novahq-net/NHQTools) - .NET Framework 4.8 library for parsing and serializing NovaLogic formats with auto-detection: PFF/PAK/BFC containers, encrypted SCR/BIN/DEF/MNU text and data files, PCX/DDS/R16/TGA/FNT images and WAV audio; the base of NovaPff.
 
 #### Novotrade
 
@@ -1220,6 +1296,7 @@
 - [Asset Tool (Oddworld: Abe's Exoddus)](https://www.moddb.com/games/oddworld-abes-exoddus/downloads/asset-tool) - Tool for converting Oddworld: Abe's Exoddus cutscenes to MP4 and previewing/exporting sprites from both Abe's Oddysee and Abe's Exoddus. Requires level files from both games, the tool, and ffmpeg.exe.
 - [Sprite / CAM Extractor (Oddworld: Abe's Exoddus)](https://www.moddb.com/games/oddworld-abes-exoddus/downloads/sprite-cam-extractor) - Application for converting "cam" files from the PC versions of Oddworld: Abe's Exoddus and Oddworld: Abe's Oddysee.
 - [alive_reversing](https://github.com/AliveTeam/alive_reversing) - Open-source engine replacement and decompilation for Oddworld: Abe's Oddysee and Oddworld: Abe's Exoddus with bug fixes and modding support.
+- [OddworldAbeSoundMover](https://github.com/NanobotZ/OddworldAbeSoundMover) - Python GUI tool for moving sounds between levels in the PC versions of Abe's Oddysee and Abe's Exoddus by editing the VH sound banks stored in each level's `.lvl` file (repack with the ALIVE LVL tool; work in progress).
 
 #### Clover Studio (Okami)
 
@@ -1250,6 +1327,8 @@
 #### Diversions Entertainment (One Must Fall 2097)
 
 - [OpenOMF](https://github.com/omf2097/openomf) - Open-source remake of One Must Fall 2097 (DOS, 1994) that loads the original data files through its own readers for the `.BK`/`.AF` animation, `.PIC`, `.PCX`, `.CHR`, `.REC`, palette, font and language formats, with command-line tools (`bktool`, `aftool`, `pictool`, `pcxtool`, `soundtool`, `languagetool` and others) to inspect and edit them.
+- [pyomftools](https://github.com/omf2097/pyomftools) - Python utilities that decompile One Must Fall 2097 `.AF` files to JSON and compile them back for poking at the binary, plus an HTML cards generator.
+- [libShadowDive](https://github.com/omf2097/libShadowDive) - C library for reading and writing One Must Fall 2097 data files: HAR `.AF`, arena/background `.BK`, language `.DAT`, `SOUNDS.DAT` and font characters; statically linked into OpenOMF and the Omf2097 tools.
 
 #### Origin Systems
 
@@ -1258,6 +1337,7 @@
 - [ultima1_reveng](https://github.com/XekriRedmane/ultima1_reveng) - Byte-perfect literate reverse engineering of Ultima I (Origin Systems' 1986 Apple II remake, from the 4am crack ProDOS disk image), covering the engine, play-mode overlays, town/castle maps, hi-res images, fonts and tiles, with a searchable HTML site.
 - [ultima1_save_editor](https://github.com/caleb/ultima1_save_editor) - Go saved-game editor for Ultima 1.
 - [ultima-party-editor](https://github.com/erikyuzwa/ultima-party-editor) - Windows save game editor with a tab per game for Ultima I, II, III, IV and V; backs up the original save before writing changes.
+- [ultima-map-editor](https://github.com/erikyuzwa/ultima-map-editor) - C# map editor for Ultima I-IV that reads and edits the original games' map and tile files (not included).
 
 ##### Ultima III
 
@@ -1329,6 +1409,10 @@
 - [osu-replay-viewer-continued](https://github.com/Airkek/osu-replay-viewer-continued) - Reads osu! .osr replay files to generate playback videos without launching the game, based on [nahkd123's osu-replay-viewer](https://github.com/nahkd123/osu-replay-viewer).
 - [osu!mania Fast Renderer](https://github.com/Nico69Lmao/osu-mania-replay-renderer) - GPU-based renderer that reads osu!mania .osr replay files together with their matching beatmap and skin.ini data to produce skinned MP4 videos.
 
+#### Our Notes
+
+- [moenotes-assets](https://github.com/StarMoe-org/moenotes-assets) - C#/.NET 10 service and CLI for Our Notes (Android) assets: parses Addressables binary-v2 catalogs, downloads and decrypts bundles, and exports TextAsset content, PNG/WebP image pairs, AAC audio and VP9/H.264 video.
+
 #### Mobius Digital (Outer Wilds)
 
 - [noclip.website (Outer Wilds)](https://github.com/magcius/noclip.website/tree/main/src/OuterWilds) - In-browser Outer Wilds viewer.
@@ -1339,6 +1423,10 @@
 ##### Descent 3
 
 - [Descent3](https://github.com/DescentDevelopers/Descent3) - Official open-source release of Descent 3 (Outrage Entertainment, 1999), preserving the full game engine and assets for modern platforms.
+
+#### SingleTrac (Outwars)
+
+- [OpenOutwars](https://github.com/CodaLilitari/OpenOutwars) - Reverse-engineering and reimplementation project for Outwars (1998) with a GOG symbol map, a hook DLL that swaps in reimplemented functions, format documentation and Python tools for `.ff` archives, `.MIS` missions, `.mml` mission lists, `.SPT` shell scripts and `.tpc`/`.gpc`/`.rpc`/`.dpc` mission data.
 
 #### Wolfire Games (Overgrowth)
 

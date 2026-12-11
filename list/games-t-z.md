@@ -20,6 +20,7 @@
 - [GCCompanion](https://github.com/itsLevande/GCCompanion) - Proof-of-concept tool for creating custom Groove Coaster arcade stages, combining a Blender-exported courseline with an Excel-authored chart/timing spreadsheet.
 - [WTF Is A TUMO?](https://github.com/itsLevande/WTF-Is-A-TUMO) - Converts Groove Coaster's `.tumo` course model format to and from `.obj`, by the same author as GCCompanion.
 - [gcm-downloader](https://github.com/Walter-o/gcm-downloader) - Archival downloader for Groove Coaster (mobile) server assets that parses the game's `.dat` chart files to resolve and fetch their referenced `.ogg`/`.m4a` music and preview files, alongside the `.pak` archives listing them.
+- [Groove-Coaster-Converter](https://github.com/oocyberkevinoo/Groove-Coaster-Converter) - C# tool to manage Groove Coaster songs, converting audio (OGG/WAV/Opus), gzip compressing and editing song entries, to move songs between game versions.
 
 ##### Space Invaders
 
@@ -42,10 +43,13 @@
 - [MBCoreDoc](https://github.com/markpryk/MBCoreDoc) - Reverse-engineered documentation of Warband's RGL engine terrain generation (including the SCO format), ground specifications, flora placement, particle systems and shaders.
 - [warband-l10n](https://github.com/Swyter/warband-l10n) - Tiny toolset converting between Transifex (via Joomla INI) and the Mount&Blade .csv language file format, for translating mods and games of the series.
 - [scotools](https://github.com/Swyter/scotools) - Small apps built on the scoUtils library that convert Mount&Blade scene (.sco) files to and from PNG, TGA, BMP and JPG images for editing in image editors.
+- [brf_sync_tools](https://github.com/markpryk/brf_sync_tools) - Standalone Qt-free command-line tool derived from openbrf-redux that converts Warband `.brf` resource files to and from an editable folder of JSON plus OBJ/SMD.
+- [UnityMBToolset](https://github.com/markpryk/UnityMBToolset) - Unity editor toolkit that imports and synchronizes Mount & Blade: Warband module data, scenes and assets (module system, BRF resources) into Unity.
 
 ##### Mount&Blade II: Bannerlord
 
 - [ArenaModdingTool](https://github.com/cookgreen/ArenaModdingTool) - Unofficial XML editor for Mount & Blade II: Bannerlord modules, importing a module's `SubModule.xml` for editing.
+- [BannerlordDataTools](https://github.com/markpryk/BannerlordDataTools) - Unity-based editor toolset that imports Bannerlord module XML data as ScriptableObjects for linked editing of items, characters and other moddable data.
 
 #### Marigul (Tamagotchi Town)
 
@@ -76,6 +80,10 @@
 
 - [tbh_saveeditor](https://github.com/andrenogrib/tbh_saveeditor) - Local browser-based Python editor for Taskbar Hero saves that validates edits against the game tables and recalculates the `SystemInfo` anti-tamper checksum on save; edits hero item enchantments with a class-based auto-build.
 
+#### Tea for God
+
+- [TeaRipper](https://github.com/N3rdL0rd/TeaRipper) - Python tools for Tea for God: `teacx` converts the game's `.cx` files (XML encoded for faster loading), and `tearipper` extracts and modifies assets and packs and unpacks mods.
+
 #### Team17
 
 - [alienbreed](https://github.com/hitchhikr/alienbreed) - Complete disassembly of the Amiga CD32 version of Alien Breed 92: Special Edition.
@@ -84,6 +92,8 @@
 
 - [xom-import](https://github.com/Psycrow101/Blender-3D-XOM-plugin) - Blender add-on for importing Worms 3D, Worms Ultimate Mayhem, and Worms Forts: Under Siege models (.xom3d) and animations (.xac); pairs with AlexBond's XomView tool for extracting these files from the game's bundles.
 - [Xombie](https://github.com/NicholasMoser/Xombie) - Java GUI application for reading and writing Worms 3D (GameCube) `.xom` files. See also [WormsNotes](https://github.com/NicholasMoser/WormsNotes) for documentation on the game's save data, maps, and DOL header.
+- [Worms3DTools](https://github.com/AlexBond2/Worms3DTools) - Delphi/Pascal tools for the Worms 3D series: the W3DMapEditor map editor, the W3DLauncher map loader and related utilities (with English and Russian map-making wiki).
+- [Xom2Xml](https://github.com/AlexBond2/Xom2Xml) - Console converter between Worms 3D-series `.xom` files and XML, using the `XOMSCHM.dat` scheme file (custom schemes supported).
 
 #### Bugbear Entertainment (Team6 Engine - FlatOut 3)
 
@@ -117,6 +127,7 @@
 #### Teeworlds
 
 - [libtw2](https://github.com/heinrich5991/libtw2) - Rust libraries and tools for Teeworlds/DDNet, with documentation and Kaitai Struct definitions for the map datafile, high-level map and demo (replay) formats, Huffman compression and network protocol.
+- [tml (TeeworldsMapLib)](https://github.com/erdbeere/tml) - Python module for reading, modifying and saving Teeworlds map files without the game client.
 
 #### Telltale Games
 
@@ -156,6 +167,8 @@
 - [RealEditor](https://github.com/VenoMKO/RealEditor) - Tera Online 32-bit and 64-bit client package editor/viewer for `.gpk`, `.gmp`, `.upk`, `.umap` and `.u` files. Exports and imports textures (TGA/PNG/DDS), sounds (OGG/CUE), skeletal meshes (FBX/PSK) and SpeedTree (SPT), exports animations, static meshes, maps and `DataCenter_Final.dat` (XML/JSON), and is used to create Tera mods.
   - Companion tool: [TMM](https://github.com/VenoMKO/TMM) (Tera Mod Manager) installs and manages 64-bit composite GPK mods made with Real Editor without manual `CompositePackageMapper.dat` patching.
 - [Tera_blender_level_importer](https://github.com/234523413432634/Tera_blender_level_importer) - Blender add-on for importing TERA level geometry.
+- [GPK_RePack (Terahelper)](https://github.com/GoneUp/GPK_RePack) - C# unpacker/repacker for TERA `.gpk` packages (Unreal Engine 3 `.upk` variant with header differences): extracts and modifies contents such as textures and audio, with x64 support and PkgMapper decryption.
+- [novadrop](https://github.com/vezel-dev/novadrop) - .NET libraries and global tools for TERA's client files: `novadrop-dc` for data center files, `novadrop-rc` for resource containers, and a formats library, plus launcher/client interop.
 
 #### Terminal Reality
 
@@ -271,6 +284,7 @@
 #### The 7th Guest
 
 - [v64tng](https://github.com/mattseabrook/v64tng) - Modern C++23 re-creation of The 7th Guest engine that runs from the original game directory (`.GJD`, `.RL` data), with VDX archive and cursor extraction modes, a modding wiki documenting the formats and tools for making new VDX files.
+- [The-7th-Guest-Toolset](https://github.com/mattseabrook/The-7th-Guest-Toolset) - Refactor of Denis Oezman's Object Pascal tools (T7GGrvEx, VDXExt) that extract BMP/WAV/AVI from The 7th Guest's GRV and VDX files, building with Free Pascal/Lazarus.
 
 #### PONOS (The Battle Cats)
 
@@ -386,8 +400,11 @@
 - [freeserf](https://github.com/freeserf/freeserf) - Open-source re-implementation of The Settlers I / Serf City (1993, Blue Byte), reading the original DOS or Amiga game data files.
 - [Settlers.ts](https://github.com/tomsoftware/Settlers.ts) - TypeScript/WebGL browser remake of The Settlers IV that reads the original game data directly; includes in-browser viewers for the game's `.gfx`, `.gl`/`.gh`, `.lib` and map files, with decoders for its compressed/encrypted resource formats.
 - [Return To The Roots](https://github.com/Return-To-The-Roots/s25client) - Actively maintained open-source remake of The Settlers II (Gold Edition) that loads the original game's data files (LST/BBM/LBM resources, palettes, maps, sounds) from an installed copy; uses the `libsiedler2` library (submodule) to read these formats.
+- [libsiedler2](https://github.com/Return-To-The-Roots/libsiedler2) - C++ library for reading and writing The Settlers II file formats (bitmaps, palettes, archives), used by Return To The Roots.
+- [s25edit](https://github.com/Return-To-The-Roots/s25edit) - Re-engineered map editor for The Settlers II Gold Edition maps, reading the original DATA and GFX files.
 - [JSettlers](https://github.com/jsettlers/settlers-remake) - Java remake of The Settlers III (PC/Android) that reads the original game's GFX/DAT image and sound files and map data. See also [paulwedeck/settlers-remake](https://github.com/paulwedeck/settlers-remake), the later active fork.
 - [sied3](https://github.com/tomsoftware/sied3) - Early C++ viewer for The Settlers III (Siedler 3) that reads the original map files and GFX image/animation files and renders the maps (map view only).
+- [libs3dat](https://github.com/paulwedeck/libs3dat) - C library for reading and writing Settlers III GFX and SND `.dat` files, with [libs3map](https://github.com/paulwedeck/libs3map) for `.map`/`.edm` map files.
 
 ##### Albion
 
@@ -399,7 +416,7 @@
 - [Anno2018](https://github.com/cmfcmf/Anno2018) - Browser-based rewrite of Anno 1602 using modern web techniques, importing graphics and configuration extracted from an installed copy of the original game, including savegame loading/rendering.
 - [mdcii-engine](https://github.com/siredmar/mdcii-engine) - Platform-independent remake of Anno 1602/1602 A.D., built on decoded original file formats. See also [roybaer/mdcii-engine](https://github.com/roybaer/mdcii-engine), the earlier project (by the same original author) this was continued from, focused on remaking the game's graphics engine and decoding further Anno 1602 file formats.
 - [MDCII](https://github.com/stwe/MDCII) - C++ editable isometric Anno 1602 world project reading the original game's BSH sprite files, palettes, COD scripts and savegames from an installed copy.
-- [Benno4j](https://github.com/stwe/Benno4j) - Java remake of Anno 1602 (NINA and History Edition) that parses the original BSH graphics and GAM savegames.
+- [Benno4j](https://github.com/stwe/Benno4j) (taken down; [mirror](https://github.com/noctilia/Benno4j)) - Java remake of Anno 1602 (NINA and History Edition) that parses the original BSH graphics and GAM savegames.
 - [anno1602-script-parser](https://github.com/mbugert/anno1602-script-parser) - Python grammar (lark) and interpreter for Anno 1602 KE's COD and GAD/INC script files, turning `HAEUSER.COD` and `FIGUREN.COD` into plain Python objects.
 - [anno16_docs](https://github.com/Green-Sky/anno16_docs) - Knowledge database documenting Anno 1602's file formats and internals.
 - [anno-tool](https://github.com/Danjb1/anno-tool) - Tool for parsing and editing the files of Anno 1602.
@@ -565,6 +582,10 @@
 - [KBot](https://github.com/coreprime/kbot) - Go toolkit and browser-based studio (asset explorer, map editor, unit viewer) for Total Annihilation and TA: Kingdoms assets, with a published format reference.
   - Formats: HPI, 3DO, COB/BOS scripts, GAF, TNT.
 - [Nanolathe](https://github.com/nanolathe-gg/nanolathe) - Go clean-room reimplementation of Total Annihilation that loads the original HPI archives and publishes research and file-format documentation.
+- [terra](https://github.com/nanolathe-gg/terra) - Browser-based terrain and map editor for Total Annihilation (experimental) that exports playable `.ufo` maps in the game's 256-color palette, from the Nanolathe project.
+- [kbot-io](https://github.com/coreprime/kbot-io) - Go module split out of KBot with parsers/writers and a virtual filesystem for Total Annihilation and TA: Kingdoms data.
+  - Formats: HPI/GP3, GAF/TSF, PCX, PAL, TNT/SCT, FNT, 3DO/TDO, TDF, BIK/Smacker headers, COB scripts (parser, compiler, decompiler, linter).
+- [legacy-documentation](https://github.com/coreprime/legacy-documentation) - Community-gathered file format notes for Total Annihilation and TA: Kingdoms (3DO, COB, HPI, SCT, TNT, FBI/TDF) plus the documents from the abandoned TA to TA:K conversion.
 
 #### Clipper Software (Touché: The Adventures of the Fifth Musketeer)
 
@@ -575,10 +596,12 @@
 #### Team Shanghai Alice (Touhou)
 
 - [ReC98 (decomp)](https://github.com/nmlgc/ReC98) - Matching decompilation of Touhou PC-98 games (74% complete).
+- [thtk](https://github.com/thpatch/thtk) - Touhou Toolkit from the Touhou Patch Center: command-line tools to extract and create `.dat` archives (thdat), and to compile and decompile ANM (thanm), ECL (thecl), MSG (thmsg) and STD files across the Windows games from Touhou 1 to 20. See also [re_thtk_gui](https://github.com/RUEEE/re_thtk_gui), a GUI front end for thtk versions.
 - [truth](https://github.com/ExpHP/truth) - Multipass compiler/decompiler for Touhou binary script files (STD, ANM, MSG formats).
 - [eclmap](https://github.com/Priw8/eclmap) - Mnemonic mapping files for thtk's thecl/thanm compilers/decompilers, giving human-readable instruction names when compiling/decompiling ECL and ANM binary script files across Touhou versions from TH08 through TH17/alcostg.
 - [parakit](https://github.com/Guy-L/parakit) - Python scripting framework that extracts and analyzes gameplay-relevant data (RNG state, hitboxes, spawns, and more) directly from running Touhou games, for score players and researchers.
 - [TH.PAK.Tool](https://github.com/Ekey/TH.PAK.Tool) - Tool for extracting DAT archives from the Touhou Project games series.
+- [GPKTool](https://github.com/pionome/GPKTool) - Unpacks and repacks `.gpk` files from Touhou Sky Arena (tested on the PC version of Matsuri Climax).
 - [thcrap](https://github.com/devinacker/thcrap) - Touhou Community Reliant Automatic Patcher; runtime patching engine that reads and rewrites Touhou games' proprietary archive/DAT formats to apply fan translations and mods.
 - [th-re-data](https://github.com/exphp-share/th-re-data) - Exported Binary Ninja reverse-engineering data (addresses, structures) for various Touhou games, including notes on DAT file layout/renaming across game versions.
 - [EoSDecomp](https://github.com/wearrrrr/EoSDecomp) - In-progress byte-accurate decompilation of Touhou 6: Embodiment of Scarlet Devil (Windows), distinct from the PC-98-era ReC98 decompilation project.
@@ -686,10 +709,21 @@
 #### Two Worlds
 
 - [TwoWorlds_PAR_Editor](https://github.com/MedievalDev/TwoWorlds_PAR_Editor) - Python/tkinter GUI editor for Two Worlds 1 `.par` parameter files (NPCs, weapons, spells, items) with byte-perfect round trips of the zlib dual-stream format, SDK field labels, JSON export/import and a written format spec.
+- [TW1_ParEditor](https://github.com/MedievalDev/TW1_ParEditor) - Editor for the Two Worlds 1 `.par` parameter database that opens `.wd` game archives directly, with SDK field names, groups, live filter and compare & merge.
+- [TW1_WDPacker](https://github.com/MedievalDev/TW1_WDPacker) - Drag-and-drop unpacker/packer for Two Worlds 1 `.wd` archives, built on buglord's WD Repacker (`wdio.py`).
+- [Two-Worlds-VDF-In-Export-Tool](https://github.com/MedievalDev/Two-Worlds-VDF-In-Export-Tool) - Python tools for Two Worlds 1 3D models with reverse-engineered VDF/NTF documentation: Blender VDF import/export add-on, VDF-to-OBJ and OBJ-to-VDF converters, and an NTF node-tree editor (`.vdf`, `.bon`, `.vif`, `.d00`-`.d03`).
+- [Twor-Worlds-Dialog-Viewer-Editor](https://github.com/MedievalDev/Twor-Worlds-Dialog-Viewer-Editor) - Pure-Python viewer/editor for Two Worlds 1 `.lan` language files (byte-perfect round-trip, diff mode) and a quest/dialog editor for `.idx`, `.qtx` and read-only `.shf` files.
+- [Twor-Worlds-LND-Viewer](https://github.com/MedievalDev/Twor-Worlds-LND-Viewer) - Python toolkit for Two Worlds 1 `.lnd` map tiles: section viewer/editor with byte-perfect pack/unpack, layer export to PNG (heightmap, water, passable, EAX), a stitched 108-tile world viewer and an object exporter.
+- [TW1_MinimapTool](https://github.com/MedievalDev/TW1_MinimapTool) - Views, replaces and creates the Two Worlds 1 minimap tiles (`Map_<level>@0-3.dds`, DXT1) stored in `Levels.wd`, and packs them as a mod `.wd`.
+- [TW1_EcoTool](https://github.com/MedievalDev/TW1_EcoTool) - Turns Two Worlds 1 compiled `.eco` scripts back into compilable SDK-style source by matching candidate sources byte for byte against the game's scripts.
+- [TW1_SavegamePatcher](https://github.com/MedievalDev/TW1_SavegamePatcher) - Patches Two Worlds 1 save games to match enabled mods by rewriting the script bytecode, quest tables and map markers stored inside the save.
+- [Two-Worlds-Modding-HUB](https://github.com/MedievalDev/Two-Worlds-Modding-HUB) - Launcher and documentation hub for Two Worlds 1 modding tools with bilingual guides and notes on the `.wd`, `.lan`, `.par`, `.lnd`, `.vdf` and `.phx` file formats.
 
 #### Krome Studios (Ty the Tasmanian Tiger)
 
 - [ty-1-tools](https://github.com/Dnawrkshp/ty-1-tools) - Modding toolkit for the Windows edition of Ty the Tasmanian Tiger, including RKV Extract for the game's RKV archive format, plus a resource manager and mod manager.
+- [Krome-BNI-Parser](https://github.com/1superchip/Krome-BNI-Parser) - Python parser for Krome Studios BNI ini files, with selectable endianness (little for Xbox/PS2, big for GameCube/Wii).
+- [Rkv-Extractor](https://github.com/1superchip/Rkv-Extractor) - Python extractor for Krome/Merkury RKV1 and RKV2 archives: lists file and directory names and extracts files by name (no writing or building).
 
 #### Type-Moon
 
@@ -709,10 +743,12 @@
 - [mahoyo_tools](https://github.com/loicfrance/mahoyo_tools) - Extraction/reinjection tool for the Steam version of Mahoutsukai no Yoru.
 - [MahoyoHDRepack](https://github.com/nike4613/MahoyoHDRepack) - Extraction, modification, and repacking tool for the Nintendo Switch release of Mahoutsukai no Yoru (Mahoyo HD).
 - [MahoyoFileFormatConverter](https://github.com/nijinekoyo/MahoyoFileFormatConverter) - Converts Witch on the Holy Night's `.hw` audio format to `.ogg`; pair with HunexFileArchiveTool for unpacking the surrounding `.hfa` archives.
+- [HuneX-Scripting](https://github.com/Jannabie/HuneX-Scripting) - Python tools for Witch on the Holy Night Remastered (Steam): `.hfa` archive pack/unpack, `.ctd` script text, `.cbg` background/UI images and `.mzp` sprite/CG decode and encode.
 
 ##### Fate/stay night (Remastered)
 
 - [FSNr_tools](https://github.com/kurikomoe/FSNr_tools) - Unpacks and repacks `.epk` archives from the Steam version of Fate/stay night [Remastered].
+- [FSN-Remastered-Decompiler](https://github.com/Jannabie/FSN-Remastered-Decompiler) - Python toolkit for Fate/stay night Remastered (Steam): unpacks the FPD `.bin` packs, decrypts and exports/imports `.epk` locale text, and builds patched packs.
 
 ##### Fate/EXTELLA
 
@@ -721,6 +757,14 @@
 ##### Fate/stay night: Realta Nua (PS2)
 
 - [mf_pack](https://github.com/RikuKH3/mf_pack) - Unpacker/repacker for archive files used in the PS2 version of Fate/stay night [Realta Nua].
+
+##### Fate/Grand Order
+
+- [FGOAssetsModifyTool](https://github.com/hexstr/FGOAssetsModifyTool) - Decrypts and re-encrypts Fate/Grand Order (Android) asset bin files, `AssetStorage` and `.unity3d` script assets, exporting asset and audio name tables to JSON.
+
+##### Melty Blood
+
+- [MB-2000T](https://github.com/Jannabie/MB-2000T) - Python library/CLI for unpacking and repacking Melty Blood (2002) `.p` archives, plus a GUI script text editor for translators (Mirror Moon English patch archive format).
 
 ### U
 #### Radica Games (U.B. Funkeys)
@@ -771,6 +815,7 @@ See also: [OpenSpace](engines.md#openspace).
 - [acb-rdv](https://github.com/michal-kapala/acb-rdv) - Reimplementation of Assassin's Creed Brotherhood's Quazal Rendez-Vous (RDV) online backend (matchmaking, authentication, secure service), building on zeroKilo's GRO backend research.
 - [acs-anvil-research](https://github.com/grm2ngo/acs-anvil-research) - Python format tooling, specs and notes for Assassin's Creed Syndicate (AnvilNext, 2015).
   - Tools: `.forge` archive reader, mesh extraction to OBJ, texture decoding.
+- [r6-dissect](https://github.com/redraskal/r6-dissect) - Go match replay API and CLI for Rainbow Six: Siege `.rec` (Dissect) files: reads match info (version, map, mode, teams, players) and feedback (kills, headshots, objectives, defuser plants, bans, disconnects) to JSON or Excel.
 
 ##### Prince of Persia (2008)
 
@@ -888,6 +933,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 - [Ubisoft-Int](https://github.com/OAleex/Ubisoft-Int) - Extractor/rebuilder for Ubisoft `.int` video container files (IPU video + PCM audio).
 - [Rocksmith2014.NET](https://github.com/iminashi/Rocksmith2014.NET) - F#/C# libraries and a cross-platform DLC Builder app for Rocksmith 2014 custom DLC: PSARC archives, SNG/XML arrangement conversion, profile files, wav/ogg/wem audio conversion and DDS conversion.
 - [rocksmith-custom-song-toolkit](https://github.com/rscustom/rocksmith-custom-song-toolkit) - Original toolkit for creating Rocksmith and Rocksmith 2014 custom songs; end of life, superseded by the DLC Builder in Rocksmith2014.NET.
+- [DDCImprover](https://github.com/iminashi/DDCImprover) - C# tool (WPF, Avalonia and CLI) for processing Rocksmith 2014 arrangement XML files: keeps DDC (Dynamic Difficulty Creator) from moving sections that are not on the first beat of a measure, restores FHPs and handles files with manual DD.
+- [RocksmithXmlCombiner](https://github.com/iminashi/RocksmithXmlCombiner) - Stitches Rocksmith 2014 arrangement XML files and their audio together for album-length CDLC, with Toolkit template import and per-arrangement tone handling.
+- [RocksmithFontGenerator](https://github.com/iminashi/RocksmithFontGenerator) - Generates Rocksmith 2014 lyric font texture files for Windows so lyrics can use any language.
+- [ShowlightEditor](https://github.com/iminashi/ShowlightEditor) - WPF editor and generator (with CLI) for Rocksmith 2014 showlight XML files.
 - [BGE20Text](https://github.com/TomEvin/BGE20Text) - Command-line .NET tool that unpacks and repacks the text `.pak` files (for example `Text-en_US.pak`) of Beyond Good & Evil - 20th Anniversary Edition; tested on PC, PS4 and Switch, not compatible with the original game.
 - [hypekit](https://github.com/eliasehmann/hypekit) - Pure-Python library, CLI and desktop app for Hype: The Time Quest (1999) that browses and exports sounds, dialogue, textures, 3D characters with animations and saves.
 - [jadeview](https://github.com/karozero/jadeview) - Modding tool for Beyond Good & Evil (PC, 2003): asset viewer, scene editor and builder for `sally_clean.bf` BIG archives.
@@ -942,6 +991,11 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 
 - [UaDSaveEditor](https://github.com/pm14kas/UaDSaveEditor) - C# save editor for Up and Down, working with the game's ciphered `savegame` file.
 
+#### Urban Assault
+
+- [TerraTools-Windows-Viewer](https://github.com/CodaLilitari/TerraTools-Windows-Viewer) - Windows reconstruction of the 1998 TerraTools/VFM object viewer that loads and renders Urban Assault `.base`, `.sklt`, `.ANM` and `.ILBM` resources, captures frames and assembles animated GIFs.
+- [OpenNeoUAStudio-Retail-Indexed-Viewer](https://github.com/CodaLilitari/OpenNeoUAStudio-Retail-Indexed-Viewer) - Python viewer-focused fork of OpenNeoUA Studio, the Urban Assault asset editor and extraction workbench, adding retail indexed-colour rendering and a native PlayStation prototype asset viewer with archival exports.
+
 ### V
 #### V-Rally
 
@@ -992,6 +1046,8 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 #### Vigilante 8
 
 - [V8_EXP_Level_Compiler](https://github.com/DenGameRU/V8_EXP_Level_Compiler) - Delphi 7 utility that extracts, analyzes and rebuilds the `.EXP` level data archives of Vigilante 8 (PlayStation).
+- [V8COLORS](https://github.com/DenGameRU/V8COLORS) - Delphi 7 editor for the 32-byte fog and sky colour blocks (`COLS`) of Vigilante 8 (PS1) maps.
+- [V8_ZMap_Editor](https://github.com/DenGameRU/V8_ZMap_Editor) - Delphi 7 tile editor for the global 32x32 zone map (`ZMAP`) files of Vigilante 8 (PS1).
 
 #### Anego Systems (Vintage Story)
 
@@ -1000,6 +1056,9 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 #### Viper Racing
 
 - [viper-racing-modding](https://github.com/HerbFargus/viper-racing-modding) - Python toolkit (`vrmod`) and desktop mod manager for Viper Racing (1998) that parses and rebuilds the game's file formats, previews cars and tracks in 3D, edits textures and swaps tracks, with reverse engineering documentation.
+- [viper-racing-track-viewer](https://github.com/HerbFargus/viper-racing-track-viewer) - Three.js browser viewer for the 8 Viper Racing tracks with unlimited zoom, using geometry converted from the original game files by the bundled `extract_path.py`/`extract_car.py` scripts.
+- [viper-racing-gallery](https://github.com/HerbFargus/viper-racing-gallery) - Browser gallery that previews community Viper Racing car and track mods in live 3D (reading them with `vrmod` via Pyodide), with a catalog manifest and thumbnails generated from the assets.
+- [viper-racing-legacy-modding-tools](https://github.com/HerbFargus/viper-racing-legacy-modding-tools) - Archive of the community's legacy Viper Racing tools (eg. `MKRES.EXE`), car and track mods and modding resources, organized by branch, with notes on where each tool came from.
 
 #### Virtua Cop
 
@@ -1016,6 +1075,11 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 - [V Utils](https://github.com/sevonj/v_utils) - Miscellaneous Saints Row 2 tools: a model viewer with limited smesh/cmesh format support and a CLI packfile (un)packer.
 - [RFGM.Formats](https://github.com/rfg-modding/RFGM.Formats) - C# library for reading and writing Red Faction: Guerrilla file formats (packfiles, PEG textures, cpu/gpu mesh pairs and more), with a per-format read/write support table.
 - [Kinzie's Toy Box](https://github.com/volition-inc/Kinzies-Toy-Box) - Volition's early Saints Row 3 modding release with file format documentation (`vpp_pc`, `str2_pc`, czn/gzn), Lua script action docs and Windows tools: packfile tool (vPkg), pack and PEG texture viewers, PEG assembler, table file editor and vehicle table cruncher.
+- [Nanoforge](https://github.com/rfg-modding/Nanoforge) - Map editor and modding tool for Red Faction: Guerrilla that loads terrain and object data and views/exports meshes, aiming to cover all of its file formats.
+- [RfgTools++](https://github.com/rfg-modding/RfgToolsPlusPlus) - C++ library for the PC Red Faction: Guerrilla file formats (packfiles, textures, meshes, vint_doc, asm_pc), with a per-format support table; the code behind the original Nanoforge.
+- [rfg-localization](https://github.com/rfg-modding/rfg-localization) - Decodes Red Faction: Guerrilla Re-Mars-tered `.rfglocatext` localization files to XML and re-encodes them, with string identifier scraping from XTBL files.
+- [RFGR.SaveEditor](https://github.com/rfg-modding/RFGR.SaveEditor) - Save editor for Red Faction: Guerrilla Re-Mars-tered (GOG and Steam) covering slots, player stats and position, with automatic backups.
+- [RFGR-Shaders](https://github.com/rfg-modding/RFGR-Shaders) - Recreated Red Faction: Guerrilla Re-Mars-tered HLSL shader sources, generated by extracting DXBC bytecode from the `.fxo_kg` shader files and converting it via DXVK.
 
 ### W
 
@@ -1030,6 +1094,14 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 #### War Thunder
 
 - [wt_replay_decoder](https://github.com/llama-for3ver/wt_replay_decoder) - Rust library (`wrpl` crate) that parses War Thunder replay files; semi-abandoned, the README points to wrpl-inspector.
+- [wt_blk](https://github.com/Warthunder-Open-Source-Foundation/wt_blk) - Rust library parsing War Thunder BLK block files, VROMFS archives and other binary formats, with format documentation and Python and WASM bindings.
+- [wt_ext_cli](https://github.com/Warthunder-Open-Source-Foundation/wt_ext_cli) - Rust command-line tool for extracting and transforming War Thunder BLK and VROMFS files; the reference front end for wt_blk.
+- [WtFileUtils](https://github.com/LivingTheDagor/WtFileUtils) - Python module for unpacking War Thunder VROMFS archives and decoding BLK files into JSON-like dictionaries; work in progress.
+- [WrplReplayParser](https://github.com/LivingTheDagor/WrplReplayParser) - C++ parser with Python bindings for War Thunder `.wrpl` replays: battle and chat messages, player and team data, entity construction and aircraft/tank positions.
+- [wrpl-inspector](https://github.com/maxsupermanhd/wrpl-inspector) - Go library and Dear ImGui application for exploring the War Thunder replay format: static header, settings and results BLK, packet stream, and server replays, with pluggable parsers.
+- [warthunder-replay-parser](https://github.com/nilshellerhoff/warthunder-replay-parser) - Python scripts for basic parsing of War Thunder `.wrpl` replays, including multipart server replays.
+- [clog-decrypter](https://github.com/cyberofficial/clog-decrypter) - Python script (with a WASM build) that XOR-decrypts War Thunder `.clog` log files to text.
+- [wt-tools](https://github.com/klensy/wt-tools) - Python tools for War Thunder (also Cuisine Royale and Enlisted): unpack VROMFS archives, BLK data, DDSx textures, `.clog` logs, replay (`.wrpl`) files and diff updates.
 
 #### Wargame: Red Dragon
 
@@ -1042,6 +1114,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 #### WarioWare: D.I.Y.
 
 - [mio2it](https://github.com/dakrk/mio2it) - Converts WarioWare D.I.Y. music data (`.mio` files) into Impulse Tracker modules.
+
+#### Warzone 2100
+
+- [WMT](https://github.com/maxsupermanhd/WMT) - C++ Warzone Map Tool that reads old Warzone 2100 map formats and FlaME header comments, generates preview images with tweakable terrain colors and prints map analysis such as structure counts.
 
 #### WayForward
 
@@ -1115,9 +1191,17 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 - [CorrinoEngine](https://github.com/cookgreen/CorrinoEngine) - Open-source C# game engine recreating Emperor: Battle for Dune (2001, Westwood Studios) from its original data files.
 - [Dune_Emperor_Interceptor](https://github.com/TheNuSan/Dune_Emperor_Interceptor) - DirectX call interceptor (built on elishacloud/DirectX-Wrappers) that dumps in-game mesh vertex positions and normals from modified vertex buffers to text files.
 
+##### Lands of Lore: The Throne of Chaos
+
+- [lands-of-lore-1-re](https://github.com/KForestland/lands-of-lore-1-re) - Documentation of the data file formats and game rules of Lands of Lore: The Throne of Chaos (DOS, 1993), with Python tools that read files from your own copy of the game.
+
 ##### Lands of Lore II: Guardians of Destiny
 
 - [lands-of-lore-2-re](https://github.com/KForestland/lands-of-lore-2-re) - Documentation of the game's data file formats and rules, with Python tools that read them from your own copy (level pictures, edition identification, unused content notes).
+
+##### Lands of Lore III
+
+- [Lands-of-lore-3-re](https://github.com/KForestland/Lands-of-lore-3-re) - Documentation of the data file formats of Lands of Lore III (1999), with Python tools that read the layout of 51 of the 56 files in the GOG DAT folder.
 
 #### Zed Two (Wetrix)
 
@@ -1126,6 +1210,7 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 #### Leaf (White Album 2)
 
 - [wa2-godot](https://github.com/dorakyuraduang/whitealbum2-Android) - Godot-based Android port of the visual novel White Album 2, reimplementing the game's proprietary script/resource engine (scripts, save data, image/audio decoding) from scratch in C#, reading the original PC version's game files (which the user must supply).
+- [Leaf-Arch](https://github.com/Jannabie/Leaf-Arch) - Extracts and repacks the KCAP `.pak` archives of White Album 2 (exkizpak extraction plus a Python repacker with Shift-JIS filename support).
 
 #### Carbine Studios (WildStar)
 
@@ -1162,6 +1247,7 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 - [yretenai/Akizuki](https://github.com/neptuwunium/Akizuki/tree/csharp-legacy) - World of Warships file format research project.
 - [lesta-file-formats](https://github.com/AlexKimov/lesta-file-formats) - File format templates and tools for games made by Lesta Studio.
 - [wows-toolkit](https://github.com/landaire/wows-toolkit) - Swiss army knife for World of Warships, unpacking and inspecting the game's asset and replay formats alongside the existing wowsdeob script deobfuscator.
+- [WoWS_Skin_Editor](https://github.com/Ch0m1n/WoWS_Skin_Editor) - Local browser-based skin editor that extracts ships and textures from an installed World of Warships, with 2D/3D painting, image layers, PNG/DDS skin import and PNG/DDS export (`.wowskin` projects).
 - [DAVA Resource Studio](https://github.com/vorlie/DAVA-Resource-Studio) - Windows desktop toolkit (Rust/Tauri/React) for inspecting and modifying World of Tanks Blitz resources; understands the outer DVPL container, presents the game Data directory as a virtual filesystem, and supports BNK (Wwise audio).
 - [dvpl](https://github.com/lanylow/dvpl) - Simple command-line tool for compressing and decompressing the `.dvpl` container format used by World of Tanks Blitz. See also [dvpl_converter](https://github.com/Tankerch/dvpl_converter), an alternative implementation of the same format.
 - [WOTBSCPGFormat](https://github.com/Pyogenics/WOTBSCPGFormat) - Reverse-engineered documentation (plus an in-progress Blender import plugin) for World of Tanks Blitz's SCPG model format, the paired `.scg`/`.sc2` files based on the DAVA engine's SceneFileV2/PolygonGroup structures.
@@ -1195,6 +1281,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 - [Xbox_RAW2](https://github.com/coreynguyen/Xbox_RAW2) - MaxScript tool for WWE Raw 2 (Xbox) supporting FML model import/export, FPK archive unpacking, and material/texture management.
 
 ### X
+#### X-Men Legends
+
+- [X-Men-Legends-NGage-Asset-Viewer](https://github.com/KaikoClanworth1/X-Men-Legends-NGage-Asset-Viewer) - Browser-based viewer for the X-Men Legends N-Gage prototype's `assets.pkg` (maps, missions, sprites, character animations, sound banks, voice acting, FMV, dialogue and gameplay data tables), with the reverse-engineered formats documented in FORMATS.md.
+
 #### EgoSoft (X4)
 
 - [X4Tools](https://github.com/REDxEYE/X4Tools) - Standalone plugin for importing and exporting assets from X4 game.
@@ -1202,6 +1292,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 #### Deep Shadows (Xenus)
 
 - [Xenus DT1 Decompiler](https://github.com/CodeNoob53/xenus-dt1-decompiler) - .NET tool that batch-decodes `.DT1`/`.DT2` texture caches of Xenus 2: White Gold and Boiling Point: Road to Hell (The Precursors untested) to DDS/TGA/PNG, using a managed reimplementation of the engine's VELoader decoder.
+
+#### xxxHOLiC
+
+- [xxxTRACT](https://github.com/Sasdarl/xxxTRACT) - Python script that extracts and rebuilds the `.BIN`/`.PAK` files of xxxHOLiC: Watanuki no Izayoi Sowa (PS2), unpacking nested packed files recursively by default.
 
 ### Y
 #### Yacht Club Games
@@ -1295,6 +1389,10 @@ See also: [Unreal Engine](engines.md#unreal-engine).
 - [TrailsintheSky1stChapter](https://github.com/turtle-insect/TrailsintheSky1stChapter) - Save data editor for Trails in the Sky 1st Chapter (Switch and Steam).
   - Same author's [TrailsintheSky2ndChapter](https://github.com/turtle-insect/TrailsintheSky2ndChapter) editor for Trails in the Sky 2nd Chapter (Switch).
 - [SST](https://github.com/Lutepatious/SST) - Analysis/conversion tools for Falcom's Sorcerian, converting the game's map, character, and NPC/monster pattern files to BMP images.
+
+#### Yumimi Mix
+
+- [ymmtools](https://github.com/suppertails66/ymmtools) - C++ tools for Yumimi Mix (Mega CD): `ymm_scenerip` and `ymm_scenebuild` unpack and rebuild scene `.DAT` files; they also work with the Saturn port, Yumimi Mix Remix.
 
 #### Yuru Camp / Summertime Render
 

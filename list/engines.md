@@ -31,7 +31,9 @@
 - [Dagor Engine](https://github.com/GaijinEntertainment/DagorEngine) - Open-source release of the Dagor Engine (War Thunder, Enlisted) including parts of the toolchain.
 - [dagor-file-formats](https://github.com/AlexKimov/dagor-file-formats) - Community reverse-engineering research and format templates for the Dagor Engine.
 - [wt-unpack](https://github.com/patodois/wt-unpack) - Rust tools for reading War Thunder game data from your own install: vromfs archives, BLK, DXP textures and GRP models, with glTF export of models, level scenes and sounds.
+- [wt-formats](https://github.com/patodois/wt-formats) - Rust library reading War Thunder's Dagor Engine resource formats: GRP packs, DynModels and skeletons, and DXP packs with DDSx textures (stored, zstd or Oodle packed) and PNG output.
 - [Dagor-Asset-Explorer](https://github.com/quentin-dh/Dagor-Asset-Explorer) - Python asset explorer and exporter for Dagor engine games (War Thunder, Enlisted) that exports models with bones to OBJ/DMF/Source engine and converts normal maps, shaders and materials.
+- [Dagor-Asset-Explorer-Tools](https://github.com/quentin-dh/Dagor-Asset-Explorer-Tools) - Blender importer (2.92 to 3.6) for Dagor Model Files (DMF) and Dagor Prop Layout (DPL) files exported by Dagor Asset Explorer, with skeletons and automatic shader graph generation.
 
 #### Fox Engine
 
@@ -159,6 +161,9 @@
 - [Bsp2Mprt](https://github.com/Swagguy47/Bsp2Mprt) - Generates `.mprt` prop-placement files from Titanfall-engine maps using bsp_tool, as an alternative to Legion+; compatible with the Apex Map Importer and Titanfall Unity Tools MPRT parsers.
 - [respawn_cubemap_tool](https://github.com/snake-biscuits/respawn_cubemap_tool) - Python tools for extracting `cubemaps.hdr.vtf` files from Titanfall 2 and Apex Legends maps and saving the cubemap sides as DDS images.
 - [bish](https://github.com/snake-biscuits/bish) - REPL-oriented reverse engineering tool for Titanfall 2 shaders: parses the compiled DXBC `.fxc` files extracted with rsx and exposes their chunks and instructions.
+- [rspn_imhex_patterns](https://github.com/EM4Volts/rspn_imhex_patterns) - ImHex patterns for the reSource engine games (Titanfall 1 and 2, Apex Legends); Titanfall 2 patterns so far.
+- [HarmonyVPKTool](https://github.com/harmonytf/HarmonyVPKTool) - Electron app (built on TFVPKTool) that unpacks Titanfall/Respawn `.vpk` archives, faster than cra0's VPKTool.
+- [R5RBaker](https://github.com/R5Reloaded/R5RBaker) - Qt tool to preview, edit and build assets for rSource games (Apex Legends support in progress, Titanfall 2 planned).
 
 #### Source (Valve)
 
@@ -239,6 +244,7 @@
 - [csgo-demoinfo](https://github.com/ValveSoftware/csgo-demoinfo) - Valve's official `demoinfogo` C++ tool that parses Counter-Strike: Global Offensive `.dem` demo files (protobuf-based) and dumps every message in them, with the `.proto` definitions for the demo and network messages.
 - [csgo-demo-voice-capture-example](https://github.com/saiko-tech/csgo-demo-voice-capture-example) - Example showing how to locate and decode the embedded voice-chat audio packets stored inside Counter-Strike: Global Offensive .dem demo files.
 - [Tf2DemoSalvage](https://github.com/PinKushin/Tf2DemoSalvage) - Standalone parser, text decompiler/compiler and 3D viewer for Team Fortress 2 `.dem` demos from any era, including demos broken by later client updates.
+- [Source-Map-Viewer](https://github.com/Potat05/Source-Map-Viewer) - TypeScript browser viewer for Source engine maps (BSP geometry, VTF textures, VMT materials) from a dropped game folder; tested with Team Fortress 2.
 
 ##### Maps & BSP
 
@@ -286,6 +292,7 @@
 - [BS2PC](https://github.com/Triang3l/BS2PC) - Converts Half-Life maps between the PC and PlayStation 2 port's .bsp formats.
 - [goldsrc-bsp-viewer](https://github.com/urgorri/goldsrc-bsp-viewer) - Framework-agnostic viewer for GoldSrc BSP map files from Half-Life, built with Three.js, with an optional React wrapper.
 - [BSPUtils](https://github.com/Donkie/BSPUtils) - Command-line .NET Core programs and library for interacting with the Source Engine's Binary Space Partition (.bsp) file format, including lump extraction.
+- [entremover_bsp](https://github.com/meepen/entremover_bsp) - C++ command-line tool that splits the entity lump out of a BSP map into a separate lump file and writes a BSP without it.
 - [GldSrcBSPditor](https://github.com/Sergey-KoRJiK/GldSrcBSPditor) - GoldSrc BSP viewer and editor for Half-Life, supporting lightmap editing (import/export per face and style) and texture editing (import/export per mipmap, mass export to WAD3).
 - [GldSrcBSPtoSMD](https://github.com/Sergey-KoRJiK/GldSrcBSPtoSMD) - Exports GoldSrc BSP map brush geometry (Half-Life) to static SMD models, preserving texture coordinates and names; companion to GldSrcBSPditor above.
 - [SourceEngineBSPditor](https://github.com/Sergey-KoRJiK/SourceEngineBSPditor) - Source Engine counterpart to the same author's GldSrcBSPditor: views and edits Source BSP maps, with lightmap atlas/per-pixel preview, leaf bounding-box preview, HDR/LDR tonemap exposure, and per-face vertex/plane/texinfo inspection.
@@ -319,6 +326,7 @@
 - [HalfLifeAssetManager](https://github.com/SamVanheer/HalfLifeAssetManager) - Tool to view and edit Half-Life 1 (GoldSrc) MDL models.
 - [Source2Converter](https://github.com/REDxEYE/Source2Converter) - Toolset for converting Source 1 models to Source 2, by the author of SourceIO above.
 - [GoldSrcSpriteThumbnailProvider](https://github.com/crskycode/GoldSrcSpriteThumbnailProvider) - Windows Explorer thumbnail provider extension that renders previews of Half-Life 1 (GoldSrc) .spr sprite files directly in Explorer.
+- [GoldSrcSprite](https://github.com/jpiolho/GoldSrcSprite) - C# (.NET Standard) library for reading, editing and saving GoldSrc (Half-Life) `.spr` sprite files: shared 256-color palette, per-frame sizes and origins, orientation and render types, and frame bitmap export.
 - [GIMP-hl-sprite-plugin](https://github.com/Psycrow101/GIMP-hl-sprite-plugin) - GIMP plugin for importing and exporting Half-Life (GoldSrc) sprite (.spr) files. See also the same author's [GIMP-hl-alphatest-plugin](https://github.com/Psycrow101/GIMP-hl-alphatest-plugin) (converts an image to color-indexed mode with alpha-channel colors moved to the palette's last index, matching GoldSrc's alpha-test texture convention) and [GIMP-hl-colormap-plugin](https://github.com/Psycrow101/GIMP-hl-colormap-plugin) (groups a palette into topcolor/bottomcolor team-color sections from layer masks).
 - [mdldec-go](https://github.com/Psycrow101/mdldec-golang) - GoldSrc .mdl model decompiler written in Go, supporting the vertex weights used by Xash3D FWGS.
 - [hl-hud-upscaler](https://github.com/mrglaster/hl-hud-upscaler) - Generates higher-resolution Half-Life weapon HUD `.spr` sprite sheets and their matching `.txt` coordinate files, for compatibility with the 25th Anniversary update's higher-resolution HUD support (works with both pre- and post-anniversary game versions).
@@ -342,6 +350,9 @@
 - [source2utils](https://github.com/Rectus/source2utils) - Batch converter for Source 1 VMT material scripts to the Source 2 VMAT format.
 - [VTF-Viewer](https://github.com/u1krsh/VTF-Viewer) - Cross-platform VTF viewer and VMT editor for Source Engine games (Half-Life 2, Team Fortress 2, CS:GO, Portal, Left 4 Dead).
 - [vcs_repack](https://github.com/EM4Volts/vcs_repack) - Python script (vcspy) that unpacks and repacks Source 1 `.vcs` compiled shader files, for mass decompilation and recompilation of small changes; handles only version 6 files as used by Source Filmmaker, Portal 2, and Titanfall 2.
+- [vtf2png](https://github.com/eXeC64/vtf2png) - C command-line tool that converts Source Engine VTF images (RGBA variants and DXT compression) to PNG, with frame selection.
+- [vtf2png-app](https://github.com/Mrroboto9819/vtf2png-app) - Tauri desktop app with a pure-Rust decoder that batch-converts VTF files (uncompressed formats and DXT1/3/5) to PNG on Windows, macOS and Linux.
+- [Valve-Utils](https://github.com/Potat05/Valve-Utils) - JavaScript library for loading, creating and modifying VTF files (DXT1 and other formats, mipmaps, resources), with a browser TF2 spray creator built on it.
 
 ##### Packages & Filesystem (VPK/GCF/GMA/WAD)
 
@@ -360,6 +371,7 @@
 - [fastwad](https://github.com/urgorri/fastwad) - C++17 CLI and header-only SDK for building, listing and extracting GoldSrc (WAD3) and Quake (WAD2) texture WADs, with PNG/BMP extraction, 256-color quantization, mipmap generation and JSON output.
 - [vpk](https://github.com/ValvePython/vpk) - Python library and CLI for opening, searching, extracting, and creating Valve VPK archives.
 - [vpk-tools](https://github.com/K4ryuu/vpk-tools) - Zero-dependency Valve VPK archive reader/writer for Node.js and Bun, with full v1/v2 support, CRC32 + MD5 verification, multi-chunk archives, RSA signing, diffing, and a CLI.
+- [vpkex](https://github.com/eXeC64/vpkex) - Small C command-line tool that lists and extracts files from Valve `_dir.vpk` archives.
 - [BspWadEmbed](https://github.com/Psycrow101/BspWadEmbed) - Python script for embedding a WAD texture archive into a GoldSrc BSP map file, with support for quickly replacing textures on the map.
 - [CSO-Paker](https://github.com/overl4y/CSO-Paker) - Command-line tool to extract files from the custom encrypted PAK archive format used by the video game Counter-Strike Online.
 - [UnCSO2](https://github.com/harmonytf/UnCSO2) - Qt file extractor for Counter-Strike: Online 2 and Titanfall Online PKG archives, based on ekey's XeNTaX reversing work, with a layout modeled on KDE's Ark; Windows and GNU/Linux.
@@ -370,6 +382,7 @@
 - [whichwad](https://github.com/Erty-Gamedev/whichwad) - Finds which WAD file(s) in a folder contain a specific texture.
 - [compareWAD.py](https://github.com/Erty-Gamedev/compareWAD.py) - Compares the contents of two GoldSrc WAD texture archives.
 - [gmpublisher](https://github.com/WilliamVenner/gmpublisher) - Tauri desktop app (Rust and Svelte) for Garry's Mod that extracts, searches, and browses GMA files and installed addons, bulk downloads and extracts Workshop items, and publishes Workshop items; includes a CLI and supports legacy GMA versions.
+- [YesWADTextures](https://github.com/greg-kennedy/YesWADTextures) - Shrinks GoldSrc (Half-Life, Counter-Strike 1.6) `.bsp` maps by removing embedded textures that exactly match textures in supplied `.wad` files and updating the required-WAD list.
 
 ##### KeyValues, VDF & Choreography
 
@@ -446,6 +459,8 @@
 
 - [GameTracking-Dota2](https://github.com/SteamTracking/GameTracking-Dota2) - Continuously-updated tracker of Dota 2's client-facing data extracted from each game update, including Source 2 protobuf network/GC message schemas (demo.proto, netmessages, GC messages) and dumped client schemas/module metadata, with full version history across patches.
 - [dota2-mod-manager](https://github.com/dota2modmanager/dota2-mod-manager) - Mod manager for Dota 2, working with the game's original VPK addon format.
+- [clarity](https://github.com/skadistats/clarity) - Java replay parser for Dota 2, CS:GO, CS2 and Deadlock `.dem` files, exposing combat logs, entities and modifiers.
+- [smoke](https://github.com/skadistats/smoke) - Cython Dota 2 `.dem` replay parser for Python (legacy, Source 1 era).
 
 ##### Portal
 
@@ -480,8 +495,11 @@
 - [AssetBundleMCP](https://github.com/hanachiru/AssetBundleMCP) - MCP server (.NET tool) that analyzes Unity AssetBundles through an AI assistant, listing contained assets and texture details and exposing the results as a queryable SQL database.
 - [unity-js](https://github.com/arkntools/unity-js) - JavaScript (npm) AssetBundle unpacker supporting TextAsset, Texture2D, Sprite, SpriteAtlas and MonoBehaviour; the README notes it is a minimal implementation.
 - [unity-rs](https://github.com/yuanyan3060/unity-rs) - Rust library for unpacking Unity AssetBundle files, implementing Texture2D, Sprite and TextAsset unpacking.
+- [unity-rs (seiunx-dev)](https://github.com/seiunx-dev/unity-rs) - Rust Unity asset reader, inspector and exporter, a native replacement for AssetStudio's parsing and export stack, usable as a Rust crate, CLI, Python (PyO3) package or Node.js binding without .NET.
 - [Unity3DCompressor](https://gitgoon.dev/IllusionMods/Unity3DCompressor) - Utility for compressing Unity asset bundles using LZ4 to reduce file size and improve load times.
 - [UtinyRipper](https://github.com/mafaca/UtinyRipper) - Extracts and exports Unity assets from serialized `.assets` files and AssetBundle files into Unity-importable project format. Supports a wide range of Unity versions.
+- [AssetBundleParser](https://github.com/dpull/AssetBundleParser) - C port of disunity for parsing, comparing and merging Unity asset bundles.
+- [UnityAssetTools](https://github.com/PyYoshi/UnityAssetTools) - Work-in-progress Go library for reading Unity asset bundles (bundles, asset references, objects, type trees) with a generator for the Unity class ID table.
 - [Asset Bundle Extractor (UABE)](https://github.com/SeriousCache/UABE) - Editor for .assets and AssetBundle files (archived; consider UABEA for active development).
 - [TypeTreeDumps](https://github.com/AssetRipper/TypeTreeDumps) - Archive of Unity version struct layouts (type tree information) since version 3.4.0, essential for asset format understanding.
 - [UnityLive2DExtractor](https://github.com/Perfare/UnityLive2DExtractor) - Extracts Live2D Cubism 3 assets from Unity AssetBundles. Handles moc3 models, motion3 animations, physics3 configuration, and other Live2D format files. See also [Razmoth's fork](https://github.com/Razmoth/UnityCNLive2DExtractor) (9 commits ahead) adapted for the UnityCN encryption scheme used by many Chinese Unity titles.
@@ -512,6 +530,11 @@
 - [hira-cg-extractor](https://github.com/varae24/hira-cg-extractor) - Python extractor for Unity games that decodes `Texture2D` CGs and backgrounds to PNG and carves `VideoClip` MP4s out of `resources.resource`, with an offline gallery.
 - [ab-decompressor-ark](https://github.com/std-microblock/ab-decompressor-ark) - C++ tool that decompresses UnityFS bundles (LZMA, LZ4, LZ4HC, LZHAM) and handles Arknights' `LZ4AK` variant, optionally converting it to standard LZ4 so stock Unity can load the bundles.
 - [IKA9nt.Decryptor](https://github.com/Kihara777/IKA9nt.Decryptor) - Static decryptor for Unity AssetBundles protected with IKA9nt.Encrypter; derives the keys from the game's files without injection or running the game.
+- [AssetRipperPatcher](https://github.com/StArraySharp/AssetRipperPatcher) - Harmony-based export patcher for AssetRipper that fixes Unity projects it exports: shader decompilation, sprite meshes and outlines, Alpha8 textures, legacy dynamic fonts, MonoBehaviour and TypeTree error tolerance, and asset deduplication.
+- [ShaderRipper](https://github.com/StArraySharp/ShaderRipper) - C# decompiler that rebuilds Unity shaders as readable ShaderLab with HLSL from DXBC (D3D11, Xbox), GLSL (GLES and OpenGL) and D3D9 payloads, plus compute shaders and Vulkan SPIR-V through a bundled plugin.
+- [unity-yaml-parser](https://github.com/socialpoint-labs/unity-yaml-parser) - Python 3 library that loads and dumps Unity YAML files (scenes, prefabs, configs, serialized data) in exactly the format Unity's own serializer writes, so edits cause no VCS noise.
+- [UnityPackageArchiver](https://github.com/hanachiru/UnityPackageArchiver) - Cross-platform PowerShell module that compresses and expands `.unitypackage` files without Unity (useful in CI/CD).
+- [NewUAFGJ](https://github.com/IndacoSub/NewUAFGJ) - .NET 10 command-line tool (NewerUAFGJ rewrite) for replacing assets in Unity serialized files (formats 17-22) and UnityFS bundles (uncompressed, LZ4 or LZMA), built on AssetsTools.NET.
 
 ##### IL2CPP & Managed-Code Reverse Engineering
 
@@ -626,7 +649,13 @@
 - [uXXX](https://github.com/LeonamMiiller/uXXX) - Experimental Unreal Engine Package (XXX) extractor/inserter.
 - [UTextureDecoder](https://github.com/REDxEYE/UTextureDecoder) - Decoder for Unreal Engine 4 Texture2D assets, including virtual textures.
 - [AssetRegistryTool](https://github.com/CCB-TEAM/AssetRegistryTool) - UE 5.6.1 editor plugin and commandlet that lists `AssetRegistry.bin` to JSON, merges registries, and builds a new `AssetRegistry.bin` from a base registry plus selected project assets (for cooked-game modding).
+- [UAssetRegistry](https://github.com/CCB-TEAM/UAssetRegistry) - .NET library on UAssetAPI types that parses and writes back `AssetRegistry.bin` (full `FAssetRegistryState` including tags, plus a fast partial reader and JSON export), ported from CUE4Parse's reader.
+  - Companion: [solstice-assetregistry](https://github.com/CCB-TEAM/solstice-assetregistry) - Patched build of the library for UE v21 `AssetRegistry.bin` files that appends new assets at the end without touching existing data.
+- [solstice-pak](https://github.com/CCB-TEAM/solstice-pak) - Zero-dependency C# writer/reader for the minimal UE `.pak` variant (magic `0x5A6F12E1`, version 3), runnable inside Blazor WASM; documents the entry and footer layout.
 - [usmapParser](https://github.com/ExIfDev/usmapParser) (taken down) - Single header-only C++ library to parse Unreal Engine .usmap mapping files.
+- [tfc_editor](https://github.com/wiluxgit/tfc_editor) - GUI and command-line tool for dumping and editing textures stored in Unreal Engine 3 Texture File Cache (`.tfc`) files, inferring DDS attributes (DXT1/DXT5).
+- [CppUE5Parse](https://github.com/Ka1serM/CppUE5Parse) - C++23 reader for cooked Unreal Engine 5 games with a CUE4Parse-style API: mounts Paks with AES keys and `.usmap` mappings, loads packages, assets and UObjects, and includes a Blueprint VM and animation graph.
+- [UnrealKit](https://github.com/Ka1serM/UnrealKit) - C++23 library built on CppUE5Parse that mounts Unreal Engine archives, reads maps, meshes, materials and textures, and streams them as a FlatBuffers scene to a Blender extension and an Unreal Editor plugin.
 
 ##### Explorers, Viewers & PAK/IoStore Tools
 
@@ -658,6 +687,8 @@
 - [EfficientAssetRipper](https://github.com/exterminathan/EfficientAssetRipper) - Unpacks UE4/5 game files and exports them to Blender, with utility tools for previewing textures and combining models.
 - [umodel_tools](https://github.com/skarndev/umodel_tools) - Blender add-on for importing Unreal Engine games' static meshes (.uasset) and maps (.umap), plus building a Blender asset library from a game's assets; basic support for many UE games, with dedicated improved support for [several specific ones](https://skarndev.github.io/umodel_tools/supported_games.html).
 - [Sace](https://github.com/SaceViewer/Sace) - Tool for low-level examination and hand-modification of Unreal Engine game assets.
+- [Prism](https://github.com/CCB-TEAM/Prism) - UE4/UE5 `.pak` toolkit for Windows and Android built on CUE4Parse: browse and preview textures, audio, meshes, `.locres` and blueprint node graphs (rebuilt from Kismet bytecode), build texture/audio/video replacement mod paks, merge paks and convert texture packs between PC and mobile builds. Supports AES keys and `.usmap`/`.jmap` mappings.
+- [Flora](https://github.com/CCB-TEAM/Flora) - Extended FModel with a dockable workspace, a visual blueprint viewer with wire editing, a UMG widget designer and a pak packer.
 - [UEcastoc](https://github.com/gitMenv/UEcastoc) - Work-in-progress unpacker/packer for Unreal Engine's IoStore `.ucas`/`.utoc` container format, aiming to enable modding of games that ship on the newer IoStore container instead of `.pak`.
 - [UnrealReZen](https://github.com/rm-NoobInCoding/UnrealReZen) - Modding tool for packing and unpacking Unreal Engine IoStore `.utoc`/`.ucas` archive files.
 - [NetPak](https://github.com/CrystalFerrai/NetPak) - .NET 6 library for reading and creating Unreal Engine pak files.
@@ -689,6 +720,9 @@
 - [kismet-debugger](https://github.com/trumank/kismet-debugger) - Proof-of-concept debugger for stepping through kismet/blueprint bytecode in release-build Unreal Engine games (UE4SS mod).
 - [UeBlueprintDumper](https://github.com/CrystalFerrai/UeBlueprintDumper) - Command-line program to dump data about blueprints from a UE4 or UE5 game to JSON files, including class and function metadata, class properties, and disassembled function code.
 - [KismetKompiler](https://github.com/tge-was-taken/KismetKompiler) - Decompiler and compiler for Unreal Engine 4 blueprints. Decompiles most blueprints to a C#-like syntax and compiles a custom script format, KisMetScript (`.kms`).
+- [KismetDecompiler](https://github.com/CCB-TEAM/KismetDecompiler) - UAssetAPI-based decompiler that turns UE5 blueprint Kismet bytecode (`FunctionExport.ScriptBytecode`) into readable C++-like pseudocode, with optional value-flow inlining, constant folding and loop/goto cleanup, and `.usmap` support.
+- [Solstice-winter](https://github.com/CCB-TEAM/Solstice-winter) - WPF workbench for cooked UE blueprints with a node-graph view modeled on the UE editor (read-only so far), backed by a pak reader (v11, AES-encrypted index, Oodle) and a cross-asset index of classes, functions and variables.
+- [polaris](https://github.com/CCB-TEAM/polaris) - C# SDK and Roslyn-based compiler for UE 5.6 blueprints: C# classes compile to Kismet bytecode, are written back to `.uasset`/`.uexp` through UAssetAPI and packed into a mod `.pak`, with a write-then-reread self-check.
 
 ##### Maps, Saves, Localization & Mappings
 
@@ -710,10 +744,12 @@
 - [UEAESKeyFinder](https://github.com/EZFNDEV/UEAESKeyFinder) - Finds the AES decryption key of practically any Unreal Engine game.
 - [UEManifestReader](https://github.com/EZFNDEV/UEManifestReader) - Reads and parses Unreal Engine build manifests.
 - [UnrealLocres](https://github.com/akintos/UnrealLocres) - Command-line tool for exporting and importing Unreal Engine 4 localization resource (.locres) files to/from CSV; the underlying library used by UnrealLocresEditor above.
+- [ULocres](https://github.com/CCB-TEAM/ULocres) - UAssetAPI-based .NET library for reading and writing UE `.locres` files (versions 0 to 3) with byte-identical round trips for unmodified files.
 - [UE4TextExtractor](https://github.com/VD42/UE4TextExtractor) - Extracts localizable text directly from Unreal Engine .uasset, .uexp, and .umap files, and converts locres files to/from a plain text format for translation.
 - [UE4Tools](https://github.com/VD42/UE4Tools) - Archived (no longer maintained) C# command-line localization toolset for Unreal Engine 4 games: PakTools unpacks and repacks .pak archives, LocResTools handles .locres localization files, and UAssetTools reads .uasset packages; ships ready-made workspaces for The Park and Battlefleet Gothic: Armada.
 - [UassetLocalize](https://github.com/rm-NoobInCoding/UassetLocalize) - Localization tool for Unreal Engine `.uasset`, `.uexp`, `.umap`, and `.locres` files (roughly UE 4.13 through 5.7, via UAssetAPI). Provides a grid-editor GUI plus CSV/PO round-trips, finding translatable text in `FText`/`FString` properties, string table exports, and data table rows.
 - [UnrealKeyr](https://github.com/Falkrian/UnrealKeyr) (taken down) - Finds and validates AES-256 encryption keys in Unreal Engine 4 game binaries, .pak files, and IoStore containers.
+- [UsmapGen](https://github.com/Ka1serM/UsmapGen) - C++ generator of `.usmap` mappings (version 5, with Zstandard, Brotli or Oodle compression) from Win64, Linux and web Unreal Engine 4.18 to 5.8 executables without running the game.
 
 ##### Modding Frameworks & Toolkits
 
@@ -829,6 +865,7 @@
 
 - [cobra-tools](https://github.com/OpenNaja/cobra-tools) - Suite of GUI tools for extracting and modifying OVL and OVS archives, as well as editing associated file formats and models for the Cobra Engine (Frontier Developments).
 - [OVL_IO](https://github.com/REDxEYE/OVL_IO) - Work-in-progress reader/extractor for Jurassic World Evolution's OVL archive format, built on the Cobra Engine.
+- [CobraOverlayExtractor](https://github.com/fesh0r/CobraOverlayExtractor) - C# program that extracts data from Planet Coaster `.ovl` and `.ovs` files, writing an XML of the readable data and an OUT file with the decompressed zlib data.
 
 
 #### Corona (Solar2D)
@@ -838,6 +875,7 @@
 #### Cube 2 (Sauerbraten)
 
 - [cube2-rs](https://github.com/rrika/cube2-rs) - Rust library for reading Cube 2's compressed OGZ octree map format (gzip-compressed cube octree, VSlot texture data), supporting both the Sauerbraten and Tesseract engine variants.
+- [IQM developer kit](https://github.com/lsalzman/iqm) - Format descriptions for the Inter-Quake Model (IQM) and Inter-Quake Export (IQE) formats, Blender exporter scripts (IQM or IQE output) and an IQM compiler.
 
 #### Genie Engine
 
@@ -880,6 +918,12 @@
 *Visual novel engine ("AaruSystem") used in various Japanese visual novels.*
 
 - [AaruSystemTools](https://github.com/crskycode/AaruSystemTools) - Extracts and repacks AaruSystem engine resource packs (`.FL4` archives).
+
+#### Abogado Engine
+
+*Visual novel engine used by Shuumatsu no Sugoshikata.*
+
+- [Abogado-Arch-KG](https://github.com/Jannabie/Abogado-Arch-KG) - Python toolkit for Shuumatsu no Sugoshikata: unpacks the `.DSK` archive indexed by its `.PFT` file, converts `.KG` images (8/24/32 bpp) to editable formats and back, and injects edited images into the archive without a full unpack.
 
 #### ADVSYS3 Engine
 
@@ -968,6 +1012,7 @@
 - [BGI_BM_Converter](https://github.com/Lite0812/BGI_BM_Converter) - Converts BGI (Buriko General Interpreter)/Ethornell engine `.bm` image files.
 - [bsiTool](https://github.com/TesterTesterov/bsiTool) - Python 3 tool that converts Ethornell/BGI `.bsi` files (a string-patch format holding UTF-8 strings) to text and back, with Russian and English UI. Tested on The Curse of Kudan Remastered.
 - [engine_bgi](https://github.com/mnakamura1337/engine_bgi) - Kaitai Struct format descriptions for BGI/Ethornell script bytecode and containers (`bgi_arc`, BW OGG, BWEF), with a Ruby disassembler/decompiler and a converter to `.story` format.
+- [BGI-Translator](https://github.com/Jannabie/BGI-Translator) - Windows GUI translation editor for BGI/Ethornell `.sc` scripts, built on arcusmaximus's EthornellEditor.dll with text search, untranslated-line filter, glossary and TSV export/import (tested on Sakura no Uta).
 
 #### Bishop Engine
 
@@ -1095,6 +1140,7 @@
 - [EscudeEditor](https://github.com/marcussacana/EscudeEditor) - Editor for the Escude engine's BIN scripts and packages.
 - [EscudeTools](https://github.com/Chenx221/EscudeTools) - Tools for extracting and repacking Escude engine visual novel files, tested on newer titles.
 - [Bincude](https://github.com/TheVNConnoisseur/Bincude) - Tool for creating and unpacking Escude engine `.BIN` archives.
+- [Yamizome-Revenger-Save-Editor](https://github.com/chocovanis/Yamizome-Revenger-Save-Editor) - Python GUI save editor for Yamizome Revenger (Escude engine): edits character stats, unlocks the CG/event gallery in `revenger.sys`, previews embedded save thumbnails, diffs saves and recomputes the CRC-32 checksum.
 
 #### Eushully
 
@@ -1152,6 +1198,10 @@
 *Visual novel engine ("GXC") used in various Japanese visual novels.*
 
 - [GXC_engine_tools](https://github.com/Karaik/GXC_engine_tools) - Decrypts, inspects, edits, and rebuilds GXC engine `.sce` script files.
+
+#### Ikura GDL
+
+- [engine_ikura](https://github.com/mnakamura1337/engine_ikura) - Kaitai Struct descriptions for Ikura GDL engine formats (GGP images and SM2MPX10 containers), with a container extractor and a GGP to PNG converter.
 
 #### InnocentGrey
 
@@ -1219,6 +1269,9 @@
 - [krkr-save-tools](https://github.com/Luv-Ray/krkr-save-tools) - Rust command-line tool that dumps Kirikiri `.ksd` save files (all three scramble modes, including zlib) to editable text and packs them back.
 - [Hxv4-FromScratch](https://github.com/Echo-cute/Hxv4-FromScratch) - Restores real file names in Cxdec/Hxv4-protected KiriKiri XP3 archives: derives the key from the game EXE, recovers names by hashing candidates against the Hxv4 table and serves them through a GARbro plugin; verified on four games.
 - [Cxdec_Tools](https://github.com/1F1E33-float32/Cxdec_Tools) (taken down) - Fully static recovery of Cxdec-encrypted resource filenames and data (no running game process required), recovering XP3 archive contents and dumping resources.
+- [KrkrDump](https://github.com/nanami5270/KrkrDump) - DLL hook that dumps files from newer Kirikiri Z games as they are loaded (XP3, `archive://`, `arc://` and `bres://` paths), driven by a JSON config with path rules and extension filters.
+- [krkr-xp3](https://github.com/awaken1ng/krkr-xp3) - Python 3 tool that extracts and repacks KiriKiri `.XP3` archives, including encryption.
+- [KrkrHxv4Hash](https://github.com/MishaIac/KrkrHxv4Hash) - Calculator for Kirikiri Hxv4 file name and path hashes that works without running the game, with source restored using IDA Pro.
 
 #### Kurumi Engine
 
@@ -1235,6 +1288,7 @@
 - [LiarsoftTool](https://github.com/Love-in-idleness/LiarsoftTool) - Toolkit for visual novels on the Codex RScript engine (CodeX, Liar-soft, rail-soft, Studio Ubai Trans): archive packing/unpacking, image decoding/encoding, script extraction/injection and audio extraction, covering XFL/LWG, GSC, WCG/LIM and wrapped WAV resources.
 - [RScriptTool](https://github.com/xmoezzz/RScriptTool) - C++ tools for the RScript visual novel engine, including an unpacker (`RScriptUnpacker`) and a script text tool (`RScriptText`).
 - [zXFL](https://github.com/shimamura-sakura/zXFL) - Zig extractor for `.xfl` archive files, tested on files from "Okujou no Yurirei-san".
+- [codeX-RScript-Arch](https://github.com/Jannabie/codeX-RScript-Arch) - Extracts, edits and repacks the compiled `.gsc` bytecode scripts in the `scr.xfl` archive of Forest (Liar-soft, codeX RScript engine).
 
 #### Light.vn
 
@@ -1294,12 +1348,27 @@
 - [Malie-EXEC-Binary-Text-Tool](https://github.com/sechsKatze/Malie-EXEC-Binary-Text-Tool) - Extracts UTF-16LE strings from Malie engine `EXEC`/`exec.dat` text resource files to JSON for translation/editing, then reinserts them in place while preserving original slot sizes.
 - [LigthStringEditor_MALIE-LABLE-Read-Only](https://github.com/sechsKatze/LigthStringEditor_MALIE-LABLE-Read-Only) - Fork of marcussacana's LigthStringEditor for Malie engine `.dat`/`.bin` string tables, adding read-only viewing and filtering of the MALIE LABEL section (chapter titles, character names, choice text) and extending support to Karin Entertainment titles.
 - [malie-tool](https://github.com/raavqs/malie-tool) - Rust CLI to inspect, extract, pack and repack Malie Engine LIB/LIBP/LIBU archives (plaintext, Camellia and CFI profiles) and export/import EXEC script text as UTF-8 JSON.
+- [MalieKit](https://github.com/Jannabie/MalieKit) - Toolkit for FreeMalie engine games (tested on Soushuu Senshinkan Gakuen: Hachimyoujin): Python unpacker/repacker for `.dat`/`.lib` archives plus a C# script tool that extracts and repacks dialogue scripts.
+- [Dies-Irae-Phanteon-Repointer](https://github.com/Jannabie/Dies-Irae-Phanteon-Repointer) - Python scripts for extracting, validating and patching Shift-JIS text in `exec.dat` of Malie engine Nintendo Switch ports (Dies Irae Pantheon), with byte-slot validation and an experimental repointer for expanding text slots.
 
 #### Marble Engine
 
 *Visual novel engine ("Marble") used in various Japanese visual novels.*
 
 - [MARBLE-ENGINE-TOOL-KIT](https://github.com/HOKORISAMA/MARBLE-ENGINE-TOOL-KIT) - Packs/unpacks Marble Engine `.mbl` resource archives, including script files (with per-game key lookup via GARbro) and `.prs` image conversion to/from PNG.
+
+#### Minato Soft Engine
+
+*Visual novel engines used by Minato Soft titles (old PAC/BIN engine and the newer ACV1 engine).*
+
+- [Minato-Arch](https://github.com/Jannabie/Minato-Arch) - Python tools for the older Minato Soft engine (Maji de Watashi ni Koi Shinasai!, Steam): unpacks/repacks `.pac` archives and extracts/repacks `.bin` scripts.
+- [MinatoWhale-Arch](https://github.com/Jannabie/MinatoWhale-Arch) - Python extractor and repacker for the ACV1 `.dat` script archives of the newer Minato Soft engine (Waga Himegimi ni Eikan o), with a script parser exporting JSON/CSV for translation.
+
+#### Minori Engine
+
+*Visual novel engine used by Minori titles (ef, eden*, Supipara and others).*
+
+- [MinoriEngine-Arch](https://github.com/Jannabie/MinoriEngine-Arch) - Unpack/repack tools plus a list of per-game encryption keys for Minori engine games (ef - the first/latter tale, eden*, Mashiro Iro Symphony, Supipara and others).
 
 #### Mware
 
@@ -1314,6 +1383,7 @@
 - [NekoGameSDK_PackTool](https://github.com/crskycode/NekoGameSDK_PackTool) - Creates NekoGameSDK engine `.pak` archives (`NEKOPACK4A` signature).
 - [NekoPackExtract](https://github.com/xmoezzz/NekoPackExtract) - Extractor for NekoPack engine (Chartreux Inc.) `.dat` archives (`NEKOPACK` signature) and `.mng` images, with a rebuilder to repack archives and a PackMNG tool to repack MNG images for translation.
 - [nekosdk_tools](https://github.com/adsf0427/nekosdk_tools) - Additional extraction/repacking tools for NekoGameSDK engine files.
+- [engine_nekosdk](https://github.com/mnakamura1337/engine_nekosdk) - Kaitai Struct description of NEKOSDK_ADVSCRIPT2 scripts, with a decompiler and a Ruby converter to the .story visual novel format.
 
 #### NeXAS
 
@@ -1346,6 +1416,7 @@
 - [nstools](https://github.com/skydark/nstools) - Python scripts for NScripter/ONScripter games, including a converter from GBK-encoded `nscript.dat`/`00`-`99`.txt scripts to Japanese encoding and `onssaver.py`, which repairs `save*.dat` files after a script update.
 - [ponscripter-fork](https://github.com/07th-mod/ponscripter-fork) - Fork of the Ponscripter (NScripter-compatible) visual novel engine adding Steam-oriented features such as release-specific scaling modes; used to run 07th Expansion's Higurashi/Umineko Steam releases from their original script/archive data.
 - [CONscripter-convert](https://github.com/blankiekun/conscripter-convert) - Rust converter that reads a Japanese visual novel's archives, images, audio and compiled scripts and writes a `0.txt` script plus `.nsa` archives for the CONscripter (ONScripter-Yuri) engine.
+- [nscripter2renpy](https://github.com/franckv/nscripter2renpy) - Python converter from decompressed NScripter scripts (`script.txt`) to Ren'Py `.rpy`, supporting a broad set of NScripter commands; assets are extracted separately with sardec or nsadec.
 
 #### Pixel Game Maker MV
 
@@ -1365,6 +1436,10 @@
 *Visual novel engine ("Propeller") used by a handful of Japanese visual novels.*
 
 - [propeller-tools](https://github.com/vn-tools/propeller-tools) - Fan-translation toolkit for the Propeller engine (tested on Sukimazakura to Uso no Machi): MPK archive packer/unpacker, MSC script (de)compiler, and MGR image container packer/unpacker.
+
+#### PyMO
+
+- [CPyMO](https://github.com/Strrationalism/CPyMO) - C reimplementation of the PyMO AVG visual novel engine that runs PyMO game data on Windows, Linux, macOS, Android, 3DS, PSP, Wii and other platforms, with `cpymo-tool` for converting, resizing and packaging game assets per target.
 
 #### RealLive
 
@@ -1394,6 +1469,7 @@
 - [RenPy-UnAPK](https://github.com/drdrr/RenPy-UnAPK) - Restores a Ren'Py Android `.apk` to a project folder the Ren'Py SDK can open: extracts game files, icons and splash images and decompiles `.rpyc`/`.rpymc` scripts with unrpyc.
 - [RenPy-RPA-Unpacker](https://github.com/TesterNaN/RenPy-RPA-Unpacker) - Ren'Py `.rpa` unpacker with an interactive wizard (Chinese-language) that reuses the game's own `renpy/loader.py` to handle custom encryption instead of reimplementing the format.
 - [renpy-toolkit](https://github.com/mortael/renpy-toolkit) - Browser-based toolkit for Ren'Py games: asset browser for folders and `.rpa` archives, story browser for `.rpy` scripts, pickled `.save` editor and save comparison.
+- [renpy-translation-studio](https://github.com/lambda-vn/renpy-translation-studio) - Desktop app for Ren'Py game translation: extracts text through the game's own engine, reviews it line by line, machine-translates via MT/LLM providers, rewrites the `tl/` files and exports a ready-to-ship zip.
 
 #### RioShiina
 
@@ -1520,6 +1596,10 @@
 - [SRPGStudioTranslate](https://github.com/HNIdesu/SRPGStudioTranslate) - Solution for translating SRPG Studio games by detecting specific values in the game files, extracting text for translation, and writing the translated text back.
 - [SRPG-ToolBox](https://github.com/Sinflower/SRPG-ToolBox) - Unpacks and repacks SRPG Studio `.dts` archives, reconstructs `.srpgs` project files, and creates/applies translation patches against project data.
 
+#### System-nnn Engine
+
+- [system-nnn-translator](https://github.com/PicosonSoft/system-nnn-translator) - C++ tools for translating Japanese visual novels on the system-nnn engine: `decode` un-XORs `.spt` script files, `extract` and `inject` move dialogue between SPT and JSON (Shift-JIS/UTF-8), plus Azure and Ollama machine-translation helpers; tested on Yami No Koe Zero.
+
 #### Tactics ADV/Script Engine
 
 *ADV/script engine ("Tactics") used in various Japanese visual novels.*
@@ -1571,6 +1651,7 @@
 *Visual novel engine ("Whale") used by a handful of Japanese visual novels.*
 
 - [whale-tools](https://github.com/vn-tools/whale-tools) - Fan-translation toolkit for Whale-engine games (tested on Tsujidou-san no Junai Road): repacks the engine's .dat script/asset archives.
+- [engine_whale](https://github.com/mnakamura1337/engine_whale) - Ruby converter from Whale engine visual novel scripts to the .story format, with a file list generator.
 
 #### WildBug
 
@@ -1619,6 +1700,12 @@
 
 - [XuseExplorer](https://github.com/Leticiel/XuseExplorer) - Extraction/repacking tool for Xuse-engine visual novel files.
 
+#### YOX Engine
+
+*Visual novel engine used by MUSICUS! (Overdrive).*
+
+- [YOX-Engine](https://github.com/Jannabie/YOX-Engine) - Python tools for MUSICUS!: unpack/repack `.dat` archives (`script_en`, `ui_en`, `config_en`, `font_en`) and extract/reinsert dialogue from the YOX `.dec` scripts as JSON.
+
 #### YU-RIS
 
 *Visual novel engine ("YU-RIS") used in various Japanese visual novels.*
@@ -1643,6 +1730,7 @@
 - [yukatool2](https://github.com/AtomCrafty/yukatool2) - Toolset (CLI and GUI) for the Yuka System engine, rewritten from the ground up over the original yukatool to be faster and more maintainable.
 - [yukatool](https://github.com/AtomCrafty/yukatool) - Original all-in-one command-line toolset for the Yuka System visual novel engine (archive, script, and graphics extraction/repacking), superseded by yukatool2.
 - [YUka-Rs](https://github.com/kesmeey/YUka-Rs) - Rust reimplementation of the Yuka System engine with a library crate for the formats and VM; runs original YKS scripts and reads backgrounds, sprites and Ogg audio from YKC archives (Windows and Android hosts).
+- [python-yuka-container-extractor](https://github.com/mwzzhang/python-yuka-container-extractor) - Python extractor for Yuka System `.ykc` containers using a Kaitai Struct description (`ykc.ksy`), ported from the Ruby script in the "Reverse Engineering Visual Novels 101" tutorial.
 
 ### Interactive Fiction & Dialogue Systems
 #### ADRIFT VM (Interactive Fiction)
@@ -1809,6 +1897,24 @@
 - [nwnsc](https://github.com/nwneetools/nwnsc) - Open-source NWScript compiler for Neverwinter Nights: Enhanced Edition that compiles `.nss` scripts to `.ncs` bytecode. Its source also bundles NWN/NWN2 data libraries for MDB models, TRX terrain and Granny2 `.gr2` files.
 - [nwn-mdl-spec](https://github.com/plenarius/nwn-mdl-spec) - Evidence-based specification and conformance suite for the Neverwinter Nights: Enhanced Edition `.mdl` model format, with Kaitai Struct definitions and probes checked against engine output.
 - [KMSE](https://github.com/RayesDiyab/KMSE-KOTOR-Modern-Gamesave-Editor) - KOTOR Modern Gamesave Editor for Knights of the Old Republic 1 and 2 (Windows, Linux, macOS) with story timeline, quests, inventory, party and map views and automatic backups; works without the game installed.
+- [KMRP Font Converter](https://github.com/RayesDiyab/KOTOR-KMRP-Font-Converter) - Converts any TrueType, OpenType or web font into KOTOR's 17 picture fonts (a letter texture plus a measurements text file each), for the KMRP restoration patch or the original game; also ships the KMRP Original HD fonts.
+- [NWNFileFormats](https://github.com/Liareth/NWNFileFormats) - C++17 library for reading Neverwinter Nights 1.69/1.74 file formats: GFF (bic, itp, etc.), ERF (hak, mod, sav), KEY, BIF and TLK. Includes tools for merging 2DA files, extracting KEY/BIF and ERF contents, and diffing creature GFFs.
+- [Aurora Hak Explorer](https://github.com/winternite/Aurora-Hak-Explorer) - Native Rust editor for Neverwinter Nights HAK, ERF, MOD and SAV archives (read-only BIFF V1) on Linux and Windows. Creates, extracts and merges archives, previews TGA/DDS/PLT images, 2DA tables and MDL models.
+- [neverwinter.nim](https://github.com/niv/neverwinter.nim) - Nim library and command-line tools for Neverwinter Nights: Enhanced Edition data files: extracts and packs KEY/BIF/ERF content through a resman view, converts GFF, TLK, 2DA and SSF to and from text formats, de/compresses NWCompressedBuf payloads, and includes the official NWScript compiler and NWSync repository tools.
+- [nwn-lib](https://github.com/niv/nwn-lib) - Ruby library and command-line tools for Neverwinter Nights 1/2 resource files: reads and writes GFF 3.2 (are, git, dlg, ifo, ut*), ERF (mod, hak), KEY/BIF, 2DA and TLK, with YAML, JSON and XML representations of GFF data and a scripting system for data transformation.
+- [borealis_nwn_mdl](https://github.com/varenx/borealis_nwn_mdl) - C++23 static library for parsing Neverwinter Nights binary and ASCII `.mdl` models, with TGA, DDS and PLT texture loading, material parsing, animation playback and decompilation of binary models back to ASCII.
+- [nwn_mdl_webviewer](https://github.com/dunahan/nwn_mdl_webviewer) - Browser-based 3D viewer for Neverwinter Nights: Enhanced Edition binary and decompiled ASCII `.mdl` models, with TGA, DDS, PLT, MTR and TXI textures, animations, particle emitters and `.wok`/`.pwk` walkmesh display; a desktop build is available as [nwn_mdl_viewer_tauri](https://github.com/dunahan/nwn_mdl_viewer_tauri).
+- [nwnexplorer](https://github.com/virusman/nwnexplorer) - Sources of NWN Explorer and the nwntools suite (`nwnmdlcomp` model compiler, `nwnnsscomp` script compiler, treasure tools), updated for Neverwinter Nights: Enhanced Edition.
+- [arclight](https://github.com/jd28-archive/arclight) - Qt tools for Neverwinter Nights: erfherder (ERF/HAK editor), texview (viewer for BioWare DDS, DDS, TGA and PLT textures that opens KEY, ERF and ZIP containers) and a DLG conversation editor, plus a basic model renderer; work moved to [rollnw](https://github.com/jd28/rollnw).
+- [mudl](https://github.com/jd28-archive/mudl) - Proof-of-concept C++ (bgfx) viewer for Neverwinter Nights `.mdl` models with an `extract` command that dumps a model with its textures, materials and TXI files; basic models and animations only.
+- [nwn.py](https://github.com/niv/nwn.py) - Python package (alpha) with modules for accessing Neverwinter Nights: Enhanced Edition data formats and functionality.
+- [neverwinter.visidata](https://github.com/niv/neverwinter.visidata) - VisiData plugin for NWN:EE formats: browse and extract ERF (hak, mod, nwm, sav), KEY/BIF and NWSync manifests, read and save 2DA and TLK.
+- [nwn-tileset-spec](https://github.com/plenarius/nwn-tileset-spec) - Evidence-based specification of how Neverwinter Nights: Enhanced Edition uses tilesets and areas (`.set` files, tile models and walkmeshes, tile heights, path nodes, edge tiles), with a corpus of 1,000 routes walked on the real server to check implementations against.
+- [cleanmodels](https://github.com/plenarius/cleanmodels) - Go command-line tool that validates (57 rules), repairs, compiles and decompiles Neverwinter Nights: EE `.mdl` model files (walkmeshes, skin weights, animations, texture coordinates); a rewrite of OldManBeard's CleanModels.
+  - Desktop GUI: [cleanmodels-qt](https://github.com/plenarius/cleanmodels-qt) (Qt 6, check/repair/compile/decompile over whole folders with a textured 3D model preview).
+- [neverblender](https://github.com/plenarius/neverblender) - Blender add-on (3.3 to 5.2) for importing, editing and exporting Neverwinter Nights Aurora `.mdl` models, walkmeshes and `.set` tileset files; maintained continuation of gyoerkaa's mdltools/Neverblender.
+- [nwn-bake](https://github.com/plenarius/nwn-bake) - Rust tool that renders Neverwinter Nights: EE areas to pictures from their own files (`.are`, `.git`, tileset and tile models) with a coordinate manifest, and exports characters as parts (base model, head, armour, weapons, PLT colours) plus per-part meshes for web viewers.
+- [nasher](https://github.com/squattingmonk/nasher) - Nim command-line tool that converts Neverwinter Nights modules, haks, ERFs and TLKs to text-based source files (GFF to JSON) and back for version control, with multiple build targets and installation into the game folder.
 
 #### Clickteam Fusion
 
@@ -1873,10 +1979,36 @@
 - [msLTBImporter](https://github.com/crskycode/msLTBImporter) - MilkShape 3D plugin for importing LithTech LTB model files.
 - [LithTech-DAT-UV-Vectors-Upscaler](https://github.com/AkvenJan/LithTech-DAT-UV-Vectors-Upscaler) - Script that rescales the UV/OPQ vectors stored in LithTech map `.dat` files so larger replacement textures fit without rescaling the level by hand; includes 010 Editor research templates for several LithTech DAT versions (v66, v70).
 - [DTX-Meta-Transfer](https://github.com/AkvenJan/DTX-Meta-Transfer) - Reads LithTech DTX v1/v2 texture metadata (flags, surface types, detail scales, command strings) and transfers it between files, for upscale packs (NOLF1); v1.5 (KISS: Psycho Circus) read-only, with alpha extraction.
+- [lithtech-ltc](https://github.com/foursecondfivefour/lithtech-ltc) - C++ port of LithTech's LTC utility that compresses and decompresses `.lta` files (LZSS), byte-for-byte compatible with the original binary.
+- [lithtools](https://github.com/nolffan/lithtools) - Cross-platform tools for LithTech games (NOLF, NOLF2, Contract J.A.C.K., Aliens versus Predator 2, Tron 2.0): `lithrez` CLI and LithRez Studio (Qt 6) for `.rez` archives with texture, model and sound previews, built on a C++17 library for `.rez`, `.dtx`, `.abc`, `.ltb`, sound and attribute files, a Blender extension importing/exporting `.abc`/`.ltb` models (including PS2 `.ltb`) and DTX textures, and reconstructed sources of the original Talon/Jupiter development tools with a format-version table (`FORMATS.md`).
+- [Lithtech_Rez](https://github.com/R1y3n/Lithtech_Rez) - Python extractor and packer for LithTech `.rez` archives, with version/metadata display and a clone mode that repacks in the source archive's exact header format.
+- [RezExtract](https://github.com/no-lith/RezExtract) - C++ tool that extracts compressed files and folders from LithTech/Jupiter `.rez` archives, with batch input, header checks and optional DTX conversion during extraction.
+- [gorez](https://github.com/K4rian/gorez) - Go parser and extractor for LithTech `.rez` files.
+- [LithtechDTX](https://github.com/R1y3n/LithtechDTX) - Python batch tool that recompresses LithTech `.dtx` textures stored as uncompressed 32-bit BGRA (BPPIdent 3) into DXT1 or DXT5 using BPPIdent values the engine already understands.
+- [DTX-EYES](https://github.com/nnerdcs/DTX-EYES) - Python converter from LithTech DTX v2 textures and `.spr` sprites to DDS, handling LZMA-compressed data and printing header info.
+- [dtx2png](https://github.com/rholdorf/dtx2png) - .NET tool converting LithTech `.dtx` textures (tested on Tron 2.0) to PNG, including mipmap levels.
+- [LTWorldConverter](https://github.com/thecanonmaster/LTWorldConverter) - Free Pascal converter of LithTech DAT world files (version 70, Aliens vs Predator 2; a branch covers version 56, Blood 2 and Shogo) to LTA/ED.
+  - Companion tools by the same author: [ABCD](https://github.com/thecanonmaster/ABCD) (ABC v12 models to LTA), [EDUnpacker](https://github.com/thecanonmaster/EDUnpacker) (DEdit `.ed` files from Shogo and AvP2) and [RezExtractor](https://github.com/thecanonmaster/RezExtractor) (REZ extractor tool and DLL).
+- [DAT2LTA85](https://github.com/lokea2/DAT2LTA85) - Python converter from DAT to LTA map format for Lithtech Jupiter v85 games (Crossfire, Combat Arms, NOLF2, Face of Mankind, Tron 2.0, Contract J.A.C.K.).
+- [blender-lithtech-dat-import](https://github.com/leoschur/blender-lithtech-dat-import) - Blender add-on importing Lithtech `.dat` world files (version 85, tested on Combat Arms maps) using Kaitai Struct definitions.
+- [DAT-Reader](https://github.com/burmaraider/DAT-Reader) - Unity-based viewer for Lithtech `.dat` worlds from Aliens versus Predator 2 and NOLF, with DTX texture loading, BSP/blocker/volume toggles, lighting preview and OBJ export of levels or selected objects.
+- [js-lithtech-parser](https://github.com/jerry4718/js-lithtech-parser) - Rust parser for LithTech `.dtx`, `.ltb` and `.dat` files, exposed to Node.js, Deno and browsers through napi and WebAssembly.
+- [cf-model-exporter](https://github.com/YESJINZ/cf-model-exporter) - Pure Python exporter for CrossFire LithTech `.dat` world maps and `.ltb` character/weapon models to GLB, OBJ/MTL and FBX, decoding DTX/DXT textures and baked lightmaps.
+- [CFRezManager](https://github.com/LRolinx/CFRezManager) - Windows WPF manager for LithTech/CrossFire `.rez` archives: browses and searches them, previews textures, audio, models, maps and CFT tables, unpacks and repacks `.rez`, and exports models to OBJ/MTL and CFT tables to `.xlsx`.
+- [clientfx_tool](https://github.com/lokea2/clientfx_tool) - C++ CLI that converts CrossFire binary CLIENTFX 3.0 `.fxf` effect files to an FXF-like text format and back, with a compatibility mode that strips unsupported effects for the 2.0/1.0 engines.
+- [CFENC_Converter](https://github.com/lokea2/CFENC_Converter) - C++ converter between CrossFire `.enc` files (XOR plus Base64 obfuscated) and plain text.
+- [CFLTC_Converter](https://github.com/lokea2/CFLTC_Converter) - C converter between CrossFire `.ltc` and `.lta` files (fixed 16-byte XOR key).
+- [JupiterEX_DatabaseExtractor](https://github.com/burmaraider/JupiterEX_DatabaseExtractor) - C# tool that unpacks a Jupiter EX `Gamdb00p` game database file into an editable database for GDBEdit (originally written by EDITz).
+- [LithTools (decompiled)](https://github.com/StenApp/LithTools-by-HeyThereCoffeee) - Godot 3.6 project based on a decompiled LithTools by HeyThereCoffeee: views LithTech models (ABC/LTB) and levels (DAT/LTB) from Blood 2, NOLF, NOLF 2 and Die Hard: Nakatomi Plaza, with NOLF PS2 level, model and texture support, a DTX texture viewer, and LTA level export.
 
 #### Marmalade SDK
 
 - [dzip-rs](https://github.com/LambdaEd1th/dzip-tools) - Pure-Rust library and CLI for reading, extracting, creating, and inspecting Dzip resource archives used by Marmalade SDK games, compatible with the original dzip.exe (split volumes, DZ/Bzip/LZMA compression).
+
+#### OpenBOR
+
+- [obeditor](https://github.com/rofl0r/obeditor) - wxWidgets editor for OpenBOR mods (entity definitions and sprites), continuing gringo's original Obeditor.
+- [spritebuddy](https://github.com/Plombo/spritebuddy) - C command-line tool that applies a palette to PNG images to produce indexed PNGs and generates the alpha-mask images OpenBOR uses for detailed alpha blending.
 
 #### OpenSpace
 
@@ -1889,6 +2021,7 @@
 - [pico8utils](https://github.com/josefnpat/pico8utils) - Lua/luajit scripts to extract and inject PICO-8 `.p8` cartridge Lua code and spritesheet graphics (`pico2lua`, `pico2png`, `png2pico`).
 - [lexaloffle](https://github.com/dansanderson/lexaloffle) - Official Lexaloffle-released C routines for the two proprietary compression methods (legacy `:c:`, newer `pxa`) used to pack the Lua code region of PICO-8 P8PNG cartridges.
 - [pico8-customcart](https://github.com/usrshare/pico8-customcart) - C tool that combines a PICO-8 `.p8.png` cartridge with a custom 160x205 picture, moving the cartridge data held in the lowest two color/alpha bits of each pixel into the new image so it still loads in PICO-8.
+- [shrinko8](https://github.com/thisismypassport/shrinko8) - PICO-8 and Picotron cart tools in Python (also in-browser): shrinks and minifies code, lints, and converts and exports cartridge formats.
 - [fake-08](https://github.com/jtothebell/fake-08) - PICO-8 cartridge (P8/P8.PNG) player/emulator for homebrew game consoles (3DS, Vita, Switch, and more).
 
 #### Rawthrills G7 Engine
@@ -1903,6 +2036,7 @@
 - [SCICompanion](https://github.com/icefallgames/SCICompanion) - Full-featured IDE for creating and editing Sierra SCI engine games (SCI0 through SCI1.1). Supports editing scripts, rooms, sounds, views, fonts, pics, cursors, messages, and palettes. Official site: [scicompanion.com](https://scicompanion.com).
 - [FOSS SCI Drivers](https://github.com/roybaer/foss_sci_drivers) - From-scratch open-source drivers for Sierra's SCI (Creative Interpreter) engine, covering archive, audio, and editor support.
 - [SCI2AGI](https://github.com/jhhoward/SCI2AGI) - Converts Sierra SCI engine resources (PIC, VIEW, and others) to the earlier AGI engine's format.
+- [FB2SCI](https://github.com/MusicallyInspired/FB2SCI) - C++ converter from Yamaha FB-01 sysex instrument bank files (Bank A and B) to Sierra SCI instrument patch files (`PATCH.002`).
 - [NAGI](https://github.com/sonneveld/nagi) - Reimplementation of Sierra's AGI (Adventure Game Interpreter) engine, parsing and executing original AGI game resource files.
 - [AGILE](https://github.com/lanceewing/agile) - AGI (Adventure Game Interpreter) engine reimplementation in C#, parsing and executing original Sierra AGI game resource files. See also the [AGILE-GDX](https://github.com/lanceewing/agile-gdx) (Java/libGDX, targeting HTML5/Desktop/Android) and [AGILE-JS](https://github.com/lanceewing/agile-js) (JavaScript) ports.
 - [jagi](https://github.com/lanceewing/jagi) - Fork of an existing Java AGI engine, exploring the older AGI v1 resource/data format.
