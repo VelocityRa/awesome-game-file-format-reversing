@@ -575,6 +575,7 @@
 #### Managed & Bytecode Decompilers (.NET / Java / Script)
 
 - [dnSpy](https://github.com/dnSpy/dnSpy) ([dnSpyEx](https://github.com/dnSpyEx/dnSpy) fork, actively maintained since the original was archived) - .NET debugger and assembly editor. Essential for inspecting and editing .NET game binaries (Unity games, etc.) even without source code. Supports decompilation to C#.
+- [XRef](https://github.com/alex09x/xref) - Command-line decompiler for Unity IL2CPP and Mono builds: names methods, field offsets and string literals from `global-metadata.dat`, lists class layouts, and prints pseudo-C/C# with common .NET obfuscation undone statically.
 - [Recaf](https://github.com/Col-E/Recaf) - Modern Java bytecode editor. Easy-to-use interface for editing Java bytecode with decompiler integration, built-in compiler, bytecode assembler, and support for standard Java and Android applications.
 - [jd-gui](https://github.com/java-decompiler/jd-gui) - A standalone graphical utility that decompile and displays Java source codes of .class files. Supports Drag and Drop and Zip/Jar files.
 - [bytecode-viewer](https://github.com/Konloch/bytecode-viewer) - A Java 8+ Jar & Android APK reverse engineering suite. Includes multiple decompilers (FernFlower, Procyon, CFR), bytecode assemblers, and a keyword search feature.
