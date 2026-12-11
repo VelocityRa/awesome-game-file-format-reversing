@@ -53,9 +53,12 @@
 - [IMF Creator](https://github.com/adambiser/imf-creator) - Python program for creating IMF music as used by several classic id Software and Apogee games such as Wolfenstein 3D and Commander Keen. Work in progress.
 - [imf2mid](https://github.com/Wohlstand/imf2mid) - Command-line converter from the IMF (id Software Music Format) OPL2 register-write music format, used by Commander Keen, Wolfenstein 3D, and many Apogee games, to General MIDI. See also [IMF-Freq-Conv](https://github.com/Wohlstand/IMF-Freq-Conv), which converts the chunk delays of IMF files between 280 Hz, 560 Hz, and 700 Hz tempo speeds.
 - [Wolf3D-Mac (original release)](https://github.com/Blzut3/Wolf3D-Mac) - id Software's original Macintosh source release for Wolfenstein 3D: First & Second Encounter, including the original VSWAP/GAMEMAPS-reading engine code. *(Archived.)*
-- [MacWolfSDL](https://github.com/kaylagator/MacWolfSDL) (archived) - Accurate SDL3 source port of Macintosh Wolfenstein 3D, reading the original Mac resource-fork game data (including Third Encounter scenario compatibility).
+- [MacWolfSDL](https://github.com/kaylagator/MacWolfSDL) - Accurate SDL3 source port of Macintosh Wolfenstein 3D, reading the original Mac resource-fork game data (including Third Encounter scenario compatibility).
 - [MacWolf for DOS](https://github.com/FrenkelS/Wolf3D-Mac-for-DOS) - Ports the Macintosh version of Wolfenstein 3D (different graphics, sound, music and levels from the DOS version) to run on DOS.
 - [Game Engine Black Book: Wolfenstein 3D](https://github.com/fabiensanglard/gebbwolf3) - Source (LaTeX) for Fabien Sanglard's technical book dissecting the Wolfenstein 3D engine, covering its VSWAP/GAMEMAPS/AUDIOT file formats and raycasting renderer internals in detail.
+- [wolf3d-map-to-obj](https://github.com/adambiser/wolf3d-map-to-obj) - Python script that exports Wolfenstein 3D maps to Wavefront OBJ (work in progress).
+- [jaguar-wolf3d-extractor](https://github.com/adambiser/jaguar-wolf3d-extractor) - Python extractor for the files of the Atari Jaguar port of Wolfenstein 3D.
+- [xbox-ps3-wolf3d-extractor](https://github.com/adambiser/xbox-ps3-wolf3d-extractor) - Python extractor for the files of the Xbox and PS3 ports of Wolfenstein 3D.
 
 ##### Doom Engine (id Tech 1) & Ports
 
@@ -109,7 +112,7 @@
 - [PsyDoom](https://github.com/BodbDearg/PsyDoom) - Backport of PlayStation DOOM and Final DOOM to PC, derived directly from reverse-engineered PS1 machine code and gradually converted from emulated MIPS instructions to structured C++ while reading the original PSX disc/WAD data.
 - [uefidoom](https://github.com/Cacodemon345/uefidoom) - Port of DOOM to UEFI firmware, running before the OS boots while reading original IWAD data.
 - [64doom](https://github.com/jnmartin84/64doom) - Source port of the original DOOM to the Nintendo 64, reading original IWAD/PWAD data on N64 homebrew hardware.
-- [flash-doom](https://github.com/Herschel/flash-doom) (archived) - Port of Linux DOOM 1.10 to Adobe Flash using the Alchemy static-recompilation toolchain, reading original IWAD data from within the Flash Player sandbox.
+- [flash-doom](https://github.com/Herschel/flash-doom) - Port of Linux DOOM 1.10 to Adobe Flash using the Alchemy static-recompilation toolchain, reading original IWAD data from within the Flash Player sandbox.
 - [OptiDoom3DO](https://github.com/Optimus6128/optidoom3do) - Enhanced/optimized port of the original Doom 3DO source code, reading the original 3DO release's data files (requires a commercial 3DO Doom ISO).
 - [GBADoom](https://github.com/doomhack/GBADoom) - Port of PrBoom to the Nintendo Game Boy Advance, reading original Doom IWAD/PWAD data on GBA homebrew hardware.
 - [DCIDoom](https://github.com/Cacodemon345/DCIDoom) - Port of PureDOOM to Windows NT 3.51/95's 32-bit DCI display API, reading original IWAD data.
@@ -125,7 +128,7 @@
 - [Doom8088ST](https://github.com/FrenkelS/Doom8088ST) - Port of Doom for Motorola 68000-based computers (Atari ST and similar), reading original IWAD/PWAD data; sibling project to the already-listed Doom8088.
 - [ELKSDOOM](https://github.com/FrenkelS/elksdoom) - Port of Doom to ELKS (Embeddable Linux Kernel Subset) for 8086-class hardware, reading original IWAD/PWAD data.
 - [BERNEWFIE](https://github.com/drivelling-spinel/bernewfie) - Hexen (1995) source port to DJGPP and liballeg for DOS with high-resolution rendering support, reading original Hexen IWAD data.
-- [Tartar](https://github.com/drivelling-spinel/tartar) (archived) - Doom (1993) source port to DJGPP and liballeg for DOS based on the Eternity Engine, reading original Doom IWAD/PWAD data.
+- [Tartar](https://github.com/drivelling-spinel/tartar) - Doom (1993) source port to DJGPP and liballeg for DOS based on the Eternity Engine, reading original Doom IWAD/PWAD data.
 - [DOOM Ruby](https://github.com/khasinski/doom) - Faithful port of the DOOM (1993) engine to pure Ruby, reading original shareware/registered WAD files with BSP-accurate rendering, HUD, item pickups, and combat.
 - [DCDoom](https://github.com/LemonHaze420/DCDoom) - Port of WinDoom to the Sega Dreamcast, reading original IWAD/PWAD data.
 
@@ -156,7 +159,7 @@
 ###### WAD/Format Libraries, Parsers & Converters
 
 - [wadext](https://github.com/ZDoom/wadext) - Simple WAD extraction command-line tool for Doom engine (id Tech 1) mods. Extracts and converts Doom format patches/flats to PNG and sounds to WAV. Supports Doom, Heretic, Hexen, and Strife palettes.
-- [DOOMP](https://github.com/Ret-HZ/DOOMP) (archived) - Doom file format parser and extractor.
+- [DOOMP](https://github.com/Ret-HZ/DOOMP) - Doom file format parser and extractor.
 - [ExtractDoomDisk](https://github.com/gibbed/ExtractDoomDisk) - Extractor for Doom disk image files.
 - [wad2gltf](https://github.com/DethRaid/wad2gltf) - Converts Doom WAD map geometry to the glTF runtime format.
 - [UDMF-Convert](https://github.com/CO2/UDMF-Convert) - Converts Doom maps to/from the UDMF (Universal Doom Map Format) text-based map format.
@@ -169,8 +172,8 @@
 - [HxDoom](https://github.com/kevansevans/HxDoom) - Haxe library for building Doom (id Tech 1) programs across all Haxe targets (including Flash and PHP), reading original WAD/IWAD data; borrows format details from the 3DO Doom source release for behavior that isn't otherwise documented.
 - [JDLE](https://github.com/jmickle66666666/JDLE) - JMickle's Doom Lump Editor, a GUI tool for viewing and editing lumps inside Doom WAD files.
 - [Omgifol](https://github.com/devinacker/omgifol) - Python library for reading and writing Doom WAD files, originally by Fredrik Johansson and maintained by Devin Acker.
-- [GbaWadUtil](https://github.com/doomhack/GbaWadUtil) (archived) - Utility for converting a Doom IWAD into a format for GBADoom, writing a new WAD file and/or C source file to reduce memory footprint on GBA hardware.
-- [dshrink](https://github.com/derekmd/dshrink) (archived) - Command-line tool to remove redundant sidedefs from Doom PWAD levels, rewriting the SIDEDEFS lump to reduce file size.
+- [GbaWadUtil](https://github.com/doomhack/GbaWadUtil) - Utility for converting a Doom IWAD into a format for GBADoom, writing a new WAD file and/or C source file to reduce memory footprint on GBA hardware.
+- [dshrink](https://github.com/derekmd/dshrink) - Command-line tool to remove redundant sidedefs from Doom PWAD levels, rewriting the SIDEDEFS lump to reduce file size.
 - [wadtools](https://github.com/7thSamurai/wadtools) - Command-line tools for creating and extracting Doom 1 & 2 WAD files.
 - [WadGadget](https://github.com/fragglet/WadGadget) - Curses-based terminal file manager for Doom WAD archives, for browsing, editing and converting WAD lump data.
 - [wadptr](https://github.com/fragglet/wadptr) - Doom WAD file compressor that merges identical/duplicate lumps and graphic columns to shrink WAD file size losslessly.
@@ -191,9 +194,9 @@
 
 - [WhackEd4](https://github.com/GitExl/WhackEd4) - Modern replacement for the DOS-based Dehacked tool, loading and editing Doom Dehacked (.deh/.bex) patch files.
 - [ListACS](https://github.com/alexey-lysiuk/ListACS) - Disassembler and decompiler for ACS (Action Code Script) bytecode, including ZDoom's ACS extensions.
-- [umapinfo](https://github.com/dsda-org/umapinfo) (archived) - Specification and reference tooling for UMAPINFO, the community-standard Doom map-metadata lump format.
+- [umapinfo](https://github.com/dsda-org/umapinfo) - Specification and reference tooling for UMAPINFO, the community-standard Doom map-metadata lump format.
 - [DoomTools](https://github.com/MTrop/DoomTools) - GUI/CLI suite of DOOM utilities: WadTool (WAD management), DoomMake (build automation), DECOHack (DeHackEd patch compiler) and WSwAnTBL.
-- [mbf21](https://github.com/dsda-org/mbf21) (archived) - Specification and documentation for MBF21, an extended DEHACKED-based patch format for Doom-engine mods.
+- [mbf21](https://github.com/dsda-org/mbf21) - Specification and documentation for MBF21, an extended DEHACKED-based patch format for Doom-engine mods.
 - [ACE Engine for DOOM 2](https://github.com/kgsws/doom_ace) - Achieves arbitrary native code execution in vanilla DOS DOOM2.EXE purely from a crafted WAD file, exploiting a negative-size ZONE allocation and an out-of-bounds stack read in the engine's WAD-loading code to inject and run a custom "ACE Engine" entirely from WAD lump data.
 - [DoomUnity](https://github.com/jmickle66666666/DoomUnity) - Various tools for working with Doom WADs and levels in Unity.
 - [htic4doom](https://github.com/fragglet/htic4doom) - Hack that makes Heretic levels loadable and playable with `doom.wad`, via a Dehacked patch remapping Heretic thing types to Doom equivalents plus replacement TEXTURE1/TEXTURE2, flat, ANIMATED and SWITCHES lumps.
@@ -259,9 +262,9 @@
 - [PSXDOOM-RE (decomp)](https://github.com/Erick194/PSXDOOM-RE) - Matching decompilation of Doom (PlayStation).
 - [DOOM](https://github.com/id-Software/DOOM) - id Software's official 1997 GPL source code release for the original DOOM (1993) and DOOM II (1994), including the WAD-reading and rendering engine.
 - [PSXFINALDOOM-RE](https://github.com/Erick194/PSXFINALDOOM-RE) - Matching decompilation of the PlayStation version of Final Doom, building on the same author's PSXDOOM-RE.
-- [RomeroDoomDump](https://github.com/chocolatiers/RomeroDoomDump) (archived) - Archive of original Doom development files released by John Romero, including cut MIDI tracks, unreleased artwork/sprites, and other pre-release assets, with provenance notes for each.
+- [RomeroDoomDump](https://github.com/chocolatiers/RomeroDoomDump) - Archive of original Doom development files released by John Romero, including cut MIDI tracks, unreleased artwork/sprites, and other pre-release assets, with provenance notes for each.
 - [Hexen ACS Reconstructed](https://github.com/fragglet/hexen-acs-reconstructed) - Project reconstructing readable Hexen ACS (Action Code Script) source from DEACC-decompiled output, compiling back byte-for-byte to the original BEHAVIOR lumps in the Hexen IWAD.
-- [WadSmoosh (archive)](https://github.com/elf-alchemist/wadsmoosh-archive) (archived) - Preservation mirror of WadSmoosh, which merges Ultimate Doom, Doom 2, Master Levels, No Rest for the Living and other IWADs into a single combined IWAD; original author has stopped maintaining it.
+- [WadSmoosh (archive)](https://github.com/elf-alchemist/wadsmoosh-archive) - Preservation mirror of WadSmoosh, which merges Ultimate Doom, Doom 2, Master Levels, No Rest for the Living and other IWADs into a single combined IWAD; original author has stopped maintaining it.
 - [Hexen Development Files](https://github.com/svkaiser/hexen-development-files) - Original Raven Software development archive for Hexen: ACS script sources, a modified DoomED level editor, DWD level source files, and other period development tools, recovered by Grayman53.
 - [WolfensteinRPG-RE](https://github.com/Erick194/WolfensteinRPG-RE) - Reverse engineering of Wolfenstein RPG, the J2ME mobile spin-off; upstream of the WolfensteinRPG-RE-3DS port above.
 - [DoomRPG-RE](https://github.com/Erick194/DoomRPG-RE) - Reverse engineering of Doom RPG, the J2ME mobile spin-off; upstream of the DoomRPG-RE-3DS and DoomRPG-huawei ports above.
@@ -279,7 +282,7 @@
 - [Wolfenstein: Enemy Territory](https://github.com/id-Software/Enemy-Territory) - id Software's official GPL source release for Wolfenstein: Enemy Territory, an id Tech 3-derived engine reading the game's original BSP/MD3/PK3 assets.
 - [GtkRadiant](https://github.com/id-Software/GtkRadiant) - id Software's official GPL source release for GtkRadiant, the canonical level editor for Quake, Quake III and Doom 3-era (idTech 4) games; forked to create DarkRadiant (see Modern DOOM section).
 - [Quake II Rerelease Game Source](https://github.com/id-Software/quake2-rerelease-dll) - Official id Software release of the game code for the 2023 Quake II rerelease alongside the original game code kept as reference; a Quake II companion to the already-listed Quake Rerelease QuakeC Source Code, useful for understanding the updated engine's data changes.
-- [Quake Map Source](https://github.com/fzwoch/quake_map_source) (archived) - Archive of the original Quake `.map` source files for the retail episodes as released by John Romero in October 2006, with compiled BSPs and free texture-WAD replacements standing in for the non-redistributable originals.
+- [Quake Map Source](https://github.com/fzwoch/quake_map_source) - Archive of the original Quake `.map` source files for the retail episodes as released by John Romero in October 2006, with compiled BSPs and free texture-WAD replacements standing in for the non-redistributable originals.
 
 ###### Quake and Wolfenstein Source Ports & Engine Forks
 
@@ -306,7 +309,7 @@
 - [WebQuake](https://github.com/Triang3l/WebQuake) - HTML5/WebGL port of Quake, reading the original `id1` (and mission pack `hipnotic`/`rogue`) PAK/BSP/MDL data.
 - [JoeQuake](https://github.com/j0zzz/JoeQuake) - Quake engine fork targeted at speedrunning, reading original PAK/BSP/MDL data.
 - [Super8](https://github.com/qbism/super8) - Quake engine fork (based on Makaqu) focused on authentic 8-bit color rendering for contemporary Quake maps, reading original PAK/BSP/MDL data; adds per-liquid transparency, higher resolutions, and pixel-doubling over its base. Archived.
-- [Q2RTX](https://github.com/NVIDIA/Q2RTX) (archived) - NVIDIA's discontinued Quake II engine fork adding real-time RTX path-traced global illumination, reading original PAK/BSP/MDL data; built on Q2PRO via Christoph Schied's [Q2VKPT](https://github.com/cschied/q2vkpt) prototype.
+- [Q2RTX](https://github.com/NVIDIA/Q2RTX) - NVIDIA's discontinued Quake II engine fork adding real-time RTX path-traced global illumination, reading original PAK/BSP/MDL data; built on Q2PRO via Christoph Schied's [Q2VKPT](https://github.com/cschied/q2vkpt) prototype.
 
 ###### Level Editors, Map Compilers & BSP Tools
 
@@ -397,6 +400,8 @@
 - [DOOM 3 BFG Edition](https://github.com/id-Software/DOOM-3-BFG) - id Software's official GPL source code release for DOOM 3: BFG Edition, covering the idTech 4 engine's updated file-reading and rendering code.
 - [blender-bfg](https://github.com/klaussilveira/blender-bfg) - Blender addon supporting the RBDOOM-3-BFG GLTF mapping workflow.
 - [etqw-extractor](https://github.com/klaussilveira/etqw-extractor) - CLI tool to extract and restore original TGA textures from Enemy Territory: Quake Wars DDS cache files.
+- [Blender-2.8-MD5-import-export-addon](https://github.com/KozGit/Blender-2.8-MD5-import-export-addon) (taken down; [mirror](https://github.com/glKarin/Blender-2.8-MD5-import-export-addon), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FKozGit%2FBlender-2.8-MD5-import-export-addon)) - Blender addon for importing/exporting idTech 4 MD5 model (.md5mesh) and animation (.md5anim) files, with batch animation import/export support.
+- [IcedTech](https://github.com/jmarshall23/IcedTech) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fjmarshall23%2FIcedTech)) - Modernized idTech 4 engine fork with virtual texturing, Recast navmesh, and a Radiant.NET-based IceStudio editor; includes a Doom 3-compatible branch that reads the original game's idTech 4 file formats.
 
 ###### id Tech 4 Documentation & Community Resources
 
@@ -410,6 +415,7 @@
 - [valen](https://github.com/jandk/valen) - Multi-game resource extractor with GUI. Supports DOOM Eternal, Dark Ages, Great Circle, and other id Software games. Features file browser, bulk export, texture/model/material/skeleton/animation extraction, and preview capabilities.
   - Formats: DDS, PNG, GLTF (export).
 - [EternalResourceExtractor](https://github.com/brunoanc/EternalResourceExtractor) - Extracts files from DOOM Eternal `.resources` and `.wad7` archive files.
+- [DoomFontHelper](https://github.com/MrIkso/DoomFontHelper) - Command-line tool for inspecting and modifying texture and font files of DOOM (2016): dumps the metadata of binary font `.dat` files to a text file for analysis.
 - [AutoHeckinTextureConverter](https://github.com/brunoanc/AutoHeckinTextureConverter) - Converts DOOM Eternal `.btex` texture files to standard image formats.
 - [IdTech.EntitiesFileParser](https://github.com/dcealopez/IdTech.EntitiesFileParser) - C# library for parsing and writing `.entities` files from id Tech 6 (DOOM 2016) and id Tech 7 (DOOM Eternal).
 - [idSaveDecompressor](https://github.com/brongo/idSaveDecompressor) - Tool for decompressing DOOM Eternal saved games (game_duration.dat); enables parsing and editing save data with hex editors. See also [DOOMSaveManager](https://github.com/GoobyCorp/DOOMSaveManager), a GUI tool for importing/exporting DOOM Eternal saves.
@@ -447,7 +453,7 @@
 - [taradino](https://github.com/fabiangreffrath/taradino) - Source port of Rise of the Triad that duplicates the original 1994 game's functionality using its original registered/shareware data files.
 - [rottexpr](https://github.com/LTCHIPS/rottexpr) - Rise of the Triad source port based on icculus's ROTT port, reading the original game's WAD/RTL data files, with additional gameplay options.
 - [drott](https://github.com/darkhaven3/drott) - Rise of the Triad source port (based on rottexpr/icculus's ROTT port) reading the original game's WAD/RTL data, adding expanded texture and sky-definition limits for user maps.
-- [rott (2002 official source)](https://github.com/videogamepreservation/rott) (archived) - Preserved copy of the official 2002 Rise of the Triad source code release.
+- [rott (2002 official source)](https://github.com/videogamepreservation/rott) - Preserved copy of the official 2002 Rise of the Triad source code release.
 - [USDC](https://github.com/Blzut3/USDC) - Compiler for the Universal Strife Dialog Format (USDF), targeting vanilla Strife's proprietary binary dialog-script format (id Tech 1).
 
 #### Idea Factory
@@ -497,6 +503,7 @@
 
 - [BRS-Tools](https://github.com/priverop/BRS-Tools) - Unpacks non-compressed BIN/GZ archives and extracts/inserts text for Black★Rock Shooter (PSP).
 - [Original-Quickbms-Scripts](https://github.com/BRS-PSP-Research-Initiative/Original-Quickbms-Scripts) - QuickBMS scripts extracting a large majority of the game data files of Black Rock Shooter: The Game.
+- [Unofficial-Development-Docs](https://github.com/BRS-PSP-Research-Initiative/Unofficial-Development-Docs) - Reverse-engineering documentation of the Imageepoch engine behind Black Rock Shooter: The Game, covering its systems, modules (file types by extension) and file format structures.
 
 ##### Luminous Arc
 
@@ -574,10 +581,12 @@
 - [IGI2ModTool](https://github.com/REDxEYE/IGI2ModTool) - Modding tools for I.G.I.-2: Covert Strike file formats.
 - [igipy](https://github.com/artiom-rotari/igipy) - Python CLI tool for converting proprietary Project I.G.I and Project I.G.I 2: Covert Strike file formats into standard formats (BMP, FBX, TGA); a direct successor and refactor of NEWME0/Project-IGI, published on PyPI.
 - [project-igi-toolkit](https://github.com/heaven-hm/project-igi-toolkit) - All-in-one modding toolkit for Project I.G.I., editing map, AI, graph, level, and mission data.
-  - See also [project-igi-editor](https://github.com/heaven-hm/project-igi-editor), a professional 3D level editor; [project-igi-converter (igi1conv)](https://github.com/heaven-hm/project-igi-converter), a standalone command-line converter/inspector for the game's 2D/3D/binary asset formats; [project-igi-qvm-editor](https://github.com/heaven-hm/project-igi-qvm-editor) (archived), a tool for Project I.G.I. 1 & 2 QVM game files; and [project-igi-research-data](https://github.com/heaven-hm/project-igi-research), reverse-engineering research notes on the game's internals.
+  - See also [project-igi-editor](https://github.com/heaven-hm/project-igi-editor), a professional 3D level editor; [project-igi-converter (igi1conv)](https://github.com/heaven-hm/project-igi-converter), a standalone command-line converter/inspector for the game's 2D/3D/binary asset formats; [project-igi-qvm-editor](https://github.com/heaven-hm/project-igi-qvm-editor), a tool for Project I.G.I. 1 & 2 QVM game files; and [project-igi-research-data](https://github.com/heaven-hm/project-igi-research), reverse-engineering research notes on the game's internals.
 - [IGI2_MTP_Converter](https://github.com/FeritCoderTR/IGI2_MTP_Converter) - Compiles the DAT file format and decodes the MTP file format used by I.G.I.-2: Covert Strike.
 - [cpp_igi2_mefview](https://github.com/coreynguyen/cpp_igi2_mefview) - 3D viewer for I.G.I.-2: Covert Strike's MEF model file format.
 - [Project-IGI-Terrain](https://github.com/hjcminus/Project-IGI-Terrain) - OpenGL reimplementation of Project I.G.I.'s terrain rendering system, based on analysis of the decompiled igi.exe.
+- [project-igi-internals-data](https://github.com/heaven-hm/project-igi-internals-data) (taken down; [mirror](https://github.com/DeewanDavid/project-igi-internals-data)) - Reverse-engineered internals documentation for the original Project I.G.I., decompiled from igi.exe via IDA/Ghidra.
+  - Data: native function signatures (IGI-Natives.json plus decompiled Assembly/C++ source), ~640 building/object model entries including MEF data (IGI-Models.json), and a list of SFX sound files.
 
 #### Innocent Grey
 
@@ -601,7 +610,7 @@
   - See also [fe3-png](https://github.com/minirop/fe3-png) (extracts the game's compressed graphics), [fe3-text](https://github.com/minirop/fe3-text) (converts/decompiles its dialogue and string lists), [sable-text-converter](https://github.com/RobertTheSable/sable-text-converter), an extensible text converter developed for the same game (itself fed by [ttf2bpp](https://github.com/RobertTheSable/ttf2bpp), a SNES 2BPP font converter), [fe3-tileset-dumper](https://github.com/RobertTheSable/fe3-tileset-dumper), which dumps and decompresses the game's tilesets via Lunar Compress, [fe3-menu-font-editor](https://github.com/RobertTheSable/fe3-menu-font-editor), a Qt-based menu tileset/font builder sharing its codebase with the Thracia 776 tile editor below, [fe3spcinitdumper](https://github.com/RobertTheSable/fe3spcinitdumper), which separates out the game's SPC sound-driver code for disassembly with tools like [spcdas](https://github.com/gocha/spcdas), and [reverseFE3](https://github.com/RobertTheSable/reverseFE3), which generates a reverse-recruitment ROM patch.
 - [nightmare-modules](https://github.com/RobertTheSable/nightmare-modules) - Nightmare Module editor definitions for Fire Emblem: Mystery of the Emblem and Fire Emblem: Thracia 776 (SNES), distinct from the GBA-focused Fire-Emblem-Nightmare-Modules collection above.
 - [fe5-tile-edit](https://github.com/RobertTheSable/fe5-tile-edit) - Tileset and world-map editor for Fire Emblem: Thracia 776 (SNES).
-  - See also [ThraciaMapConverter-QT](https://github.com/RobertTheSable/ThraciaMapConverter-QT) (archived), which converts Tiled maps into the game's map format, and [thracia-unit-order](https://github.com/RobertTheSable/thracia-unit-order), an Asar patch reordering the preparation-screen unit list.
+  - See also [ThraciaMapConverter-QT](https://github.com/RobertTheSable/ThraciaMapConverter-QT), which converts Tiled maps into the game's map format, and [thracia-unit-order](https://github.com/RobertTheSable/thracia-unit-order), an Asar patch reordering the preparation-screen unit list.
 - [fe4-inheritance](https://github.com/RobertTheSable/fe4-inheritance) - Asar patch removing fixed character pairings in Fire Emblem: Genealogy of the Holy War (SNES).
 - [snesfe-2rn](https://github.com/RobertTheSable/snesfe-2rn) - Asar patches adding the GBA-style 2RN hit-rate calculation formula across the SNES Fire Emblem games (Mystery of the Emblem, Genealogy of the Holy War, Thracia 776).
 - [Kid-Icarus-JSON-Parser](https://github.com/onepiecefreak3/Kid-Icarus-JSON-Parser) - JSON parser for Kid Icarus file formats.
@@ -643,6 +652,11 @@
   - [fe-sheet-list](https://github.com/thane98/fe-sheet-list) - Dumps sheet lists and struct metadata from FE9-FE15 `.bin` files.
   - [mila](https://github.com/thane98/mila) - Rust library for common FE13-FE15 formats, including `.bin` archive serialization and LZ compression.
 - [Ignis](https://github.com/thane98/ignis) - Randomizer for Fire Emblem Fates (FE14) that works from an extracted RomFS, randomizing stats, chest and village items, and join order.
+- [fireemblem8j (decomp)](https://github.com/laqieer/fireemblem8j) (taken down; [mirror](https://github.com/dnasdw/fireemblem8j), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Flaqieer%2Ffireemblem8j)) - Decompilation/disassembly of Fire Emblem: Seima no Kouseki (the Japanese release of The Sacred Stones, GBA).
+- [FEMapCreator](https://github.com/laqieer/FEMapCreator) (taken down) - Fire Emblem GBA map creation and generation tool.
+- [FE_GBA_Save_Editor](https://github.com/laqieer/FE_GBA_Save_Editor) (taken down) - Browser-based save editor for Fire Emblem 6/7/8 (`.sav`, plus GameFAQs/GameShark `.sps`) with automatic checksum repair.
+- [FECreator](https://github.com/laqieer/FECreator) (taken down) - Fire Emblem GBA character portrait creation workbench.
+- [textbox-simulator-fe8](https://github.com/laqieer/textbox-simulator-fe8) (taken down) - Dialogue textbox/line-wrap simulator for Fire Emblem: The Sacred Stones, ported from meejle's Pokémon Emerald Textbox Simulator to the fireemblem8u decomp.
 
 ##### Panel de Pon
 
@@ -666,7 +680,8 @@
 *See also [Fast3d/F3dex (N64)](middleware.md#fast3df3dex-n64) for graphics format tools used in this game.*
 
 - [papermario (decomp)](https://github.com/pmret/papermario) - Matching decompilation of Paper Mario (Nintendo 64).
-- [leaflitter (decomp)](https://github.com/darxoon/leaflitter) (archived) - Work-in-progress decompilation of Paper Mario: Sticker Star.
+- [leaflitter (decomp)](https://github.com/darxoon/leaflitter) - Work-in-progress decompilation of Paper Mario: Sticker Star.
+- [Paper-Mario-SS-Save-Editor](https://github.com/Brionjv/Paper-Mario-SS-Save-Editor) - Save editor for Paper Mario: Sticker Star (3DS) that edits `pm4_*` saves: HP, coins, comet, time and album stickers/pages.
 - [noclip.website (PM64)](https://github.com/magcius/noclip.website/tree/main/src/PaperMario64) - In-browser Paper Mario 64 map viewer.
 - [star-rod](https://github.com/z64a/star-rod) - Modding tool for Paper Mario 64 including map editor and script tools.
   - Legacy version: [Star Rod Classic](https://github.com/z64a/star-rod-classic) - Pre-decomp suite for editing assets of the US Paper Mario ROM.
@@ -683,7 +698,7 @@
 
 - [ttyd (decomp)](https://github.com/doldecomp/ttyd) - Matching decompilation of Paper Mario: The Thousand-Year Door.
 - [spm-decomp (decomp)](https://github.com/seekyct/spm-decomp) - Matching decompilation of Super Paper Mario.
-- [SpmViewer](https://github.com/follycake/SpmViewer) (archived) - Tool for viewing Super Paper Mario model files.
+- [SpmViewer](https://github.com/follycake/SpmViewer) - Tool for viewing Super Paper Mario model files.
 - [ttyd-utils](https://github.com/jdaster64/ttyd-utils) - Utilities for modding Paper Mario: TTYD.
 - [noclip.website (TTYD)](https://github.com/magcius/noclip.website/tree/main/src/PaperMarioTTYD) - In-browser TTYD map viewer.
 - [noclip.website (Super Paper Mario)](https://github.com/magcius/noclip.website/tree/main/src/PaperMarioTTYD) - In-browser Super Paper Mario (Wii) map viewer, sharing the TTYD loader.
@@ -701,7 +716,7 @@
 - [evt-disassembler](https://github.com/SeekyCt/evt-disassembler) - Disassembler for the binary `evt` script format found in Super Paper Mario RAM dumps.
   - Related: [evt-rs](https://github.com/SeekyCt/evt-rs) - Rust `evt` script disassembler with command-line and server modes.
 - [GhidraEvt](https://github.com/SeekyCt/GhidraEvt) - Ghidra extension integrating disassembly of the `evt` script format used by Paper Mario: The Thousand-Year Door and Super Paper Mario directly into the disassembly view.
-- [evt-assembler](https://github.com/SeekyCt/evt-assembler) (archived) - Assembler for Super Paper Mario's text-format `evt` scripts, with minor edits also supporting TTYD.
+- [evt-assembler](https://github.com/SeekyCt/evt-assembler) - Assembler for Super Paper Mario's text-format `evt` scripts, with minor edits also supporting TTYD.
 - [Flipside-Mod-Manager](https://github.com/L5050/Flipside-Mod-Manager) - Command-line mod manager for Super Paper Mario; installs/uninstalls mods, patches the ROM to support loading REL mods, and backs up files replaced by mods.
 - [SPME](https://github.com/InconspicuousCactus/SPME) - Command-line editor for Super Paper Mario level data: extracts/repacks U8 archives and TPL textures, and converts `map.bin` level geometry to/from FBX and GLB for editing in 3D tools.
 - [Flint](https://github.com/Luma48/Flint) - Editor for Super Paper Mario's in-game text/dialogue, with live in-editor preview of how edited text will render before patching via Riivolution.
@@ -710,7 +725,7 @@
 - [samptool](https://github.com/ShrineFox/samptool) - Repacker for Paper Mario: The Thousand Year Door (GameCube) MusyX `.samp` sound archives, originally created by tge-was-taken in 2016. GUI and command-line.
 - [pyelf2rel](https://github.com/SeekyCt/pyelf2rel) - Python tool and library that builds GameCube/Wii REL modules from ELF files for Paper Mario: TTYD and Super Paper Mario mods. Links against other RELs and configurable to behave like ttyd-tools' elf2rel.
 - [Super-Paper-Mario-Level-Editor-Randomizer](https://github.com/skawo/Super-Paper-Mario-Level-Editor-Randomizer) - Level editor for Super Paper Mario's `setup` data that lists and edits each level's enemies, with enemy randomization presets. Extracts and repacks Wii ISOs through WIT.
-- [spm-save-editor](https://github.com/SeekyCt/spm-save-editor) (archived) - Command-line editor for Super Paper Mario `wiimario0X` save files that reads and edits a few values.
+- [spm-save-editor](https://github.com/SeekyCt/spm-save-editor) - Command-line editor for Super Paper Mario `wiimario0X` save files that reads and edits a few values.
 
 ##### Paper Mario: The Origami King
 
@@ -752,14 +767,14 @@
 
 - [Fallout 2 Community Edition](https://github.com/fallout2-ce/fallout2-ce) - Full re-implementation of Fallout 2 engine built from reverse-engineering the original binary; parses DAT archives, FRM sprites, and MAP/PRO data files; supports original mods.
 - [Fallout 2 Community Edition (BoBoBaSs84 fork)](https://github.com/BoBoBaSs84/fallout2-ce) - Community decompilation/re-implementation variant.
-- [vault13](https://github.com/pingw33n/vault13) (archived) - Work-in-progress Rust reimplementation of the Fallout 2 engine, reading the original game's data files (e.g. `vault13 /path/to/fallout2 artemple`).
+- [vault13](https://github.com/pingw33n/vault13) - Work-in-progress Rust reimplementation of the Fallout 2 engine, reading the original game's data files (e.g. `vault13 /path/to/fallout2 artemple`).
 - [Fallout-2-Item-Data-Extractor-for-Wikis](https://github.com/An-on-im/Fallout-2-Item-Data-Extractor-for-Wikis) - Extracts Fallout 2 item data for use in wiki documentation.
 - [Fallout-2-Simple-DAT-Archive-Extractor](https://github.com/An-on-im/Fallout-2-Simple-DAT-Archive-Extractor) - Simple extractor for unpacking all files from Fallout 2's DAT archives.
 - [frm_recolour_python](https://github.com/Dr-Felix116/frm_recolour_python) - Python script to automatically recolor sprites in Fallout/Fallout 2 FRM sprite files by batch-replacing colors.
 - [HexWaste](https://github.com/eko1495/HexWaste) - C#/.NET + MonoGame (DesktopGL) re-implementation of a slice of the Fallout 2 engine, loading and running the original data files.
 - [fallout2-save-editor](https://github.com/efossvold/fallout2-save-editor) - Save game editor for Fallout 2.
 - [fallout-2-editor](https://github.com/freesalu/fallout-2-editor) - Python command-line save game editor for Fallout 2 (written against the GOG version on macOS); edits stats, skills and perks directly in the save file.
-- [DarkFO](https://github.com/darkf/darkfo) (archived) - Browser-based (TypeScript/Python) reimplementation of the Fallout 2 engine, reading the original game's data files, with accompanying file format documentation.
+- [DarkFO](https://github.com/darkf/darkfo) - Browser-based (TypeScript/Python) reimplementation of the Fallout 2 engine, reading the original game's data files, with accompanying file format documentation.
 
 ##### Fallout: Van Buren
 
@@ -801,7 +816,7 @@
 - [wastelib](https://github.com/kayahr/wastelib) - TypeScript/JavaScript library for reading Wasteland's (1988) original game assets.
   - Formats: title/portrait/ending animations, sprites, tilesets, maps, savegames, shop item lists, the color font, and the `paragraphs.bin` text file from the "Wasteland 1 - The Original Classic" re-release.
 - [wlandsuite](https://github.com/kayahr/wlandsuite) - Java suite for reading and writing Wasteland's original data files.
-- [darkwasteland](https://github.com/darkf/darkwasteland) (archived) - Browser-based JavaScript reimplementation of the Wasteland 1 engine, built on wastelib/wlandsuite to read the original DOS game files.
+- [darkwasteland](https://github.com/darkf/darkwasteland) - Browser-based JavaScript reimplementation of the Wasteland 1 engine, built on wastelib/wlandsuite to read the original DOS game files.
 
 #### IO Interactive
 
@@ -818,6 +833,10 @@
 ##### Kane & Lynch
 
 - [KaneLynchLoc](https://github.com/x1nixmzeng/KaneLynchLoc) - Command-line C# tool converting Kane & Lynch locale (.loc) language databases to and from XML language exports, with a console export option.
+
+##### 007 First Light
+
+- [007-firstlight-toolkit](https://github.com/7akeem0/007-firstlight-toolkit) (taken down; [mirror](https://github.com/Wawax007/007-firstlight-toolkit)) - Toolkit for the RPKG v2 archive format used by IO Interactive's Glacier engine in 007 First Light (2025).
 
 #### Ion Storm
 
@@ -859,6 +878,14 @@
 - [sins TXT Tools with export (Sins of a Solar Empire: Rebellion)](https://www.moddb.com/games/sins-of-a-solar-empire-rebellion/downloads/sins-txt-tools-with-export) - This version with export to TXT! Alpha version...adds sins standart material with default settings
 - [Forge Tools (Sins of a Solar Empire)](https://www.moddb.com/games/sins-of-a-solar-empire/downloads/forge-tools) - Official development tools for creating custom maps and modifications for Sins of a Solar Empire. Includes Galaxy Forge and Particle Forge tools used by the development team.
 - [Map Conversion (Sins of a Solar Empire)](https://www.moddb.com/games/sins-of-a-solar-empire/downloads/map-conversion) - Convert maps between Sins versions with this user-created tool. Created by Ross Placing. Requires .Net 2.0; Updated for Sins 1.15/Entrenchment 1.01.
+
+#### Ironfall Invasion
+
+- [Ironfall-Invasion-Save-Editor](https://github.com/Brionjv/Ironfall-Invasion-Save-Editor) - Save editor for Ironfall Invasion (3DS) that edits the `Data*` files: profile name, credits, rank and XP, weapon and challenge unlocks, Survivor Mode and StreetPass records.
+
+#### Isle of the Dead
+
+- [isle-of-the-dead-extractor](https://github.com/adambiser/isle-of-the-dead-extractor) - Python graphics extractor for the DOS game Isle of the Dead (both versions).
 
 #### Itadaki Street
 
@@ -927,8 +954,8 @@
 
 #### Juice Games (Juiced)
 
-- [JCED.DAT.Tool](https://github.com/Ekey/JCED.DAT.Tool) (archived) - Tool for extracting DAT archives from Juiced.
-- [JCED2.JFS.Tool](https://github.com/Ekey/JCED2.JFS.Tool) (archived) - Tool for extracting JFS archives from Juiced 2: Hot Import Nights.
+- [JCED.DAT.Tool](https://github.com/Ekey/JCED.DAT.Tool) - Tool for extracting DAT archives from Juiced.
+- [JCED2.JFS.Tool](https://github.com/Ekey/JCED2.JFS.Tool) - Tool for extracting JFS archives from Juiced 2: Hot Import Nights.
 - [d8wTool](https://github.com/coreynguyen/Juiced_D8W_Tool) - C++/wxWidgets desktop tool for viewing, exporting, importing, and converting `.d8w`/`.d8t` texture banks used in Juiced.
 
 #### Julegame
@@ -936,6 +963,12 @@
 ##### League of Angels
 
 - [LoAHF.PAK.Tool](https://github.com/Ekey/LoAHF.PAK.Tool) - PAK (JPAK) archive extractor for League of Angels series, supporting League of Angels – Heaven's Fury, League of Angels: Chaos, Eternal Epoch, and other Julegame titles.
+
+#### Ganbarion (Jump Ultimate Stars)
+
+- [JUSToolkit](https://github.com/priverop/JUSToolkit) (taken down; [mirror](https://github.com/JUS-Reverse-Engineering/JUSToolkit), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fpriverop%2FJUSToolkit)) - Romhacking toolkit for Jump Ultimate Stars (NDS).
+  - Formats: ALAR archive containers, text .bin files (including JQuiz), ALFT fonts (.aft), DIG + ALMT textures, DTX sprites (including Koma panels).
+  - Features: Batch export/import automation. Has a Tinke plugin for unpacking ALAR containers and viewing .dig files, and a SceneGate auto-discovery plugin.
 
 #### LEGO Media (Junkbot)
 
@@ -970,7 +1003,7 @@
 
 #### Keen Software House
 
-- [blender_mwm_importer](https://github.com/aaronsaderholm/blender_mwm_importer) (archived) - Blender importer for Space Engineers .mwm model files.
+- [blender_mwm_importer](https://github.com/aaronsaderholm/blender_mwm_importer) - Blender importer for Space Engineers .mwm model files.
 - [SEToolbox](https://github.com/midspace/SEToolbox) - Toolbox for Space Engineers that imports images and 3D models into the game and edits save game content. The README notes it has been non-functional since the 2019 Economy update.
 
 #### Kemco
@@ -997,7 +1030,7 @@
 - [kidfile](https://github.com/malucard/kidfile) - Library (Kidfile) and explorer app (Kidfile Explorer) for decoding file formats used across KID's Infinity series. Supports OGDT, TIM2, GIM, PVR, BIP, and other image/archive/compression formats across PS2, PSP, Dreamcast, and PC ports.
 - [Infinity-PSP-TL](https://github.com/bibarub/Infinity-PSP-TL) - Fan translation/porting toolchain for the Infinity series (Never7, Ever17, Remember11) on PSP: unpacks and repacks game resources, decodes text and the FONT00.FOP font format, and rebuilds the patched ISO/EBOOT.PBP; includes original engine research into the PSP ports and BIP image format. Actively maintained continuation of dreambottle's original Remember11-only [R11-psp-english](https://github.com/dreambottle/R11-psp-english).
 - [Rivened](https://github.com/malucard/Rivened) - Cross-platform script editor for 12Riven (Infinity series), building on format research from the original [12Riven Script Editor](https://github.com/Exormeter/12Riven_ScriptEditor) by Essometer and [chroipahtz's version](https://github.com/chroipahtz/12Riven_ScriptEditor).
-- [e17p](https://github.com/uyjulian/e17p) - (Archived) Python reverse-engineering of the storage formats of the Infinity series visual novels, focused on Ever17 with preliminary Remember11 work, toward a free engine for them.
+- [e17p](https://github.com/uyjulian/e17p) - Python reverse-engineering of the storage formats of the Infinity series visual novels, focused on Ever17 with preliminary Remember11 work, toward a free engine for them.
 
 #### Kid Chameleon
 
@@ -1013,7 +1046,7 @@
 
 #### Giant Network (King of Kings 3)
 
-- [KOK3.LPQ.Tool](https://github.com/Ekey/KOK3.LPQ.Tool) (archived) - Tool for extracting LPQ archives from King of Kings 3.
+- [KOK3.LPQ.Tool](https://github.com/Ekey/KOK3.LPQ.Tool) - Tool for extracting LPQ archives from King of Kings 3.
 
 #### Glowmade (King of Meat)
 
@@ -1031,7 +1064,7 @@
 
 #### Blueside (Kingdom Under Fire II)
 
-- [KUF2.PKG.Tool](https://github.com/Ekey/KUF2.PKG.Tool) (archived) - Tool for extracting PKG archives from Kingdom Under Fire II.
+- [KUF2.PKG.Tool](https://github.com/Ekey/KUF2.PKG.Tool) - Tool for extracting PKG archives from Kingdom Under Fire II.
 - [KUF2_2014_vap](https://github.com/alanm20/KUF2_2014_vap) - Noesis plugin for viewing Kingdom Under Fire II (2014) hero character VAP models with texture binding.
 
 #### Xatrix Entertainment (Kingpin)
@@ -1045,6 +1078,7 @@
 #### Beam Software (KKnD)
 
 - [OpenKrush](https://github.com/IceReaper/OpenKrush) - KKnD and KKnD2: Krossfire mod for the OpenRA engine, with file-format readers (Blit/Mapd/Mobd sprites, Lvl packages, Son/Soun audio, Vbc video) for the original games' assets.
+- [kknd2-cplc-parser](https://github.com/ucosty/kknd2-cplc-parser) - Rust utility that parses KKnD 2 map `.CPLC` files (units and map metadata), using `Creature.klb`.
 
 #### Joymania Entertainment (Knights and Merchants)
 
@@ -1069,11 +1103,11 @@
 
 - [slpm86183 (decomp)](https://github.com/Erizur/slpm86183) - Matching decompilation of Pop'N Music CS1 (PS1).
 - [gust_stuff](https://github.com/eArmada8/gust_stuff) - Modding toolkit for G1M model files used in Gust games (Atelier series).
-- [gust_tools](https://github.com/VitaSmith/gust_tools) (archived) - Utilities for archive management and data extraction for Gust PC games (Atelier, Blue Reflection, Nights of Azure).
+- [gust_tools](https://github.com/VitaSmith/gust_tools) - Utilities for archive management and data extraction for Gust PC games (Atelier, Blue Reflection, Nights of Azure).
 - [atelier_pak_decrypt](https://github.com/shizukachan/atelier_pak_decrypt) - Small utility to decrypt GUST .pak archives.
 - [zig-gtx2dds](https://github.com/shimamura-sakura/zig-gtx2dds) - Zig converter between Gust GTX (`.gtx`) and DDS textures; supports only DXT1 (UBC1) and DXT5 (UBC3).
-- [Project-G1M](https://github.com/Joschuka/Project-G1M) (archived) - Noesis plugin for importing G1M 3D model format used in Gust and Bandai Namco games.
-- [Cethleann](https://github.com/neptuwunium/Cethleann) (archived) - KTGL (Soft Engine) data exploration and research tool for Koei Tecmo games.
+- [Project-G1M](https://github.com/Joschuka/Project-G1M) - Noesis plugin for importing G1M 3D model format used in Gust and Bandai Namco games.
+- [Cethleann](https://github.com/neptuwunium/Cethleann) - KTGL (Soft Engine) data exploration and research tool for Koei Tecmo games.
 - [atelier-tools](https://github.com/holly-hacker/atelier-tools) - Library and CLI for decoding modern Atelier PC titles' .pak archives and .g1t textures (Sophie, Firis, Lydie & Suelle, Ryza 1-3, Sophie 2), aiming to be easier to use as a library than gust_tools; powers the author's atelier-wiki format documentation.
 - [AtelierManager](https://github.com/marcussacana/AtelierManager) - Tool to translate Atelier EBM script files.
 - [atelier-resleriana-2-patterns](https://github.com/CatClawed/atelier-resleriana-2-patterns) - ImHex patterns for Atelier Resleriana 2 (Red/White) data files; continuation of [holly-hacker's initial RE](https://github.com/holly-hacker/atelier-resleriana-2-patterns), which points to this fork as the maintained follow-up.
@@ -1087,14 +1121,16 @@
 
 - [fdata_dump](https://github.com/DeathChaos25/fdata_dump) - Extractor for Koei Tecmo's FData archive format.
   - Games: Fate/Samurai Remnant, Fairy Tail 2, Dynasty Warriors: Origin, Rise of the Ronin, Atelier Yumia, Fatal Frame II: Crimson Butterfly Remake, Fire Emblem Warriors: Three Hopes, Nioh 3.
-- [kvs-tools](https://github.com/Hairo/kvs-tools) (archived) - Tools for extracting and archiving Koei Tecmo's .ktsl2stbin archive format.
+- [kvs-tools](https://github.com/Hairo/kvs-tools) - Tools for extracting and archiving Koei Tecmo's .ktsl2stbin archive format.
 - [game-save-dw3cer](https://github.com/VdustR/game-save-dw3cer) - Browser-local save patcher for Dynasty Warriors 3: Complete Edition Remastered (Steam): reads and rewrites the Unreal Engine GVAS `GameStatusData.sav` (officers, stages, weapons, items, bodyguards) with byte-identical native/browser output and input validation.
 - [kaodata-re](https://github.com/tzengyuxio/kaodata-re) - Research notes and Python tools for the data formats of early KOEI games (Romance of the Three Kingdoms, Nobunaga's Ambition and other pre-2000 strategy titles), starting from the portrait files.
+- [G1T](https://github.com/hearhellacopters/G1T) (taken down) - 010 Editor templates and research on the G1T texture format, covering 138 texture formats across PS3, X360, Wii/Wii U, 3DS, Vita, PS4/PS5, Switch, Android, iOS, Mac and Windows.
 
 ##### Fatal Frame
 
 - [himuro (decomp)](https://github.com/mikompilation/himuro) - Matching decompilation of Fatal Frame (PS2).
 - [Mikompilation (decomp)](https://github.com/Mikompilation/Mikompilation) - Decompilation and reimplementation project for Fatal Frame II: Crimson Butterfly (PS2), with documentation of the engine's SGD 3D model format and reversing headers.
+- [minakami (decomp)](https://github.com/mikompilation/minakami) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fmikompilation%2Fminakami)) - Matching decompilation of Fatal Frame 2 (PS2).
 ##### Nioh
 
 - [RDBExplorer](https://github.com/MrIkso/RDBExplorer) - GUI archive browser, extractor, and injector for Nioh 3's .fdata/archive_xx.bin/.rdx files, with locale CSV pack/unpack tools.
@@ -1136,7 +1172,7 @@
 
 *Konami's arcade rhythm-game brand: beatmania IIDX, DDR, pop'n music, jubeat, GITADORA, Sound Voltex, and others.*
 
-- [bemaniutils](https://github.com/DragonMinded/bemaniutils) (archived) - Collection of utilities implementing a hobby BEMANI game services network for historic arcade titles, including binary/save data and network protocol tooling.
+- [bemaniutils](https://github.com/DragonMinded/bemaniutils) - Collection of utilities implementing a hobby BEMANI game services network for historic arcade titles, including binary/save data and network protocol tooling.
 - [bemanitools](https://github.com/djhackersdev/bemanitools) - Runs recent Konami arcade games on PC by emulating their arcade hardware (I/O boards, security dongles) and e-amusement network services from the original game data.
 - [konami_archive_tools](https://github.com/Subject38/konami_archive_tools) - Library and tools for parsing and extracting Konami arcade update archives.
 - [VoxCharger](https://github.com/SirusDoma/VoxCharger) - Music asset manager for Sound Voltex, with a built-in KSH-to-VOX/2DX converter/encoder and Music DB metadata editor.
@@ -1147,7 +1183,7 @@
 - [scharfrichter](https://github.com/SaxxonPike/scharfrichter) - Class library and CLI toolset for converting Konami arcade rhythm-game media: djmain and Twinkle (beatmania IIDX) hard drive images, bemanipc files, DDR SSQ charts, and Xbox/XAudio-based XWB/XSB audio banks used in later DDR games; also includes an experimental beatmania IIDX IFS extractor.
   - See also [RhythmCodex](https://github.com/SaxxonPike/RhythmCodex), the author's successor project, a C# rhythm game data tool.
 - [elpis](https://github.com/bnklaiman/elpis) - Python library that converts beatmania IIDX `.1` chart files and `.2dx`/`.s3p` audio containers into open `.bmson` charts and `.ogg` audio, merging the background-audio notes into a single track.
-- [BeMediaRipper](https://github.com/SaxxonPike/BeMediaRipper) (archived) - Original VB6 source of the author's 2008-era BEMANI ripping tools, with decoders for 2DX audio, PlayStation (PSX) audio, GCZ, TCB and TIM files plus a rip-list/job front end. Its successor is [scharfrichter](https://github.com/SaxxonPike/scharfrichter).
+- [BeMediaRipper](https://github.com/SaxxonPike/BeMediaRipper) - Original VB6 source of the author's 2008-era BEMANI ripping tools, with decoders for 2DX audio, PlayStation (PSX) audio, GCZ, TCB and TIM files plus a rip-list/job front end. Its successor is [scharfrichter](https://github.com/SaxxonPike/scharfrichter).
 - [ppptools](https://github.com/chrispable/ppptools) - Java tools for Para Para Paradise: parses the game's PPP chart files (endian-aware measures, lines and events) and converts them to StepMania SSC charts with a small GUI (PPP2SSC).
 - [afptools](https://github.com/camprevail/afptools) - Tools and an ImHex pattern for working with Konami's AFP graphics/animation format, used across BEMANI arcade titles. See also [AfpViewerEx](https://github.com/aixxe/AfpViewerEx), a hook for dumping rendered frames as transparent PNGs from the beatmania IIDX AFP viewer at runtime.
 - [SD9Tool](https://github.com/TheFooestBar/SD9Tool) - Extracts and imports audio (with loop-point and volume parameters) in Konami's SD9 format and SSP containers, used by Dance Dance Revolution and other BEMANI titles.
@@ -1184,7 +1220,10 @@
   - [iidx-datatools](https://github.com/SaxxonPike/iidx-datatools) - Python scripts for IIDX data: building `texturelist.xml` from an image folder and operations on `music_data.bin`.
 - [sys573tools](https://github.com/SaxxonPike/sys573tools) - Konami System 573 miscellany, including py573a (Python recreation of 573a.jar for encrypting/decrypting digital audio data) and a hardware digital-audio decryption patch tool based on Drummania 5th Mix.
 - [rhythm-game-formats](https://github.com/SaxxonPike/rhythm-game-formats) - Documentation of file formats used by Bemani games.
-- [eamold](https://github.com/987123879113/eamold) (archived) - Research server reimplementing the old XML-based (pre-binary XML) System 573 e-Amusement network protocol for GuitarFreaks/DrumMania (7th-11th Mix era), including ee'mall content update data handling.
+- [eamold](https://github.com/987123879113/eamold) - Research server reimplementing the old XML-based (pre-binary XML) System 573 e-Amusement network protocol for GuitarFreaks/DrumMania (7th-11th Mix era), including ee'mall content update data handling.
+- [firebeat](https://github.com/DragonMinded/firebeat) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FDragonMinded%2Ffirebeat)) - Documentation and utilities for hacking Konami's Firebeat arcade hardware (beatmania IIDX, pop'n music, GITADORA).
+- [sm2museca](https://github.com/DragonMinded/sm2museca) (taken down; [mirror](https://github.com/linclelinkpart5/sm2museca), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FDragonMinded%2Fsm2museca)) - Conversion utility to replace or add songs to Konami's MÚSECA arcade rhythm game.
+- [twinkle](https://github.com/DragonMinded/twinkle) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FDragonMinded%2Ftwinkle)) - Documentation and code for working with Konami's Twinkle arcade system (beatmania, PS1-based).
 
 ##### Tokimeki Memorial
 
@@ -1197,7 +1236,7 @@
 - [TFCardEditGUI](https://github.com/xan1242/TFCardEditGUI) - GUI frontend for TFCardEdit to edit the card database format found in Yu-Gi-Oh! Tag Force games, Yu-Gi-Oh! Online, and other Yu-Gi-Oh! titles developed by Other Ocean Interactive. Currently supports Tag Force 1.
 - [TFCardEdit](https://github.com/xan1242/TFCardEdit) - Command-line tool for manipulating the card database in Yu-Gi-Oh! Tag Force games; tested with Tag Force 1.
 - [YGOFM-BGEx](https://github.com/xan1242/YGOFM-BGEx) - Extracts the campaign-mode background images of Yu-Gi-Oh! Forbidden Memories from `WA_MRG.MRG` as DDS (SLUS-01411 only).
-- [UnityLangDataUtil](https://github.com/xan1242/UnityLangDataUtil) (archived) - Extracts all strings from Unity `LangData` assets (found in games such as Yu-Gi-Oh! Cross Duel) into a readable text file; rebuilding is not supported yet.
+- [UnityLangDataUtil](https://github.com/xan1242/UnityLangDataUtil) - Extracts all strings from Unity `LangData` assets (found in games such as Yu-Gi-Oh! Cross Duel) into a readable text file; rebuilding is not supported yet.
 - [md_spine_tools](https://github.com/UNOWEN-OwO/md_spine_tools) - Blender add-on that imports Yu-Gi-Oh! Master Duel's Spine 2D character/Live2D animation files into a 3D Blender model.
 - [YGO_VN_Toolkit](https://github.com/hiroshil/YGO_VN_Toolkit) - Localization toolkit for the "Power of Chaos" engine PC games (Yugi the Destiny/Joey the Passion): editor and rebuilder for the language-dependent BIN text assets plus an EXE patcher to inject a new language.
 - [YGO_SystemDat_Editor](https://github.com/hiroshil/YGO_SystemDat_Editor) - Decoder/editor/encoder for the `system.dat` config format used by "Power of Chaos" engine Yu-Gi-Oh! PC games.
@@ -1206,6 +1245,7 @@
   - Features: Resolution/position editing for graphic elements and effects, modernization fixes for the game launcher.
 - [yugioh-dor-deckedit](https://github.com/RenolY2/yugioh-dor-deckedit) - Python tool for editing the deck data in Yu-Gi-Oh! Duelist of Roses (PS2).
 - [Yu-Gi-OhEarlyDaysCollection](https://github.com/turtle-insect/Yu-Gi-OhEarlyDaysCollection) - Save data editor for Yu-Gi-Oh! Early Days Collection (Switch).
+- [YugiohEditor](https://github.com/kiemkhach/YugiohEditor) - Python/PySide6 project editor for Yu-Gi-Oh! Power of Chaos: Joey the Passion that unpacks `data.dat`, `Voice.dat`, `deck.ydc` and `Region.dat` into editable CSV tables, text, images and WAV audio, with card list and card image editing, a hex editor and repacking into a runnable game folder.
 
 ##### Contra
 
@@ -1219,6 +1259,8 @@
 
 ##### Metal Gear Solid
 
+- [MGS2 HZX Format](https://github.com/GirianSeed/mgs2/blob/trunk/source/include/fmt_hzx.h) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FGirianSeed%2Fmgs2)) - Documentation for Metal Gear Solid 2 HZX (Hazard) map navigation format including patrol routes, navmesh, triggers, cameras, and spatial zones.
+
 ###### Archive & Data Extraction Tools
 
 - [Rex](https://github.com/Jayveer/Rex) - A tool to extract the Stage Dir and Dar files from the game Metal Gear Solid on PS1
@@ -1228,7 +1270,7 @@
   - Games: Metal Gear, Metal Gear 2: Solid Snake
   - Features: Data extraction, conversion, import, export
 - [MGS4Datless](https://github.com/Zoft123/MGS4Datless) - Tool to unpack and restructure Metal Gear Solid 4's stage.dat archive files.
-- [tools-mgs](https://github.com/Joy-Division/tools-mgs) (archived) - Collection of tools for working with Metal Gear Solid game file formats.
+- [tools-mgs](https://github.com/Joy-Division/tools-mgs) - Collection of tools for working with Metal Gear Solid game file formats.
 - [Arsenal](https://github.com/Jayveer/Arsenal) - Extracts Face and Stage archive files from the PS2 version of Metal Gear Solid 2, with a filename dictionary to resolve hashes.
 - [Chrysalis](https://github.com/Jayveer/Chrysalis) - Extracts SLOT.DAT and STAGEDAT.PDT archive files from Metal Gear Solid: Peace Walker (PSP and PS3 versions), including DAR/QAR sub-archives.
 - [Shagohod](https://github.com/Jayveer/Shagohod) - Extracts Slot and Stage archive files from Metal Gear Solid 3, including the Subsistence version, with a filename dictionary to resolve hashes.
@@ -1273,7 +1315,7 @@
 
 - [libgcl](https://github.com/Jayveer/libgcl) - Attempt at reversing the libgcl library used in Metal Gear Solid 4. Expected to be compiled on Big Endian architecture as per the original.
 - [mgs_reversing (decomp)](https://github.com/FoxdieTeam/mgs_reversing) - Matching decompilation of Metal Gear Solid (PSX).
-- [MGSV QAR Dictionary Project](https://github.com/emoose/MGSV-QAR-Dictionary-Project) (archived) - Community project documenting QAR archive format and file naming for MGSV Ground Zeroes and The Phantom Pain.
+- [MGSV QAR Dictionary Project](https://github.com/emoose/MGSV-QAR-Dictionary-Project) - Community project documenting QAR archive format and file naming for MGSV Ground Zeroes and The Phantom Pain.
 - [TPP.FileFormats](https://github.com/Atvaark/TPP.FileFormats) - Fox Engine file format documentation for Metal Gear Solid V: The Phantom Pain.
 - [MetalGear](https://github.com/GuillianSeed/MetalGear) - Fully annotated disassembly of the original Metal Gear (MSX2, Konami, 1987).
 - [mgs3](https://github.com/GirianSeed/mgs3) - Matching decompilation of Metal Gear Solid 3: Snake Eater (PS2, 2004).
@@ -1360,9 +1402,9 @@
 - [tools-zoe (Vivid Transparency)](https://github.com/Joy-Division/tools-zoe) - Tools for working with files from Zone of the Enders (PS2).
   - Formats: ZOE.DAT/PAK archives, SDX sound archives (EFX/MDX sequences, WVX wave archives → VAG), PSS video/audio streams (M2V/VAG/subtitle demuxing), TEX textures.
   - Tools: `dat-extract`, `pak-extract`, `sdx-extract`, `efx-splitter`, `mdx-parser`/`mdx-splitter`, `pss-demux`, `subtitle-convert`, `tex-to_image`, `wvx-extract`.
-  - See also the same author's [ArmsDepot](https://github.com/Joy-Division/tools-mgs) (archived) *(archived)* for unpacking Zone of the Enders 2's STAGE.DAT archives.
+  - See also the same author's [ArmsDepot](https://github.com/Joy-Division/tools-mgs) for unpacking Zone of the Enders 2's STAGE.DAT archives.
 - [CyArchiveTool](https://github.com/Surihix/CyArchiveTool) - Tool to extract and repack the .pack archive files from the PC version of the game Zone of Enders 2 MARS.
-  - See also [CyArchivePathGenerator](https://github.com/Surihix/CyArchivePathGenerator) (archived), a companion tool that generates file paths for files stored in those .pack archives from a text file of candidate paths.
+  - See also [CyArchivePathGenerator](https://github.com/Surihix/CyArchivePathGenerator), a companion tool that generates file paths for files stored in those .pack archives from a text file of candidate paths.
 - [Zoe2PacTool](https://github.com/Surihix/Zoe2PacTool) - Unpacks (all files, a single file, or just the filenames) and repacks the .pac archives in the atlas folder of Zone of the Enders 2, with separate modes for the Hexadrive HD Collection version and the PC/PS4 versions.
 ##### Yu-Gi-Oh! GX: Duel Academy
 
@@ -1371,16 +1413,17 @@
 ##### Yu-Gi-Oh! Tag Force
 
 - [CIPTool](https://github.com/xan1242/CIPTool) - Unpacks and repacks CIP/CPM card art package files from the Yu-Gi-Oh! Tag Force series (PSP).
-- [ehppack](https://github.com/xan1242/ehppack) (archived) - Unpacks and repacks EHP archive files from the Yu-Gi-Oh! Tag Force series (PSP).
+- [ehppack](https://github.com/xan1242/ehppack) - Unpacks and repacks EHP archive files from the Yu-Gi-Oh! Tag Force series (PSP).
 - [tagforcestring](https://github.com/xan1242/tagforcestring) - General-purpose string data utility for the Yu-Gi-Oh! Tag Force series (PSP), designed to aid translation.
 - [TFSndEdit](https://github.com/xan1242/TFSndEdit) - Extracts and repacks the `SNDDAT` sound banks of Yu-Gi-Oh! Tag Force (PSP), tested with Tag Force 1 and 6; needs the SHDS sound header from the executable (EBOOT.BIN).
-  - [TagForceMusicEx](https://github.com/xan1242/TagForceMusicEx) (archived) - Earlier, simpler extractor for the AT3 music files (no repacking).
-- [EHPScanner](https://github.com/xan1242/EHPScanner) (archived) - Scans for and extracts EhFolder (EHP) archives embedded in files, mainly Tag Force EBOOT files, with autodetection and filename assignment.
+  - [TagForceMusicEx](https://github.com/xan1242/TagForceMusicEx) - Earlier, simpler extractor for the AT3 music files (no repacking).
+- [EHPScanner](https://github.com/xan1242/EHPScanner) - Scans for and extracts EhFolder (EHP) archives embedded in files, mainly Tag Force EBOOT files, with autodetection and filename assignment.
 
 ##### Pop'n Music
 
 - [pop'n rhythmin (source reconstruction)](https://github.com/Tatsh/expert-rotary-phone) - Reconstructed source code for pop'n rhythmin (jp.konami.popnmusic), the mobile spin-off of Konami's Pop'n Music series, recovered from the original iOS binary's embedded debug/assert strings and RTTI; requires the original game's IPA to build.
-- [SH-Save-Editor](https://github.com/nuttycream/SH-Save-Editor) (archived) - Save file editor for a Silent Hill title.
+- [SH-Save-Editor](https://github.com/nuttycream/SH-Save-Editor) - Save file editor for a Silent Hill title.
+- [popn-chart-utils](https://github.com/fishluv/popn-chart-utils) - Python utilities for parsing pop'n music chart `.bin` files (extracted from `.ifs` archives).
 ##### REFLEC BEAT
 
 - [expert-xylophone](https://github.com/Tatsh/expert-xylophone) - Reconstructed source of REFLEC BEAT plus (`jp.konami.rbplus`), Konami's iOS rhythm game, recovered from the shipped binary; requires your own IPA with the game assets to build.
@@ -1459,6 +1502,10 @@
 
 - [indivisible](https://github.com/minirop/indivisible) - Tool to extract `.pkg` files from Indivisible.
 
+##### Skullgirls
+
+- [Templates](https://github.com/Skullgirls-Communitys-Cut/Templates) - 010 Editor and Kaitai templates and descriptions of Skullgirls game files, building on 0xFAIL's decryption work.
+
 #### ZOOM Inc. (Lagoon)
 
 - [lagoon_x68k_trans](https://github.com/nleseul/lagoon_x68k_trans) - English translation patch for Lagoon, the Japan-exclusive Sharp X68000 action RPG; as far as the author knows, the only attempt to translate the original X68000 version rather than the altered SFC/SNES port.
@@ -1496,6 +1543,10 @@
 - [BG3SE (Savegame Library)](https://github.com/Wahkah/BG3SE) - Baldur's Gate 3 savegame library and editor parsing LSPK/LSF/LSMF from scratch to decode abilities, classes, feats, XP, and items. Not related to Norbyte's Script Extender of the same abbreviation; character edits currently produce saves the game won't load (read-only in practice).
 - [dos2de-save-game-editor-macos](https://github.com/XEonAX/dos2de-save-game-editor-macos) - macOS-compatible save game editor for Divinity: Original Sin 2 - Definitive Edition.
 
+#### Virtuos (LeapFrog Explorer Games)
+
+- [Virtuos-LeapFrog-game-tools](https://github.com/lfhacks/Virtuos-LeapFrog-game-tools) - Python tools for researching the games Virtuos made for the LeapFrog Leapster Explorer, LeapPad Explorer and LeapTV (LeapFrog Kart Racing: Supercharged, SpongeBob SquarePants: The Clam Prix, Transformers: Rescue Bots and LeapTV titles): model and texture converters with OBJ export and a mesh viewer.
+
 #### MiCROViSiON (Legend of Galactic Heroes)
 
 - [LoGHTools](https://github.com/derplayer/LoGHTools) - Modding tools for Legend of Galactic Heroes (2008, PC).
@@ -1526,7 +1577,7 @@
 - [BionicleHeroesTools](https://github.com/REDxEYE/BionicleHeroesTools) - Blender plugin for importing Bionicle Heroes files. Supports NUP and HGP model formats and PAK archive extraction. Requires Blender 3.1 to 3.5.
 - [LegoTools](https://github.com/REDxEYE/LegoTools) - Tools for working with LEGO game file formats.
 - [FUSExplorer](https://github.com/efimandreev0/FUSExplorer) - Tool for editing LEGO games by unpacking and repacking .loc and .fib archive and localization file formats.
-- [NuXtractor](https://github.com/IsaMorphic/NuXtractor) (archived) - Extracts textures and models from Lego Star Wars: The Video Game (PC/Xbox) map files. Deprecated by its author in favor of the unreleased StudSmelter successor.
+- [NuXtractor](https://github.com/IsaMorphic/NuXtractor) - Extracts textures and models from Lego Star Wars: The Video Game (PC/Xbox) map files. Deprecated by its author in favor of the unreleased StudSmelter successor.
 - [nu-blender](https://github.com/IsaMorphic/nu-blender) - Modern Blender addon for importing scene files from the PC and Xbox versions of LEGO Star Wars: The Video Game (.nup and .nux formats).
 - [DATOneArchiver](https://github.com/IsaMorphic/DATOneArchiver) - Clean-room RE tool for extracting, modifying, and building TT Games DAT archive files.
 - [MightyStruct](https://github.com/IsaMorphic/MightyStruct) - .NET reimagining of KaitaiStruct for binary format declaration, used internally by NuXtractor for LEGO games asset extraction.
@@ -1541,7 +1592,7 @@
 - [racers-portable](https://github.com/isledecomp/racers-portable) - Portable reimplementation of LEGO Racers (1999) built on the matching decompilation, loading and parsing the original game's assets.
 - [lego-tt-nxg-formats](https://github.com/JaanDev/lego-tt-nxg-formats) - Data format descriptions for Traveller's Tales' LEGO games of the NXG (next-generation) engine era.
 - [TTGames-Extraction-Tools](https://github.com/AlubJ/TTGames-Extraction-Tools) - Collection of TT Games extraction tools originally created by 'sluicer' on Rock Raiders United, decompiled and preserved for researching TT Games' LEGO titles.
-- [BacTSH](https://github.com/AlubJ/BacTSH) (archived) - DX11 texture sheet tool for TT Games' titles released after LEGO Batman 3: Beyond Gotham, for creating and editing texture pages.
+- [BacTSH](https://github.com/AlubJ/BacTSH) - DX11 texture sheet tool for TT Games' titles released after LEGO Batman 3: Beyond Gotham, for creating and editing texture pages.
 - [LEGO-Modding-Tool](https://github.com/AlubJ/LEGO-Modding-Tool) - Modding tool for LEGO Star Wars: The Complete Saga supporting mesh and texture import into the game's files.
 - [BrickBench](https://github.com/BrickBench/BrickBench) - Map editor for TT Games' LEGO titles. See also [OpenGGEngine's fork](https://github.com/OpenGGEngine/BrickBench) with additional features.
 - [Diorama](https://github.com/connorh315/Diorama) - Tool for viewing and editing the 3D geometry used in Traveller's Tales' LEGO videogames.
@@ -1699,6 +1750,7 @@
 ##### Ni no Kuni
 
 - [NiNoKuni](https://github.com/turtle-insect/NiNoKuni) - Save data editor for Ni no Kuni (Switch).
+- [NinoImager](https://github.com/pleonex/ninoimager) (taken down; [mirror](https://github.com/Darkmet98/ninoimager), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fpleonex%2Fninoimager)) - Batch image importer/exporter for Ni no Kuni: Shikkoku no Madoushi (NDS). Supports NPCK pack files (N2D/N3D) and NitroImage formats: NCLR/NCGR/NSCR backgrounds, NCLR/NCGR/NCER sprites, and BTX0/BMD0 textures.
 
 ##### Professor Layton
 
@@ -1707,6 +1759,7 @@
 - [widebrim_hd](https://github.com/bullbin/widebrim_hd) - Work-in-progress high-level reimplementation of the LAYTON2 HD remaster's engine.
 - [tools_motdm](https://github.com/bullbin/tools_motdm) - Tools for understanding files from Professor Layton and the Mansion of the Deathly Mirror.
 - [madhatter](https://github.com/bullbin/madhatter) - Low-level library for asset, archive, scripting, animation, background, database, savefile, room, and puzzle formats across the NDS Professor Layton trilogy (Curious Village, Diabolical Box, Unwound Future), with the most complete support for Diabolical Box; supersedes the archived tools_layton3.
+- [LayTea](https://github.com/pleonex/LayTea) (taken down; [mirror](https://github.com/bubdm/LayTea), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fpleonex%2FLayTea)) - Modding tools and .NET library for Professor Layton - London Life (NDS), covering DARC/DENC/ARCHIVE containers, DENC-LZSS and LZX compression, MSG text (with PO import/export), ACL/ACG/ACB palettes/pixels, and ASC/NCCL/NCCG/NCSC screen maps.
 
 #### Deck Nine (Life is Strange: Before the Storm)
 
@@ -1753,7 +1806,7 @@
 
 ##### Ultima Underworld
 
-- [UnderworldExporter](https://github.com/hankmorgan/UnderworldExporter) (archived) - Unity-based reimplementation and asset exporter for Ultima Underworld I & II; loads original game levels, geometry, textures, objects, and save files. Development has since migrated to [UnderworldGodot](https://github.com/hankmorgan/UnderworldGodot).
+- [UnderworldExporter](https://github.com/hankmorgan/UnderworldExporter) - Unity-based reimplementation and asset exporter for Ultima Underworld I & II; loads original game levels, geometry, textures, objects, and save files. Development has since migrated to [UnderworldGodot](https://github.com/hankmorgan/UnderworldGodot).
 - [UWReverseEngineering](https://github.com/hankmorgan/UWReverseEngineering) - Reverse engineering research for Ultima Underworld I & II; includes IDA Pro 5 databases (UW.idb / UW2.idb) with annotated disassembly and a detailed game mechanics guide.
 - See [UltimaHacks](https://github.com/JohnGlassmyer/UltimaHacks) under Origin Systems → Ultima VII below; its assembly patches and UltimaPatcher executable-patching tool also add mouse-look and other engine changes to Ultima Underworld I & II.
 - [UnderworldAdventures](https://github.com/vividos/UnderworldAdventures) - Project to recreate Ultima Underworld 1: The Stygian Abyss for modern operating systems, reading and rendering original game files.
@@ -1770,7 +1823,7 @@
 
 #### Deck13 Interactive (Lords of the Fallen)
 
-- [LOTF.PKG.Tool](https://github.com/Ekey/LOTF.PKG.Tool) (archived) - Tool for extracting PKG archives from Lords of the Fallen (2014).
+- [LOTF.PKG.Tool](https://github.com/Ekey/LOTF.PKG.Tool) - Tool for extracting PKG archives from Lords of the Fallen (2014).
 
 #### Lords of Xulima
 
@@ -1786,8 +1839,8 @@
 
 #### KLab (Love Live! School Idol Festival ALL STARS)
 
-- [reversing-sifas](https://github.com/Francesco149/reversing-sifas) (archived) - Reverse-engineering diary for the mobile rhythm game Love Live! School Idol Festival ALL STARS; documents the game's encrypted `masterdata.db` SQLite database (custom `klb_vfs` VFS, key derivation) and the client-server login/asset-sync protocol (RSA-encrypted requests, `asset_state` asset-pack tracking), with Python snippets for decrypting and querying the master database directly.
-- [klbvfs](https://github.com/Francesco149/klbvfs) (archived) - Python proof-of-concept that decrypts and queries the game's encrypted SQLite databases (`masterdata.db_*`) using the master key from a dump of the Android app data.
+- [reversing-sifas](https://github.com/Francesco149/reversing-sifas) - Reverse-engineering diary for the mobile rhythm game Love Live! School Idol Festival ALL STARS; documents the game's encrypted `masterdata.db` SQLite database (custom `klb_vfs` VFS, key derivation) and the client-server login/asset-sync protocol (RSA-encrypted requests, `asset_state` asset-pack tracking), with Python snippets for decrypting and querying the master database directly.
+- [klbvfs](https://github.com/Francesco149/klbvfs) - Python proof-of-concept that decrypts and queries the game's encrypted SQLite databases (`masterdata.db_*`) using the master key from a dump of the Android app data.
 
 #### Love Once
 
@@ -1876,6 +1929,7 @@
 - [World Between Worlds](https://github.com/CodaLilitari/World-Between-Worlds) - Local conversion workbench that rebuilds reviewed Jedi Knight: Dark Forces II maps and mods for Mysteries of the Sith from your own game installs.
 - [RSExtractor](https://github.com/S1thK3nny/RSExtractor) - Extracts 3D models, materials, textures and whole levels from disc images of Star Wars Rogue Squadron II: Rogue Leader and III: Rebel Strike (GameCube), writing binary FBX 7.4 (meshes, skeletons, skin weights, animation clips) and PNG/TGA textures including RS3's streamed high-resolution mips.
 - [Gladius-Audio-Tools](https://github.com/FJCFJC123/Gladius-Audio-Tools) - C++17 tools and a unified Gladius Audio Suite for the audio and data formats of Gladius (LucasArts): DSP/DS2 audio, DSH/D2H bundles, SPT/SPD, FLO flow files and BEC archives, with a field-by-field format reference.
+- [EuropaTools](https://github.com/modeco80/EuropaTools) - C++23 tools and libraries for modifying LucasArts Europa engine games (Star Wars: Starfighter and Star Wars: Jedi Starfighter); file format documentation is a work in progress.
 ##### Star Wars: Galactic Battlegrounds
 
 - [Star-Wars-Galactic-Battlegrounds-Save-Game-Editor](https://github.com/Prekzursil/Star-Wars-Galactic-Battlegrounds-Save-Game-Editor) - Resource editor for Star Wars: Galactic Battlegrounds save games.

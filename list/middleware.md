@@ -28,7 +28,7 @@
 
 - [Havok IO (Blender)](https://github.com/NewSkyLine-dev/havokmax-blender) - Havok tool for Blender (replaces legacy HavokMax 3ds Max plugin). Blender add-on that imports `.hkx`, `.hkt`, `.hka`, `.igz`, and `.pak` files from Havok XML and binary archives.
   - Capabilities: builds armatures and keyframed actions from animation data, constructs static meshes from geometry blocks, and unwraps PAK/IGZ containers.
-- [HavokNoesis](https://github.com/PredatorCZ/HavokNoesis) (archived) - Noesis plugin for Havok format.
+- [HavokNoesis](https://github.com/PredatorCZ/HavokNoesis) - Noesis plugin for Havok format.
 - [MapEditor](https://github.com/BF3RM/MapEditor) - Realtime map editor mod for Venice Unleashed (Battlefield 3).
 - [HavokPreviewToolsBatch2018](https://github.com/asasasasasbc/HavokPreviewToolsBatch2018) - Batch conversion script for Havok Preview Tool 2018 that can automatically convert Havok HKX/HKT files' format.
 - [hkxlib](https://github.com/aerisarn/hkxlib) - JAXB parser for editing TAGXML formatted Havok files.
@@ -47,7 +47,7 @@
 - [mayhem](https://github.com/ackwell/mayhem) - Pure Rust reader for Havok tagfile binary formats, currently focused on the Havok animation/physics data embedded in Final Fantasy XIV files.
 - [HKLib](https://github.com/The12thAvenger/HKLib) - Library for reading and writing Havok files, currently supporting Havok 2018.
 - [hkscdis-rs](https://github.com/Surasia/hkscdis-rs) - Rust disassembler for HavokScript 5.1 bytecode that outputs a human-readable listing, with optional support for structure-inheritance extensions.
-  - Predecessor: [hksc-disassembler](https://github.com/Surasia/hksc-disassembler) (archived), a Python HavokScript 5.1 disassembler and bytecode parser with documentation of the largely undocumented HavokScript bytecode format.
+  - Predecessor: [hksc-disassembler](https://github.com/Surasia/hksc-disassembler), a Python HavokScript 5.1 disassembler and bytecode parser with documentation of the largely undocumented HavokScript bytecode format.
 
 #### JSYSTEM (GameCube/Wii)
 
@@ -84,11 +84,11 @@
   - Formats: JASE, JBST, IBNK (v1/v2), BMS (disassembler).
 - [JaiSeqX](https://github.com/XAYRGA/JaiSeqX) - JAudio Engine (JAI Sequence) emulator and GameCube BMS player.
 - [py-playBMS](https://github.com/RenolY2/py-playBMS) - Reads and plays back BMS sequenced music files from various GameCube games.
-- [BMS-Analyzer](https://github.com/3e2j/BMS-Analyzer) (archived) - Nintendo Wii/Gamecube BMS to MIDI converter
+- [BMS-Analyzer](https://github.com/3e2j/BMS-Analyzer) - Nintendo Wii/Gamecube BMS to MIDI converter
 - [pyjmap](https://github.com/SunakazeKun/pyjmap) - JMap format library.
 - [jpc_conv](https://github.com/PikHacker/jpc_conv) - JParticle converter.
 - [pikmin2-stb](https://github.com/RenolY2/pikmin2-stb) - JStudio format tool.
-- [Yaz0Decoder](https://github.com/Cuyler36/Yaz0Decoder) (archived) - Yaz0 compression decoder.
+- [Yaz0Decoder](https://github.com/Cuyler36/Yaz0Decoder) - Yaz0 compression decoder.
 - [rarc-rs](https://github.com/gcnhax/rarc-rs) - Rust library for RARC archives.
 - [WArchive-Tools](https://github.com/LordNed/WArchive-Tools) - Tools for working with RARC archives.
 - [RARClib.py](https://github.com/RenolY2/RARClib.py) - Python library for RARC format.
@@ -102,9 +102,9 @@
 - [bmdmaterializer](https://github.com/RenolY2/bmdmaterializer) - Tool for dumping and injecting BMD material data.
 - [BmtInjectExtract](https://github.com/RenolY2/BmtInjectExtract) - Injects and extracts J3D BMT material files into and from BMD/BDL files (used in GameCube/Wii games such as Super Mario Sunshine and Zelda: Wind Waker).
 - [RarcPack](https://github.com/Sage-of-Mirrors/RarcPack) - RARC archive packer.
-- [pyjkernel](https://github.com/SunakazeKun/pyjkernel) (archived) - Python library for JKernel formats.
+- [pyjkernel](https://github.com/SunakazeKun/pyjkernel) - Python library for JKernel formats.
 - [WiiExplorer](https://github.com/SuperHackio/WiiExplorer) - Wii filesystem explorer.
-- [ARCTool](https://github.com/tpwrules/ARCTool) (archived) - Python script to extract RARC, Yaz0, and U8 archives.
+- [ARCTool](https://github.com/tpwrules/ARCTool) - Python script to extract RARC, Yaz0, and U8 archives.
 - [atirut.bdl](https://github.com/atirutw/atirut.bdl) - JSYSTEM BMD/BDL model importer for Godot Engine.
 - [wsystool](https://github.com/XAYRGA/wsystool) - WAVESYSTEM modification toolkit for JSYSTEM games.
 - [jampacked](https://github.com/XAYRGA/jampacked) - BAA unpacker for JSYSTEM games.
@@ -113,11 +113,12 @@
 - [bastool](https://github.com/XAYRGA/bastool) - Edits `.bas` (binary audio sequence) files for GameCube games.
 - [jatafc](https://github.com/XAYRGA/jatafc) - Encodes WAV audio to JAudio AFC streams (ADPCM4 or PCM16), with a loop option.
 - [exaudme](https://github.com/XAYRGA/exaudme) - Extractor for `defaultme.bme` (BME/BMT) files from JSYSTEM games.
-- [libJAudio](https://github.com/XAYRGA/libJAudio) - Library for interfacing with JAudio/BMS in GameCube games, listing Luigi's Mansion, Super Mario Sunshine, Mario Kart: Double Dash, Wind Waker, Twilight Princess and Four Swords Adventure as verified (archived).
+- [libJAudio](https://github.com/XAYRGA/libJAudio) - Library for interfacing with JAudio/BMS in GameCube games, listing Luigi's Mansion, Super Mario Sunshine, Mario Kart: Double Dash, Wind Waker, Twilight Princess and Four Swords Adventure as verified.
 - [aurora](https://github.com/encounter/aurora) - Source-level GameCube & Wii GX graphics compatibility layer, used by decompilation and static-recompilation projects to run original GC/Wii rendering code on modern backends (Dawn/WebGPU).
 - [BMDCubed](https://github.com/Sage-of-Mirrors/BMDCubed) - Converts skinned COLLADA (.dae) files to the Binary Model Data (BMD) format used by first-party Nintendo GameCube and Wii games.
 - [j3d-animation-editor](https://github.com/tarsa129/j3d-animation-editor) - Editor for a variety of J3D animation files.
 - [GCFT](https://github.com/LagoLunatic/GCFT) - GUI multitool for viewing and modifying common GameCube file formats, built on the gclib library above. See also the author's fast Python compression/format libraries: [PyFastYaz0Yay0](https://github.com/LagoLunatic/PyFastYaz0Yay0) (Yaz0/Yay0) and [PyFastBTI](https://github.com/LagoLunatic/PyFastBTI) (BTI textures).
+- [jpa2bti](https://github.com/shibbo/jpa2bti) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fshibbo%2Fjpa2bti)) - Converts the TEX1 texture section embedded in JParticle (JPA) files to standalone BTI texture files.
 
 #### NW4R (Nintendo Wii Revolution SDK)
 
@@ -126,6 +127,7 @@
 - [Pysar](https://github.com/Developers-Collective/Pysar) - Desktop editor for Nintendo Wii BRSAR sound archives. Browses and previews streams, wave sounds, sequences, banks and wave archives, imports, replaces and exports resources, and converts BRSTM, BRSEQ, BRBNK, BRWAR and BRWAV to and from WAV, MIDI and SoundFont 2.
 - [wuj5](https://github.com/stblr/wuj5) - Converts Wii UI formats to JSON5 and back: BRCTR and BRLAN fully, BRLYT and Mario Kart Wii BMG partially, plus SZS (U8 + Yaz0) archives.
 - [Actually-Working-BREFF-Converter](https://github.com/NSMBW-Community/Actually-Working-BREFF-Converter) - Python tool that converts NW4R BREFF particle effect files to per-effect JSON and back. Supports versions 9 to 11 (Mario Kart Wii, New Super Mario Bros. Wii, Wii Sports 1.1+).
+- [WareHouse](https://github.com/shibbo/WareHouse) (taken down; [Wayback copy](https://web.archive.org/web/20251228103847/https://github.com/shibbo/WareHouse)) - Editor for NintendoWare formats; currently implements Wii-era NW4R formats including BRRES models, BRLYT/BRLAN UI layouts, BRSAR sound archives, and TPL textures, plus RARC/U8/Yaz0 archive support, with further NintendoWare format support (through the Switch era) planned.
 
 
 #### SEAD (Nintendo EAD/EPD Engine)
@@ -149,14 +151,16 @@
 - [FFL-Testing](https://github.com/ariankordi/FFL-Testing) - Mii rendering sample and renderer server built on the FFL decompilation. Fork of [aboood40091/FFL-Testing](https://github.com/aboood40091/FFL-Testing) with added rendering server functionality.
 - [FFL.js](https://github.com/ariankordi/FFL.js) - JavaScript bindings and Three.js renderer for FFL, enabling in-browser Mii rendering from the Wii U Mii renderer decompilation.
 - [mii2studio](https://github.com/JimKatz/mii2studio) - Command-line tool converting Mii data between Wii, 3DS, Wii U, Miitomo, and Switch formats, outputting files loadable by Nintendo's Mii Studio and PNG renders via Nintendo's rendering API.
-- [mii-assets](https://github.com/jaames/mii-assets) (archived) - Reverse-engineered Nintendo's Face Library rendering pipeline and extracts the textures/meshes it uses for Mii avatars.
+- [mii-assets](https://github.com/jaames/mii-assets) - Reverse-engineered Nintendo's Face Library rendering pipeline and extracts the textures/meshes it uses for Mii avatars.
 - [MiiPort](https://github.com/Genwald/MiiPort) - Nintendo Switch homebrew application for importing and exporting Mii data.
+- [vee](https://github.com/j0lol/vee) - Rust research library replicating Mii functionality from the FFL/RFL decompilations (Wii U, 3DS and Switch targets): parses Switch `ShapeMid.dat` and `NXTextureMidSRGB.dat` resources, with a CLI, renderer and wgpu viewer.
 
 #### Katana Engine (Koei Tecmo)
 
 *Koei Tecmo's in-house engine and asset formats (G1M models, G1T texture archives, G1A/G2A skeletal animations), used across Team Ninja, Omega Force, and Gust titles as well as several external collaborations.*
 
-- [Project-G1M](https://github.com/Joschuka/Project-G1M) (archived) - Native C++ Noesis plugin for G1M model, G1T texture, and G1A/G2A skeletal animation files. Used across Nioh, Dead or Alive 5/6, the Warriors series (Dynasty/Samurai Warriors, Hyrule Warriors, Fire Emblem Warriors), Atelier, Toukiden, Fire Emblem: Three Houses, and Persona 5 Scramble. Supersedes the same author's Python-based [fmt_g1m](https://github.com/Joschuka/fmt_g1m).
+- [Project-G1M](https://github.com/Joschuka/Project-G1M) - Native C++ Noesis plugin for G1M model, G1T texture, and G1A/G2A skeletal animation files. Used across Nioh, Dead or Alive 5/6, the Warriors series (Dynasty/Samurai Warriors, Hyrule Warriors, Fire Emblem Warriors), Atelier, Toukiden, Fire Emblem: Three Houses, and Persona 5 Scramble. Supersedes the same author's Python-based [fmt_g1m](https://github.com/Joschuka/fmt_g1m).
+- [KatanaSaveDataResigner](https://github.com/mi5hmash/KatanaSaveDataResigner) - Decrypts, encrypts and re-signs SaveData files of Katana Engine games (Fatal Frame II Remake, Nioh 1-3, Rise of the Ronin, Stranger of Paradise: Final Fantasy Origin, Wo Long: Fallen Dynasty) with your own SteamID; exports and imports JSON for games that store it.
 
 #### M3G (Mobile 3D Graphics API)
 
@@ -289,7 +293,7 @@
 
 - [CriPakTools](https://github.com/esperknight/CriPakTools) - Tools for extracting and repacking CRI CPK archives used in many Japanese games.
 - [CriPakTools (GUI)](https://github.com/wmltogether/CriPakTools) - GUI version of CriPakTools with additional features including Shift-JIS support, 2GB+ CPK support for PS3, batch mode, compression support, and improved CPK header handling.
-- [YACpkTool](https://github.com/Brolijah/YACpkTool) (archived) - Yet Another CPK Tool, for reading, extracting, packing, and patching CRIWARE CPK archives via drag-and-drop or command line.
+- [YACpkTool](https://github.com/Brolijah/YACpkTool) - Yet Another CPK Tool, for reading, extracting, packing, and patching CRIWARE CPK archives via drag-and-drop or command line.
 - [Universal-CPK-Mod-Installer](https://github.com/PTKay/Universal-CPK-Mod-Installer) - Universal installer for CPK mod files.
 - [CriFsV2Lib](https://github.com/Sewer56/CriFsV2Lib) - Library for working with CRI FileSystem V2 archives. See also [CriFs.V2.Hook.ReloadedII](https://github.com/Sewer56/CriFs.V2.Hook.ReloadedII), a Reloaded-II mod built on it for redirecting CRI archive reads to loose/modded files.
 - [AfsLib](https://github.com/Sewer56/AfsLib) - Simple, relatively fast library for reading and writing CRIWare AFS archives.
@@ -307,7 +311,7 @@
 - [hca](https://github.com/Ishotihadus/hca) - Efficient, high-quality decoder for CRI's HCA (ADX2) audio format used by many CRIWARE-based games.
 - [HCADecoder](https://github.com/Nyagamon/HCADecoder) - Original decoder for CRI's HCA (ADX2) audio format, the canonical reference implementation other HCA tools are based on.
 - [GoldWave_HcaFile](https://github.com/esterTion/GoldWave_HcaFile) - HCA/ACB playback and export plugin for the GoldWave audio editor.
-- [UsmToolkit](https://github.com/Rikux3/UsmToolkit) (archived) - Converts CRI USM video files into user-friendly formats, using ffmpeg and vgmstream. See also [UsmToolkitHandler](https://github.com/KojoBailey/UsmToolkitHandler), a companion tool that speeds up the conversion process.
+- [UsmToolkit](https://github.com/Rikux3/UsmToolkit) - Converts CRI USM video files into user-friendly formats, using ffmpeg and vgmstream. See also [UsmToolkitHandler](https://github.com/KojoBailey/UsmToolkitHandler), a companion tool that speeds up the conversion process.
 - [WannaCRI](https://github.com/donmai-me/WannaCRI) - Python library and CLI for extracting and creating CRI USM video files (VP9/H.264, encrypted and unencrypted) with embedded HCA audio.
 - [ACE](https://github.com/LazyBone152/ACE) - GUI tool (Audio Cue Editor) for editing and previewing CRIWARE ACB/AWB files.
 - [CriTools](https://github.com/kohos/CriTools) - JavaScript tools for extracting audio from CRIWARE game files (ADX/HCA from CPK archives).
@@ -319,7 +323,7 @@
 *SDK-provided formats for the Game Boy Advance sound engine. Used in [Pokémon Gen III](games-g-h.md#gen-iii) and many other GBA titles.*
 
 - [gba-mus-ripper](https://github.com/berg8793/gba-mus-ripper) - GBA music ripper.
-- [SapPy](https://github.com/mayhaps-perchance/SapPy) (archived) - Python-based GBA sound tool.
+- [SapPy](https://github.com/mayhaps-perchance/SapPy) - Python-based GBA sound tool.
 - [agbplay](https://github.com/ipatix/agbplay) - Music player and music ripper for GBA.
 - [sappy](https://github.com/maddievision/sappy) - GBA sound tool.
 - [Sappy (Touched)](https://github.com/Touched/Sappy) - Fork with additional features.
@@ -327,10 +331,10 @@
 - [gsfopt](https://github.com/loveemu/gsfopt) - GSF (GBA Sound Format) optimizer tool. Optimizes GSF sets by removing unused code/data, converts minigsfs/gsflibs to single GSF files, and includes timing functionality for auto-tagging.
 - [saptapper](https://github.com/loveemu/saptapper) - Automated GSF ripper for Game Boy Advance games using the Sappy driver. Extracts music from GBA ROMs automatically.
 - [deadbeef_GSFdecoder](https://github.com/joshbarrass/deadbeef_GSFdecoder) - GSF decoder plugin for DeaDBeeF media player. Enables playback of GSF (GBA Sound Format) files in DeaDBeeF, based on viogsf/VBA-M.
-- [engine-software-gba-tools](https://github.com/lunasorcery/engine-software-gba-tools) (archived) - Tools for interacting with music data in GBA games that use the Engine Software (developer) replayer.
+- [engine-software-gba-tools](https://github.com/lunasorcery/engine-software-gba-tools) - Tools for interacting with music data in GBA games that use the Engine Software (developer) replayer.
 - [gba-audio-tools](https://github.com/mudassarzahid/gba-audio-tools) - Tools for extracting and converting Game Boy Advance Sappy-driven audio.
 - [gba-audio-extractor](https://github.com/DenSinH/gba-audio-extractor) - Tool for extracting audio from GBA ROMs.
-- [m4a2s](https://github.com/ipatix/m4a2s) (archived) - Extracts music and sound data from GBA games using the mp2k/m4a sound driver, outputting assembly source for sequences, voicegroups, and samples while preserving pointer links via auto-generated global names.
+- [m4a2s](https://github.com/ipatix/m4a2s) - Extracts music and sound data from GBA games using the mp2k/m4a sound driver, outputting assembly source for sequences, voicegroups, and samples while preserving pointer links via auto-generated global names.
 - [wav2agb](https://github.com/ipatix/wav2agb) - Converts standard WAV files to GBA-compatible assembly (`.s`) sample data for the m4a sound engine.
   - See also [se2m4a](https://github.com/laqieer/se2m4a), a companion tool converting sound effects to m4a-compatible assembly source.
 - [wav28ad](https://github.com/laqieer/wav28ad) - Converts WAV files to the `.8ad` ADPCM sample format used by GBA homebrew sound engines, per [pineight's 8ad format notes](https://pineight.com/gba/#8ad).
@@ -368,6 +372,7 @@
 - [wemkit](https://github.com/coconutbird/wemkit) - Toolkit for working with Wwise WEM audio files.
 - [BNK-Tools](https://github.com/JSleim/bnk-tools) - Command-line utility for Wwise `.bnk` soundbanks: lists audio IDs, extracts one or all `.wem` files, replaces single or multiple `.wem` files from a JSON map (optional big-endian), and includes an event parser mapping events and containers to audio file IDs.
 - [BNKTool](https://github.com/JohnnYoru/BNKTool) - Extracts Wwise `.bnk` soundbanks to `.wem` files and repacks modified `.wem` files back into the banks, with double-click and command-line tools.
+- [wwise-teller](https://github.com/Dekr0/wwise-teller) - SDK for editing encoded Wwise sound bank files (versions 141 and 154): adds or replaces audio sources, adds actions and hierarchy objects, edits properties, random/sequence containers and RTPC curves; proven on Helldivers 2.
 ### Platform SDKs & Hardware
 #### XNA
 
@@ -388,7 +393,7 @@
 ##### Switch
 
 - [OunceCake](https://github.com/misshexa66/OunceCake) - Dumps unencrypted RomFS and ExeFS of Nintendo Switch 2 games, updates and DLC (digital or game card) from a console running the ns2jb exploit, served over FTP as raw folders or `.tar`.
-- [nxdumptool](https://github.com/DarkMatterCore/nxdumptool) (archived) - Generates XCI, NSP, HFS0, ExeFS, and RomFS dumps from Nintendo Switch gamecards and installed titles.
+- [nxdumptool](https://github.com/DarkMatterCore/nxdumptool) - Generates XCI, NSP, HFS0, ExeFS, and RomFS dumps from Nintendo Switch gamecards and installed titles.
 - [HACGUI](https://github.com/shadowninja108/HACGUI) - A comprehensive interface for extracting Nintendo Switch contents, deriving keys, and mounting filesystems (NAND, RomFS, Save).
 - [nstool](https://github.com/jakcron/nstool) - General purpose tool to read and extract Nintendo Switch file formats (NSO, NRO, NCA, etc.).
 - [TegraRcmSmash](https://github.com/rajkosto/TegraRcmSmash) - C++ reimplementation of fusee-launcher for Nintendo Switch RCM payloads.
@@ -427,6 +432,7 @@
 - [MBI (Mohsaua Buoh Installer)](https://github.com/R-YaTian/MBI) - Homebrew installer for personal Nintendo Switch game dumps in NSP, NSZ, XCI, and XCZ formats, installing from SD card, USB MTP, USB storage, LAN/USB tools, or HTTP directory indexing, with NCA signature and hash verification.
 - [nnheaders](https://github.com/open-ead/nnheaders) - Community-maintained collection of reverse-engineered nnsdk (Nintendo Switch SDK) headers, sourced from non-stripped binaries and debug info in Splatoon 2, Pokémon Sword/Shield, and other titles; actively maintained fork of [ultimate-research/nnheaders](https://github.com/ultimate-research/nnheaders).
 - [BCAT-Manager](https://github.com/Random06457/BCAT-Manager) - GUI to manage BCAT (Background Application Communication Toolkit) save-data-delivery files used by Nintendo Switch games.
+- [swspl](https://github.com/shibbo/swspl) (taken down; [mirror](https://github.com/MonsterDruide1/swspl)) - Toolchain for inspecting and splitting Nintendo Switch NSO binaries in preparation for decompilation, printing NSO info (objdump-like), splitting against a symbol map, and dumping the `.text`/`.rodata`/`.data` sections.
 
 ##### iQue Player
 
@@ -480,6 +486,8 @@
 - [3dsconv-c](https://github.com/soarqin/3dsconv-c) - C port of ihaveamac's 3dsconv, converting Nintendo 3DS CCI cart images to CIA format.
 - [braindump](https://github.com/neobrain/braindump) - Early homebrew tool for dumping 3DS game cartridges and eShop titles. Archived, but has no already-listed direct successor for this specific niche.
 - [3ds-banner-sound-extractor](https://github.com/DrRetroMod/3ds-banner-sound-extractor) - Cross-platform Python tool that extracts Nintendo 3DS banner audio from supported ROM/container files and converts it to a standard audio format.
+- [Lemon](https://github.com/SceneGate/Lemon) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FSceneGate%2FLemon)) - .NET library from the SceneGate framework for unpacking/packing Nintendo 3DS NCSD (CCI/CSU), CIA, NCCH (CXI/CFA), ExeFS, and RomFS containers, plus TMD (de)serialization.
+- [3ds-FUSE](https://github.com/DarkKirb/3ds-FUSE) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FDarkKirb%2F3ds-FUSE)) - FUSE module for mounting and browsing 3DS-related file formats.
 
 ###### Encryption, Keys, Save Data, Titles & CDN
 
@@ -493,7 +501,7 @@
 - [restore-overwritten-secureinfo](https://github.com/ihaveamac/restore-overwritten-secureinfo) - Restores a Nintendo 3DS console's SecureInfo_A/B file from inspect.log data.
 - [gen-title-info-entry](https://github.com/ihaveamac/gen-title-info-entry) - Experimental script to generate the Title Info Entry structure used in a Nintendo 3DS title.db.
 - [dumptik](https://github.com/ihaveamac/dumptik) - Dumps all ticket (.tik) files from a Nintendo 3DS console.
-- [firmswap](https://github.com/ihaveamac/firmswap) (archived) - Python implementation of the hardmod downgrade for Nintendo 3DS, working directly with FIRM partition data.
+- [firmswap](https://github.com/ihaveamac/firmswap) - Python implementation of the hardmod downgrade for Nintendo 3DS, working directly with FIRM partition data.
 - [save-crypto-finder](https://github.com/ihaveamac/save-crypto-finder) - Determines which titles a collection of encrypted Nintendo 3DS save files belong to, using boot9 and movable.sed.
 - [save3ds](https://github.com/wwylele/save3ds) - Extract/import/FUSE tool for the Nintendo 3DS common save format (DISA/DIFF), covering save data, extdata, and the title database. Upstream of ihaveamac's save3ds fork.
 - [3ds-save-tool](https://github.com/wwylele/3ds-save-tool) - Tools for parsing and extracting files from Nintendo 3DS save (DISA) and extdata (DIFF) containers.
@@ -532,7 +540,7 @@
 
 - [GodMode9](https://github.com/d0k3/GodMode9) - Full access file browser and manager for Nintendo 3DS handling game file formats and system files.
 - [layeredFS](https://github.com/ihaveamac/layeredFS) - LayeredFS mod for OSX/Linux/UNIX, modified to work from a decompressed code.bin instead of exefs.bin.
-- [videoinject](https://github.com/ihaveamac/videoinject) (archived) - Tool for injecting/creating Nintendo 3DS moflex video files.
+- [videoinject](https://github.com/ihaveamac/videoinject) - Tool for injecting/creating Nintendo 3DS moflex video files.
 - [Lasagna](https://github.com/BernardoGiordano/Lasagna) - LayeredFS patch manager for Luma3DS, organizing romfs/exefs mod overlay folder structures.
 - [Checkpoint](https://github.com/BernardoGiordano/Checkpoint) - Fast and simple homebrew save management framework for 3DS and Switch.
 - [crotools](https://github.com/shinyquagsire23/crotools) - Collection of tools for the Nintendo 3DS CRO/CRR shared-library binary format.
@@ -551,7 +559,7 @@
 - [gci-bt](https://github.com/jam1garner/gci-bt) - GameCube GCI file tool with Bluetooth support.
 - [nod](https://github.com/encounter/nod) - Rust library for reading and writing Nintendo Optical Disc images (GameCube and Wii). Includes nodtool CLI for extraction, conversion, and verification.
   - Formats: ISO (GCM), WIA/RVZ, WBFS, CISO, NFS (Wii U VC), GCZ, TGC.
-- [GCReLink](https://github.com/Cuyler36/GCReLink) (archived) - Tool for unpacking and repacking GameCube and Wii relocatable modules (REL files).
+- [GCReLink](https://github.com/Cuyler36/GCReLink) - Tool for unpacking and repacking GameCube and Wii relocatable modules (REL files).
 - [elf2rso](https://github.com/InusualZ/elf2rso) - Converts ELF shared objects to Nintendo's relocatable shared object (RSO) module format, with control over exported symbols.
 - [triforce-nand-iso-extract](https://github.com/FIX94/triforce-nand-iso-extract) - Converts Triforce (Namco/Sega/Nintendo GameCube-based arcade board) NAND images to ISO files.
 - [triforce-header-patcher](https://github.com/FIX94/triforce-header-patcher) - Verifies Triforce arcade disc images and patches in the correct headers.
@@ -572,7 +580,7 @@
 - [mapdas](https://github.com/intns/mapdas) - Tools for working with Metrowerks symbol map (.map) and Gekko/Dolphin executable (.dol) files.
 - [Kuribo](https://github.com/DotKuribo/Kuribo) - Embedded Wii Channel mod loader, installing mods from an SD card. Loads its own .kxe executable format (supporting GCC, Clang, and CodeWarrior) as well as legacy Kamek .kmk executables.
 - [geckocode-libs](https://github.com/JoshuaMKW/geckocode-libs) - Python library for parsing and editing Gecko Codes for the Wii/GCN.
-- [GekkoAssembler](https://github.com/CryZe/GekkoAssembler) (archived) - Assembles Gekko Assembly to Action Replay or Gecko Cheat Code format. Used for GameCube and Wii game modding.
+- [GekkoAssembler](https://github.com/CryZe/GekkoAssembler) - Assembles Gekko Assembly to Action Replay or Gecko Cheat Code format. Used for GameCube and Wii game modding.
 
 ###### SDK, System Libraries & Decompilations
 
@@ -584,7 +592,7 @@
 - [EGG](https://github.com/vabold/EGG) - Decompilation of Nintendo's EGG library, a Wii-era in-house engine used across multiple first-party Wii games.
 - [gc-ipl](https://github.com/ogamespec/gc-ipl) - Open source reimplementation of the GameCube IPL (boot ROM).
 - [wii-shop-channel](https://github.com/vabold/wii-shop-channel) - Decompilation of the Wii Shop Channel, reading an existing WAD dump of the channel.
-- [Kaitai-Files](https://github.com/RiiConnect24/Kaitai-Files) - Kaitai Struct definitions documenting proprietary Wii file formats, including WiiConnect24 channel data (e.g. the Forecast Channel), compilable into parsers for any Kaitai-supported language. See also [wc24-tools](https://github.com/RiiConnect24/wc24-tools) for standalone WiiConnect24 file encryption/decryption (archived).
+- [Kaitai-Files](https://github.com/RiiConnect24/Kaitai-Files) - Kaitai Struct definitions documenting proprietary Wii file formats, including WiiConnect24 channel data (e.g. the Forecast Channel), compilable into parsers for any Kaitai-supported language. See also [wc24-tools](https://github.com/RiiConnect24/wc24-tools) for standalone WiiConnect24 file encryption/decryption.
 - [tmdparse](https://github.com/InvoxiPlayGames/tmdparse) - Collection of command-line utilities (tmdparse, tikdecrypt, nus_download.sh, bindecrypt) to parse Wii TMD files and decrypt title contents.
 - [WiiSigVerifySharp](https://github.com/InvoxiPlayGames/WiiSigVerifySharp) - .NET library to parse and verify signatures and certificates as used on the Wii.
 - [xyzzy-mod](https://github.com/DarkMatterCore/xyzzy-mod) - Homebrew application for extracting the Wii's OTP and SEEPROM encryption keys, used as a console keys extractor. See also [InvoxiPlayGames's fork](https://github.com/InvoxiPlayGames/xyzzy-mod).
@@ -601,8 +609,8 @@
 - [Dolphin](https://github.com/dolphin-emu/dolphin) - GameCube and Wii emulator that parses and implements support for GameCube/Wii disc and asset file formats.
 - [noclip.website (Wii Banners)](https://github.com/magcius/noclip.website/tree/main/src/Common/NW4R/lyt) - Renderer for NW4R LYT UI layouts, used to play back animated Wii channel banners from `banner.bin` archives. Parses BRLYT layouts, BRLAN animations, and NW4R bitmap fonts.
 - [FunKii](https://github.com/AuroraWright/FunKii) - Command-line downloader for Wii content from the Nintendo CDN, packaging titles into installable WAD files (including DLC handling).
-- [DTMText](https://github.com/heinermann/DTMText) (archived) - Converts Dolphin emulator DTM tool-assisted-speedrun movie files to and from a human-editable text format, to support diffing/version-controlling TAS inputs (GameCube, single controller only).
-- [DTMEditor](https://github.com/lioncash/DTMEditor) (archived) - GUI editor for Dolphin emulator DTM tool-assisted-speedrun movie files.
+- [DTMText](https://github.com/heinermann/DTMText) - Converts Dolphin emulator DTM tool-assisted-speedrun movie files to and from a human-editable text format, to support diffing/version-controlling TAS inputs (GameCube, single controller only).
+- [DTMEditor](https://github.com/lioncash/DTMEditor) - GUI editor for Dolphin emulator DTM tool-assisted-speedrun movie files.
 - [wii-banner-sound-extractor](https://github.com/DrRetroMod/wii-banner-sound-extractor) - Python tool for extracting the Wii menu/banner sound from Wii game images, saving it as an MP3.
 - [mo2mp4](https://github.com/RiiConnect24/mo2mp4) - Converts Wii Mobiclip `.mo` video files to `.mp4`, combining the Wii Mobiclip SDK with Gericom's MobiclipDecoder. See also [mobiclip-conversion-tool](https://github.com/RiiConnect24/mobiclip-conversion-tool) for the reverse (encoding) direction (binary-only release).
 - [avthp](https://github.com/jackoalan/avthp) - FFmpeg-based encoder that produces Nintendo GameCube THP video files.
@@ -617,17 +625,17 @@
 
 - [Nitro Files](https://wiki.vg-resource.com/Nitro_Files) - Documentation for Nintendo DS file formats.
 - [narchive](https://github.com/nickworonekin/narchive) - Tool for extracting and creating NARC archives used in DS games.
-- [Tinke](https://github.com/pleonex/tinke) (archived) - Viewer, converter, and editor for Nintendo DS file formats (images, text, sounds, fonts, textures), extensible via .NET plugins. Deprecated by its author; see [TinkeDSi](https://github.com/R-YaTian/TinkeDSi) below for an actively maintained continuation with DSi support.
+- [Tinke](https://github.com/pleonex/tinke) - Viewer, converter, and editor for Nintendo DS file formats (images, text, sounds, fonts, textures), extensible via .NET plugins. Deprecated by its author; see [TinkeDSi](https://github.com/R-YaTian/TinkeDSi) below for an actively maintained continuation with DSi support.
 - [TinkeDSi](https://github.com/R-YaTian/TinkeDSi) - Viewer and extractor for Nintendo DS/DSi file formats.
 - [NitroViewer](https://github.com/turtleisaac/NitroViewer) - In-browser (and Electron desktop) viewer and editor for Nintendo DS ROMs, a web replacement for Tinke powered by Nds4j. Browses the ROM filesystem and NARC archives; views NCGR/NCLR/NSCR/NCER/NANR 2D graphics, NSBMD/NSBTX models with NSBCA/NSBMA/NSBVA/NSBTP animations (glTF export) and SPA particles; browses SDAT and plays SSEQ/SWAV/STRM; replaces files or imports PNGs and downloads the modified .nds.
-- [Hatenatools](https://github.com/pbsds/Hatenatools) (archived) - Python tools for Flipnote Studio (Nintendo DSi) file formats. Supports reading and writing .ppm (Flipnote files), .tmb (thumbnail files), .ugo (user data), and .ntft (image files). Can extract metadata, frames, and audio from Flipnote files.
+- [Hatenatools](https://github.com/pbsds/Hatenatools) - Python tools for Flipnote Studio (Nintendo DSi) file formats. Supports reading and writing .ppm (Flipnote files), .tmb (thumbnail files), .ugo (user data), and .ntft (image files). Can extract metadata, frames, and audio from Flipnote files.
 - [apicula](https://github.com/scurest/apicula) - Converter for Nintendo DS .nsbmd 3D model format.
 - [apicula/wiki/FILETYPES](https://github.com/scurest/apicula/wiki/FILETYPES) - Documentation for Nintendo DS file types.
 - [nitro-fs](https://github.com/DanielPXL/nitro-fs) - Nintendo DS filesystem tools.
 - [nitro-g3d-tools](https://github.com/Ermelber/nitro-g3d-tools) - Tools for Nintendo DS 3D graphics.
 - [nitroefx](https://github.com/Fexty12573/nitroefx) - Nintendo DS effect tools.
 - [NitroEffectMaker](https://github.com/HaroohiePals/NitroEffectMaker) - Effect editor for Nintendo DS.
-- [narc](https://github.com/lhearachel/narc) (archived) - NARC archive tool for Nintendo DS.
+- [narc](https://github.com/lhearachel/narc) - NARC archive tool for Nintendo DS.
 - [NitroSDK](https://github.com/ntrtwl/NitroSDK) - Official Nintendo DS SDK.
 - [NitroSystem](https://github.com/ntrtwl/NitroSystem) - Nintendo DS system library.
 - [NTRGhidra](https://github.com/pedro-javierf/NTRGhidra) - Ghidra plugin for Nintendo DS.
@@ -656,7 +664,7 @@
 - [flipnote-studio-docs](https://github.com/Flipnote-Collective/flipnote-studio-docs) / [flipnote-studio-3d-docs](https://github.com/Flipnote-Collective/flipnote-studio-3d-docs) - Reverse-engineering documentation wikis for Flipnote Studio (DSiWare) and Flipnote Studio 3D (3DS eShop) respectively.
 - [flipnote.py](https://github.com/meemo/flipnote.py) - Python library for Flipnote Studio and Flipnote Studio 3D files. See also [flippy](https://github.com/meemo/flippy), a Flipnote Studio 3D multitool by the same author.
 - [flipnote-id](https://github.com/pummelator/flipnote-id) - Extracts names, Flipnote Studio IDs, and other metadata embedded in Flipnote files.
-- [flipnote-audio-tool](https://github.com/jaames/flipnote-audio-tool) (archived) - Debugging tool for the audio data embedded in Flipnote Studio 3D's DSi Library notes.
+- [flipnote-audio-tool](https://github.com/jaames/flipnote-audio-tool) - Debugging tool for the audio data embedded in Flipnote Studio 3D's DSi Library notes.
 - [Flipnote.NET](https://github.com/NotImplementedLife/Flipnote.NET) - Fan-made PC application for Flipnote Studio (formerly known as FlipnoteDesktop), for viewing, creating, and editing .ppm Flipnotes.
 - [dsiflipencode](https://github.com/khang06/dsiflipencode) - Flipnote Studio (.ppm) encoder/decoder written in C++.
 - [PPMLib](https://github.com/miso-xyz/PPMLib) - .NET library to read and write Flipnote Studio (.ppm) files. See also [RinLovesYou's cross-platform rewrite](https://github.com/RinLovesYou/PPMLib).
@@ -682,6 +690,8 @@
 - [PKMN-DS-Blender-ToolBox](https://github.com/PostMalloy/PKMN-DS-Blender-ToolBox) - Blender scripts for modeling Generation IV/V Pokémon DS game models.
 - [libTWLPy](https://github.com/NinjaCheetah/libTWLPy) - Python library for Nintendo DSi files modeled on NinjaCheetah's libWiiPy for the Wii: TMD/Ticket/TAD parsing, TAD content extraction/decryption/re-encryption/packing, and NUS title downloading. Used by NUSGet above for DSi TAD support.
 - [Nds4j](https://github.com/969981/Nds4j) - Java library for reading, modifying and creating Nintendo DS file types (NDS ROM, NARC, NCGR, NCLR and more), a Java counterpart to ndspy.
+- [Ekona](https://github.com/SceneGate/Ekona) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FSceneGate%2FEkona)) - Nintendo DS file format library.
+- [PlayMobic](https://github.com/pleonex/PlayMobic) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fpleonex%2FPlayMobic)) - Documentation, .NET library, and command-line/GUI tools for the MODS video format used in Nintendo DS games (Mobiclip video, IMA-AD PCM and FastAudio v2 audio codecs). Converts to MP4, AVI, or raw streams.
 
 ##### Nintendo 64
 
@@ -702,7 +712,7 @@
 - [n64os-info](https://github.com/akopetsch/n64os-info) - Reverse-engineered and documented version history of the official Nintendo 64 OS (libultra, microcode, headers, release notes), based on SDK discs and leaks, complementing ultralib above.
 - [ultra64](https://github.com/marijnvdwerf/ultra64) - Detects libultra (N64 SDK) library function signatures embedded in N64 ROM binaries.
 - [n64-mr-backup-z64-python](https://github.com/gufranco/n64-mr-backup-z64-python) - Builds verified Mr. Backup Z64 Zip100 disk images from an N64 ROM collection: 8.3 naming, FAT16 layout, provably minimal disk count, and byte-reproducible output; ships no ROMs, only hashes to identify them.
-- [N64SoundTools](https://github.com/derselbst/N64SoundTools) (archived) - Preservation mirror of old versions of Subdrag's original N64SoundTools, the official N64 SDK audio sequence/bank editor that n64soundtools above reimplements.
+- [N64SoundTools](https://github.com/derselbst/N64SoundTools) - Preservation mirror of old versions of Subdrag's original N64SoundTools, the official N64 SDK audio sequence/bank editor that n64soundtools above reimplements.
 
 ##### SNES / NES
 
@@ -816,7 +826,7 @@
 
 ###### Game Boy Camera & Printer
 
-- [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) (archived) - Tools used to reverse engineer the Game Boy Camera's sensor and communication protocol using an Arduino UNO.
+- [gbcam-rev-engineer](https://github.com/AntonioND/gbcam-rev-engineer) - Tools used to reverse engineer the Game Boy Camera's sensor and communication protocol using an Arduino UNO.
 - [gbp-decode](https://github.com/HerrZatacke/gbp-decode) - Set of functions to decode Game Boy Printer print job data.
 - [gbcamextract](https://github.com/jkbenaim/gbcamextract) - Extracts photos from Game Boy Camera / Pocket Camera save files, including the Hello Kitty camera variant.
 - [gb-photo](https://github.com/untoxa/gb-photo) - Toolkit and library for reading, writing, and converting Game Boy Camera save data, including frame/border resources. Credits [cristofercruz](https://github.com/cristofercruz) as a contributor.
@@ -925,7 +935,7 @@
 - [NintenTools.Bfres (smb123w64gb)](https://github.com/smb123w64gb/NintenTools.Bfres) - .NET library for reading, writing, and modifying the Nintendo BFRES graphics archive format (Wii U); the original work later extended by KillzXGaming's BFRES-Model-Importer above. See also the author's [BFRES_Injector_CMD](https://github.com/smb123w64gb/BFRES_Injector_CMD), a command-line tool built on the library that injects OBJ/SMD meshes into a BFRES model, and [BFRES_IO](https://github.com/smb123w64gb/BFRES_IO), early Python scripts and classes for parsing BFRES vertex data, string tables, models, and textures.
 - [hermite-editor](https://github.com/tetraxile/hermite-editor) - GUI editor for the Hermite animation curves found in Nintendo BFLAN layout animation files, exporting keyframe data in the XML format used by KillzXGaming's LayoutLibrary.
 - [bfres_importer](https://github.com/RenaKunisaki/bfres_importer) - Blender importer for Nintendo BFRES/SBFRES models (Switch format), including skeletons and textures; used with Breath of the Wild and other Switch titles.
-- [BfresPlatformConverter](https://github.com/KillzXGaming/BfresPlatformConverter) (archived) - Automatic converter between Wii U and Switch Nintendo BFRES binaries, handling the significant material and shader differences between the two platforms.
+- [BfresPlatformConverter](https://github.com/KillzXGaming/BfresPlatformConverter) - Automatic converter between Wii U and Switch Nintendo BFRES binaries, handling the significant material and shader differences between the two platforms.
 - [ImageLibrary](https://github.com/KillzXGaming/ImageLibrary) - Image processing library for decoding and encoding the texture pixel formats shared across KillzXGaming's BNTX, BFRES, and other Nintendo texture tooling.
 - [LayoutLibrary](https://github.com/KillzXGaming/LayoutLibrary) - UI library for reading and writing Nintendo BFLYT layout and BFLAN layout-animation file binaries; its animation-curve export format is consumed by hermite-editor above.
 - [bflyt-rs](https://github.com/ultimate-research/bflyt-rs) - Rust library and `bflyt-tool` command-line utility that converts Nintendo BFLYT layout files to and from JSON.
@@ -933,6 +943,7 @@
 - [ShaderLibrary](https://github.com/KillzXGaming/ShaderLibrary) - Library for loading and saving Nintendo BFSHA and BNSH shader binaries used across Wii U and Switch titles.
 - [BntxLibrary (KillzXGaming)](https://github.com/KillzXGaming/BntxLibrary) - C# library for reading and writing the Nintendo BNTX texture format, built on ImageLibrary below for pixel-format processing.
 - [BfresLibrary](https://github.com/KillzXGaming/BfresLibrary) - Reworked continuation of smb123w64gb's NintenTools.Bfres above, unifying Wii U and Switch BFRES support with shader-parameter access, in-library texture deswizzling, and near-complete cross-platform material conversion (see BfresPlatformConverter below).
+- [REd-File-Format-Patterns](https://github.com/Watertoon/REd-File-Format-Patterns) - ImHex patterns for Nintendo Switch formats: AINB v407, BFLYT v9, BFLAN v9, FCPX, BNTX v4.1.0, BFRES v10.0.0, BNSH v4.2.1, BFSHA v9.0.0, BARS v1.2, BAMTA v5 and BWAV.
 
 ###### Scripting, Parameters & Game Data
 
@@ -975,7 +986,7 @@
 ###### amiibo (NFC Tag Data)
 
 - [amiitool](https://github.com/socram8888/amiitool) - Reverse-engineered amiibo NFC tag cryptography; decrypts/encrypts and copies Nintendo amiibo dumps. See also [amiitool.net](https://github.com/ca1e/amiitool.net), a C# port.
-- [AmiiboAPI](https://github.com/N3evin/AmiiboAPI) (archived) - RESTful API and database of amiibo NFC tag data.
+- [AmiiboAPI](https://github.com/N3evin/AmiiboAPI) - RESTful API and database of amiibo NFC tag data.
 - [Amiibo](https://github.com/AmiiboDB/Amiibo) - Database of amiibo `.bin`/`.nfc` NFC tag dumps.
 - [emuiibo](https://github.com/XorTroll/emuiibo) - Virtual amiibo (amiibo emulation) system for Nintendo Switch, evolved from ogniK5377's switch-nfp-mitm.
 - [GameCubeToolkit](https://github.com/Vertridge/GameCubeToolkit) - Toolkit for reading and editing GameCube-related files.
@@ -1047,7 +1058,7 @@
   - Formats: sgd/sgh/sgb (output), WAV/AC3 (input).
 - [LibreFios](https://github.com/neptuwunium/LibreFios) - PSARC library in C# for working with PlayStation PSARC archive format.
 - [SCEllSharp](https://github.com/InvoxiPlayGames/SCEllSharp) - Work-in-progress .NET 8.0 library for reading and writing file formats used on the PS3, PSP, and PS Vita consoles (and PS4, for PARAM.SFO).
-- [memcardrex](https://github.com/ShendoXT/memcardrex) (archived) - Advanced PlayStation 1 memory card editor for managing save files with support for multiple formats.
+- [memcardrex](https://github.com/ShendoXT/memcardrex) - Advanced PlayStation 1 memory card editor for managing save files with support for multiple formats.
 - [mymc](https://github.com/uyjulian/mymc) - Utility for working with PlayStation 2 memory card images (PCSX2 format). Supports importing/exporting save games in MAX Drive (.max) and EMS (.psu) formats, viewing memory card contents, creating new memory card images, and adding/extracting individual files. Includes GUI and command-line interfaces.
 - [EightMB](https://github.com/sevonj/eightmb) - Work-in-progress tool for examining PlayStation 2 memory card images: parses Sony's PS2 memory card file system, and displays `icon.sys` backgrounds and 3D save-icon meshes/textures alongside a dump of the card's contents.
 - [ps2mc-browser](https://github.com/caol64/ps2mc-browser) - PS2 save viewer that parses the vertex and texture data of 3D save icons and renders them with OpenGL.
@@ -1064,7 +1075,7 @@
 - [pkgrename](https://github.com/hippie68/pkgrename) - Renames PS4 PKG files based on param.sfo information, online search, and predefined patterns.
 - [ps4-pkg-manager](https://github.com/hippie68/ps4-pkg-manager) - Light-weight, cross-platform desktop application to manage large collections of PS4 PKG files.
 - [ps4-pkg-compatibility-checker](https://github.com/hippie68/ps4-pkg-compatibility-checker) - GUI tool with drag-and-drop that checks PKG checksums to determine whether PS4 game and update PKG files are compatible ("married").
-- [psxavenc](https://github.com/WonderfulToolchain/psxavenc) (archived) - PS1 audio/video encoding tool; converts standard audio/video into the PlayStation 1's native STR/SPU/XA formats.
+- [psxavenc](https://github.com/WonderfulToolchain/psxavenc) - PS1 audio/video encoding tool; converts standard audio/video into the PlayStation 1's native STR/SPU/XA formats.
 - [ps4-pup_unpack](https://github.com/idc/ps4-pup_unpack) - PS4 PUP (firmware/system update package) unpacking tool.
 - [PlayStation 1 VST Instruments](https://github.com/BodbDearg/PlayStation1Vsts) - VST instruments replicating the PS1 SPU sound chip for music production: an ADPCM sampler that plays back original PS1 .VAG samples with authentic ADSR/interpolation behavior, plus a matching SPU reverb module. Built from the SPU emulation code in the same author's PsyDoom.
 - [PSn00bSDK](https://github.com/Lameguy64/PSn00bSDK) - Open source SDK for PS1 homebrew development, defining the toolchain and native formats used by the author's TIMedit, img2tim, and smxtool below.
@@ -1127,7 +1138,7 @@
 - [ps4_remote_pkg_installer](https://github.com/flatz/ps4_remote_pkg_installer) - Remote PKG installer for jailbroken PS4 consoles, pushing package files over the network for installation.
 - [ps4_payload_ldr](https://github.com/flatz/ps4_payload_ldr) - Loads fake SELF (fPKG) applications on a jailbroken PS4 via a server, for running homebrew ELFs signed as fake SELF binaries.
 - [ps4_stub_lib_maker_v2](https://github.com/flatz/ps4_stub_lib_maker_v2) - Generates stub libraries for linking PS4 homebrew against system PRX/SPRX modules. Second version of the author's original [ps4_stub_lib_maker](https://github.com/flatz/ps4_stub_lib_maker). See also [StubMaker](https://github.com/OSM-Made/StubMaker), an independent alternative for creating custom library stubs for PS4 Official SDK projects.
-- [LibProsperoPKG](https://github.com/SvenGDK/LibProsperoPKG) (archived) - .NET library for creating, inspecting, and modifying PS5 PKG, GP5, and PFS package/filesystem files. PS5 counterpart to LibOrbisPkg.
+- [LibProsperoPKG](https://github.com/SvenGDK/LibProsperoPKG) - .NET library for creating, inspecting, and modifying PS5 PKG, GP5, and PFS package/filesystem files. PS5 counterpart to LibOrbisPkg.
 - [ps4-wee-tools](https://github.com/andy-man/ps4-wee-tools) - GUI app for working with PS4 SPI/NOR flash and Syscon firmware dumps.
 - [ps5-wee-tools](https://github.com/andy-man/ps5-wee-tools) - Tools for working with PS5 SPI/NOR flash dumps.
 - [PlayStation-5-NOR-ErrorLog](https://github.com/apewalkers/PlayStation-5-NOR-ErrorLog) - Decodes the Error DBI crash log embedded in PS5 NOR flash dumps.
@@ -1138,7 +1149,7 @@
   - Tools: [PS5-NOR_Fw_Snoop](https://github.com/apewalkers/PS5-NOR_Fw_Snoop) (extracts EMC/Southbridge firmware details from NOR `.BIN` dumps), [Ps5_Nor_Validator](https://github.com/apewalkers/Ps5_Nor_Validator) (validates dumps via header checks and entropy analysis), [Play-Station-5-Southbridge-Swap-Script](https://github.com/apewalkers/Play-Station-5-Southbridge-Swap-Script) (patches NOR dumps to swap EMC/Southbridge firmware for an exploitable auth state), [Playstation-5-UART-Reader](https://github.com/apewalkers/Playstation-5-UART-Reader) (UART terminal/decoder for PS5 error logs), [PS5-Software-ErrorLookup](https://github.com/apewalkers/PS5-Software-ErrorLookup) (GUI lookup for PS5 software error codes).
 - [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus) - Automated background auto-mounter payload for jailbroken PS5 consoles that detects, mounts, and installs game backups from internal or external storage, supporting UFS, exFAT, PFS, and nested compressed PFS containers. Actively maintained, substantially expanded fork of RDX-Sci01's ShadowMount1.3GBT.
 - [PS4pkg_to_ffpfsc](https://github.com/SadykovIV/PS4pkg_to_ffpfsc) - Converts a PS4 PKG (or an already-unpacked PS4 game) into `.ffpfsc` (compressed) or `.exfat` (raw) disk images for ShadowMountPlus above, merging base game and update PKGs without modifying the source files.
-- [UFS2Tool](https://github.com/SvenGDK/UFS2Tool) (archived) - Cross-platform (Windows/macOS/Linux) manager for FreeBSD UFS1/UFS2 filesystem images, the filesystem used by PS4/PS5 game dumps.
+- [UFS2Tool](https://github.com/SvenGDK/UFS2Tool) - Cross-platform (Windows/macOS/Linux) manager for FreeBSD UFS1/UFS2 filesystem images, the filesystem used by PS4/PS5 game dumps.
 - [ps5-bar-tool](https://github.com/c0w-ar/ps5-bar-tool) - PS5 payload that parses PS5 Backup and Restore (BAR) `archive.dat` files and dumps the embedded filesystem, using the console itself as an oracle.
 - [ps5-uart](https://github.com/symbrkrs/ps5-uart) - Toolkit for interfacing with a PS5 mainboard's service processors over UART and decoding NAND dumps from its Titania storage controller.
   - Components: `uart`/`tool.py` (Raspberry Pi Pico bridge for live EMC/EFC/EAP access), `titania` (standalone Python library/CLI decoding a NAND capture through the scrambler, LDPC, FTL, and namespace layers to plaintext, no hardware needed).
@@ -1149,7 +1160,7 @@
 - [ps4-eboot-dlc-patcher](https://github.com/idlesauce/ps4-eboot-dlc-patcher) - Patches a PS4/PS5 eboot (or other executable) to replace calls into `libSceAppContent`/`libSceNpEntitlementAccess` with a custom PRX, so DLC loads from the base F-PKG when the DLC F-PKGs themselves don't work.
 - [PS5PKGReader](https://github.com/SvenGDK/PS5PKGReader) - Reads PS5 PKG files and extracts (some) content. Archived/no longer maintained.
 - [PS Multi Tools](https://github.com/SvenGDK/PS-Multi-Tools) - Cross-platform desktop toolkit for PlayStation modders covering PS1-PS5: BIN/CUE to ISO conversion, PS2 STAR and PAK extraction, PS3 ISO tools, PKG extraction/info, PUP unpacking, RCO dumping and SELF reading, PARAM.SFO and PS5 param.json editors, and AT9/WAV conversion.
-  - Companions: [PSX XMB Manager](https://github.com/SvenGDK/PSX-XMB-Manager) (archived) (PSX DVR installer and manager that also edits XMB `.xml`/`.dic` files, converts CUE to POPS VCD, extracts STAR/PAK files, decrypts KELF/REL files and unpacks PS2/PSX BIOS files), [PS Classics fPKG Builder](https://github.com/SvenGDK/PS-Classics-fPKG-Builder) (builds PS1/PS2/PSP fake packages for PS4/PS5 from `.BIN`/`.ISO` files, with automatic TOC generation for PS1 games using CDDA music).
+  - Companions: [PSX XMB Manager](https://github.com/SvenGDK/PSX-XMB-Manager) (PSX DVR installer and manager that also edits XMB `.xml`/`.dic` files, converts CUE to POPS VCD, extracts STAR/PAK files, decrypts KELF/REL files and unpacks PS2/PSX BIOS files), [PS Classics fPKG Builder](https://github.com/SvenGDK/PS-Classics-fPKG-Builder) (builds PS1/PS2/PSP fake packages for PS4/PS5 from `.BIN`/`.ISO` files, with automatic TOC generation for PS1 games using CDDA music).
 - [garlic-savemgr](https://github.com/earthonion/garlic-savemgr) - PS5 payload that decrypts, encrypts, and browses PS5 save data through an embedded web UI.
 - [pkgdec5](https://github.com/zecoxao/pkgdec5) - Decrypts and extracts the "meta" files inside a PS5 PKG that are encrypted with entry-3 keys; port of RedEyeX32's original pkgdec for the PS5.
 - [PSPModBase](https://github.com/xan1242/PSPModBase) - Plugin base and collection of basic libraries for PSP game modding and code injection.
@@ -1191,7 +1202,7 @@
 - [UnXiP](https://github.com/JayFoxRox/UnXiP) - Extracts XIP archive files from the original Xbox dashboard, based on Voltaic's PIXIT research.
 - [WinDurango](https://github.com/WinDurango/WinDurango) - Xbox One compatibility layer for Windows, allowing Xbox One executables to run natively on PC.
 - [iso2god-rs](https://github.com/iliazeus/iso2god-rs) - Actively maintained, cross-platform (Windows/Linux/macOS) Rust CLI that converts Xbox and Xbox 360 ISOs into the Xbox 360 "Games on Demand" (GoD) container format. See also [r4dius/Iso2God](https://github.com/r4dius/Iso2God), a decompiled C# rewrite of the original tool with quality-of-life improvements.
-- [Xbox360BadUpdate](https://github.com/grimdoomer/Xbox360BadUpdate) (archived) - Non-persistent, software-only hypervisor exploit for Xbox 360 working on the latest (17559) dashboard/kernel version. See also [bibarub's fork](https://github.com/bibarub/Xbox360BadUpdate).
+- [Xbox360BadUpdate](https://github.com/grimdoomer/Xbox360BadUpdate) - Non-persistent, software-only hypervisor exploit for Xbox 360 working on the latest (17559) dashboard/kernel version. See also [bibarub's fork](https://github.com/bibarub/Xbox360BadUpdate).
 - [PiPROM](https://github.com/grimdoomer/PiPROM) - Reads, writes, and erases original Xbox EEPROM chips using a Raspberry Pi.
 - [XboxImageGrabber](https://github.com/grimdoomer/XboxImageGrabber) - Research tool that generates images visualizing the memory profile/layout of an Xbox console, originally built to aid development of the Halo 2 Vista/HD patch.
 - [GoD2NXE](https://github.com/InvoxiPlayGames/GoD2NXE) - Converts GoD-format downloaded Xbox 360 games into NXE installed-game format, useful for building NXE "installed games" out of ISO files.
@@ -1222,6 +1233,7 @@
 - [libdreamroq](https://github.com/dreamcastdevs/libdreamroq) - Library version of the DreamROQ video codec used by many Sega Dreamcast games, based on Mike Melanson's original DreamROQ playback engine.
 - [SampleToWav](https://github.com/maxim-zhao/SampleToWav) - Converts sampled audio data inside ROM files to WAV, originally targeting Sega 8-bit home video game systems. Supports 4-bit SN76489 volume-control data, 8-bit unsigned PCM, and 1-bit PDM extraction with configurable output bit depth and sample rate.
 - [GEMSPlay](https://github.com/ValleyBell/GEMSPlay) - Player for data of GEMS, the sound driver the author describes as the most common on the Sega Mega Drive/Genesis: loads the instrument, envelope, sequence, and sample files or reads them from a ROM via pointers, handles the GEMS 2.8 pointer format, and can log to VGM; includes disassembled Z80 driver sources for several GEMS versions.
+- [netboot](https://github.com/DragonMinded/netboot) (taken down; [mirror](https://github.com/Fredobedo/netboot), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FDragonMinded%2Fnetboot)) - Utilities for netbooting and communicating with a NetDimm installed in a Sega Naomi, Triforce, or Chihiro arcade system.
 
 #### Soviet PDP-11 Clone SDKs & Hardware (BK-0010/BK-0011M, UKNC)
 
@@ -1234,13 +1246,15 @@
 
 *Middleware provider (Bink video, Granny 3D, Miles Sound System) used in hundreds of games across all platforms.*
 
-- [Knit](https://github.com/neptuwunium/Knit) (archived) - Fully managed C# reader for Granny 2 files used in many games.
+- [Knit](https://github.com/neptuwunium/Knit) - Fully managed C# reader for Granny 2 files used in many games.
 - [GR2Toolkit](https://github.com/REDxEYE/GR2Toolkit) - Toolkit for working with Granny 3D (GR2) model format files.
 - [Granny Converter Library](https://github.com/Anohros/GrannyConverterLibrary) - C++ library for converting Granny2 (.gr2) models and animations to FBX format.
 - [opengr2](https://github.com/arves100/opengr2) - Open source Granny2 (.gr2) input/output library and tools, with accompanying file format documentation.
 - [opengr2-rs](https://github.com/NoFr1ends/opengr2-rs) - Open source Rust parser for Granny2 (.gr2) files.
 - [opengr2-bevy](https://github.com/NoFr1ends/opengr2-bevy) - Bevy engine file loader for Granny2 (.gr2) files, built on opengr2-rs.
 - [bonkdec](https://github.com/Helco/bonkdec) - Permissive Bink video decoder library in C#.
+- [piggy](https://github.com/Pyogenics/piggy) (taken down) - Portable decompilation of RAD Game Tools' Iggy Game UI middleware library, aiming to provide an open-source drop-in replacement (originally targeting Minecraft: Legacy Console Edition).
+- [libbink](https://github.com/jmarshall23/libbink) (taken down; [Wayback copy](https://web.archive.org/web/20260807020123/https://github.com/jmarshall23/libbink)) - GPL-licensed RAD Bink 1 video encoder/decoder reimplementation.
 
 #### Virtools
 

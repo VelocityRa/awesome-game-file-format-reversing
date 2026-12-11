@@ -16,6 +16,8 @@
 - [madagascar-game-asset-tools](https://github.com/MaxStache/madagascar-game-asset-tools) - Python toolset for modding Madagascar (2005), loading the game's RenderWare-based asset formats.
   - Formats: `.stream`, `.dff`, `.txd`, `.bsp`, `.txl`, `.rws`, `.lpa`.
 - [madagascar-2-tools](https://github.com/MaxStache/madagascar-2-tools) - Reverse-engineered reader for Madagascar 2 (PC) `.bld` level files, an igArchive version 2 container distinct from the versions handled by igRewrite8; also includes a tool that recovers the engine's reflection metadata from the game's DLLs.
+- [madagascar-tfbtool](https://github.com/MaxStache/madagascar-tfbtool) (taken down) - Parser and decompiler for TFB script (`.ai`) files used by Madagascar - The Game (2005).
+- [Baobab](https://github.com/MaxStache/Baobab) (taken down) - Level editor for Madagascar (2005), also known as MODagascar.
 
 #### MAGES.
 
@@ -38,7 +40,7 @@
 
 #### LKA (Martha Is Dead)
 
-- [MarthaIsDead-TextTool](https://github.com/rm-NoobInCoding/MarthaIsDead-TextTool) (archived) - Extracts and imports text from `.uexp` files for Martha Is Dead.
+- [MarthaIsDead-TextTool](https://github.com/rm-NoobInCoding/MarthaIsDead-TextTool) - Extracts and imports text from `.uexp` files for Martha Is Dead.
 
 #### CR-Space (Martial Heroes)
 
@@ -47,6 +49,10 @@
 #### Martian Gothic: Unification
 
 - [mgu-speech-exporter](https://github.com/kapdap/mgu-speech-exporter) - Exports speech audio and text files from Martian Gothic: Unification (PC), based on file format notes from the Xentax forum.
+
+#### Marvel Heroes
+
+- [MHDataParser](https://github.com/Crypto137/MHDataParser) - C# parser for the client data files of Marvel Heroes (tested mainly on 1.52.0.1700, other 2016-2017 versions should work) that writes them out as human-readable TSV/JSON; includes ImHex `.hexpat` patterns for every file type.
 
 #### Supersonic Software (Mashed)
 
@@ -122,6 +128,7 @@
 - [OpenTS2](https://github.com/LazyDuchess/OpenTS2) - Open-source re-implementation of The Sims 2 in Unity, reading the original game's proprietary data files.
 - [sims2_mac_decomp (decomp)](https://github.com/ChrisNonyminus/sims2_mac_decomp) - Work-in-progress matching decompilation of the Mac port of The Sims 2.
 - [DBPF.js](https://github.com/anonhostpi/DBPF.js) - TypeScript/JavaScript library for reading DBPF (Database Packed File) archives, the container format shared across Maxis titles including The Sims and SimCity. Supports DBPF v1.0-v2.x with v3 support in progress; currently on hold but documented for others to continue.
+- [dbpf](https://github.com/chieltbest/dbpf) - Rust library and tools for Maxis DBPF packages, best supported for The Sims 2: Batl finds oversized or non-optimal textures, Yact is a package conflict tool and Yape a package editor with editors for GZPS, BINX, SKIN, TXTR, STR, OBJD, GMDC, SDSC and more (experimental).
 - [clod](https://github.com/zenzoa/clod) - Command-line multi-tool for The Sims 2 that extracts original outfit and hair templates (from Skins.package and globalcatbin.bundle.package) and original object packages as .package files for making default replacements.
 - [sims-package2glb](https://github.com/infinition/sims-package2glb) - Windows desktop/CLI tool that reads The Sims 2, 3 and 4 `.package` mods and exports their meshes, UVs, normals and textures as glTF `.glb` (with recolour selection and a built-in 3D preview); can also dump the raw resources and textures as `.dds`/`.png`.
 - [S2GBADecomp](https://github.com/tssoret/S2GBADecomp) - Work-in-progress disassembly and decompilation of The Sims 2 (Game Boy Advance).
@@ -197,11 +204,13 @@
 ##### Metroid Dread
 
 - [MercuryEngine.Data](https://github.com/ArcanoxDragon/MercuryEngine.Data) - .NET library for parsing and working with data formats used in MercurySteam's game engine (Metroid Dread, Metroid: Samus Returns).
-- [MD.PKG.Tool](https://github.com/Ekey/MD.PKG.Tool) (archived) - Tool for extracting PKG archives from Metroid Dread.
+- [MD.PKG.Tool](https://github.com/Ekey/MD.PKG.Tool) - Tool for extracting PKG archives from Metroid Dread.
 - [mercury-engine-data-structures](https://github.com/randovania/mercury-engine-data-structures) - Construct-based type definitions for MercurySteam's Mercury Engine file formats.
 - [open-dread-rando](https://github.com/randovania/open-dread-rando) - Randomizer patcher for Metroid Dread, directly modifying the game's original assets for Randovania.
 - [open-samus-returns-rando](https://github.com/randovania/open-samus-returns-rando) - Randomizer patcher for Metroid: Samus Returns, directly modifying the game's original assets for Randovania.
 - [dread-editor](https://github.com/randovania/dread-editor) - Visualizer for Metroid Dread's BRFLD level/actor-layout files.
+- [dreaditor](https://github.com/steven11sjf/dreaditor) - PyQt5 viewer that loads an extracted Metroid Dread RomFS and shows each scenario's BRFLD map, actors and their actordef/component data, collision cameras and more; rewrite of dread-editor.
+- [MercuryKit](https://github.com/Falkrian/MercuryKit) (taken down) - Python toolkit for extracting, decompressing, and repacking game archives and assets used by MercurySteam titles.
 
 ##### Scrapland
 
@@ -221,6 +230,10 @@
 ##### Gorky 17
 
 - [Gorky 17 *.dat and *.kdt extractor tool](https://www.moddb.com/games/gorky-17/downloads/gorky-17-dat-and-kdt-extractor-tool) - Extractor tool for *.dat and*/.kdtr files. You can now extract the contents of these data containers. I'm started to working on the gui version of the program that will supports more filetypes and will include a scripter, updated extractor - builder, you will be able to pl...
+
+#### Mewgenics
+
+- [mewgenics_analysis](https://github.com/p0lymeric/mewgenics_analysis) - Scripts and ImHex patterns for Mewgenics game data and saves: a Python save parser matching the patterns, dumps and reverse engineering of the pedigree hash and inbreeding calculations, plus a hook DLL for in-game data exploration.
 
 #### Microids
 
@@ -244,6 +257,7 @@
 - [OpenXcom](https://github.com/OpenXcom/OpenXcom) - Open-source engine recreation of the original X-COM (UFO: Enemy Unknown / Terror from the Deep), reading the original game's proprietary data files (GEODATA, UFOGRAPH, map blocks, and more).
 - [openxcom-save-editor](https://github.com/aaronjacobs-chelt/openxcom-save-editor) - Python save game editor for OpenXCom Extended aimed at the X-Com Files mod; edits funds, research progress, soldier stats, base facilities, production queues and inventory.
 - [xcom2edi](https://github.com/bovine/xcom2edi) - MS-DOS saved-game editor (C++) for X-COM: Terror from the Deep; edits soldiers (names, armour), tactical battle state and other saved game data, and can carry soldiers over from the first X-COM.
+- [ufoedit](https://github.com/bovine/ufoedit) - MS-DOS saved-game editor (C++) for the original X-COM: UFO Defense (UFO: Enemy Unknown, 1994).
 - [xcom-editor](https://github.com/redtoad/xcom-editor) - Go library loading the custom image formats (eg. `.PCK` sprite sets) of UFO: Enemy Unknown, with an example exporting animated GIFs.
 
 ##### XCOM Apocalypse
@@ -325,6 +339,8 @@
 - [HaloKSY](https://github.com/Sigmmma/HaloKSY) - Kaitai Struct definitions for Halo tag file formats.
 - [halo-guerilla-sounds](https://github.com/xyx0826/halo-guerilla-sounds) - Analysis notes and prototype tools for decoding sound and music tags from the Guerilla authoring tool (Halo: Combat Evolved and Halo 2 mod tools), which differ in structure from shipping-game tags.
   - ImHex patterns for HCE and Halo 2 sound tags, plus a Zig decoder for HCE sound tags and a Python tool with a native ADPCM decoder for Halo 2 sound tags.
+- [megalo](https://github.com/Blam-Network/megalo_docs_old) (taken down) - TypeScript library for parsing, compiling, and decompiling Halo: Reach Megalo scripts (gametypes and custom map variants), built on blf above for BLF chunk I/O and game variant layouts.
+- [ida-halo-scripts](https://github.com/camden-smallwood/ida-halo-scripts) (taken down; [Wayback copy](https://web.archive.org/web/20260517230403/https://github.com/camden-smallwood/ida-halo-scripts)) - IDA Pro scripts useful for reverse engineering Halo games.
 
 ###### Asset Extraction & Viewing Tools
 
@@ -333,14 +349,18 @@
 - [IndexV2](https://github.com/Wildenhaus/IndexV2) - Tool for Halo: Combat Evolved Anniversary and Halo 2 Anniversary that extracts textures, models, and more.
 - [h5_dumper](https://github.com/Surasia/h5_dumper) - Simple tag dumper for Halo 5 and Halo 5 Forge written in Rust. Recursively goes through each .module file in directory and writes tags to specified path.
 - [FiveTool](https://github.com/ElDewrito/FiveTool) - Unofficial Halo 5 modding toolkit; its ModuleExtractor unpacks the `.module` files used by the Windows Store version of the game (the README notes there is no way to rebuild modules after editing).
-- [libpyinfinite](https://github.com/Surasia/libpyinfinite) (archived) - Typed Python library for parsing Halo Infinite binary files, with module and tag readers (Oodle decompression through the game's oo2core DLL) usable separately or together.
+- [libpyinfinite](https://github.com/Surasia/libpyinfinite) - Typed Python library for parsing Halo Infinite binary files, with module and tag readers (Oodle decompression through the game's oo2core DLL) usable separately or together.
 - [infinite-rs](https://github.com/TheHaloArchive/infinite-rs) - Rust deserialization library for Halo Infinite, loading the game's .module archives and reading tags from them, with a derive macro for defining tag structures.
 - [libInfinite](https://github.com/Coreforge/libInfinite) - C++ library for working with Halo Infinite files, based on MontagueM's HIMU, with module and tag readers, bitmap batch extraction and material JSON export; tag headers can be generated from IRTV/HIRT XML definitions.
   - [infiniteExplorer](https://github.com/Coreforge/infiniteExplorer) - GUI frontend for libInfinite with bitmap, BSP and 3D model viewers, texture export, and optional mounting of module contents through FUSE3 or WinFsp.
   - [blender-halo-infinite](https://github.com/Coreforge/blender-halo-infinite) - Blender add-on based on HIME that imports Halo Infinite `.render_model` files with their chunk files and textures.
 - [infinitebnk](https://github.com/xyx0826/infinitebnk) - Extracts Wwise SoundBanks from Halo Infinite modules, built on [libInfinite](https://github.com/Coreforge/libInfinite) and optionally mapping tag IDs to paths using a tagnames.txt list.
 - [inf_vectorart](https://github.com/TheHaloArchive/inf_vectorart) - Rust command-line tool that extracts vector art tags from a Halo Infinite deploy folder and writes them as SVG, built on infinite-rs above.
-- [Olympus](https://github.com/Surasia/Olympus) (archived) - Blender add-on for importing Halo Infinite render models, material styles (coatings) and bitmaps from the game's modules; a fork of Coreforge's Blender Halo Infinite importer.
+- [Olympus](https://github.com/Surasia/Olympus) - Blender add-on for importing Halo Infinite render models, material styles (coatings) and bitmaps from the game's modules; a fork of Coreforge's Blender Halo Infinite importer.
+- [Halo-5-Data-Importer](https://github.com/Brooen/Halo-5-Data-Importer) - Blender tool that reads extracted Halo 5 `.material` and `.structure_lights` tags and imports them as materials and lights.
+- [Halo-4-Material-Importer](https://github.com/Brooen/Halo-4-Material-Importer) - Blender add-on that imports Halo 4 `.material` tags and exports the bitmaps from the extracted H4EK tags; only works with models imported through Reclaimer RMF.
+- [Halo-4-Light-Importer](https://github.com/Brooen/Halo-4-Light-Importer) - Blender tool that reads Halo 4 `.scenario_structure_lighting_info` tags and imports their lights.
+  - Also: [Halo-Reach-Light-Importer](https://github.com/Brooen/Halo-Reach-Light-Importer), the same for Halo: Reach.
 - [XTraction - Halo 3/ODST texture extractor](https://www.moddb.com/games/halo-3/downloads/xtraction-halo-3-odst-texture-extractor-tool) - Versatile texture extractor for Halo 3 and ODST. Extracts textures from MAP files as TIFF images, enabling editing and replacement of Halo 3 era textures. Originally created for WMClan members.
 - [Stream Ripping Tools - Halo 3/4/ODST/CEA/HR Game Asset Extractors Converters Kit](https://www.moddb.com/games/halo-2/downloads/stream-ripping-tools-game-asset-extractors-converters-kit) - Large collection of tools for extracting, modding, and converting game assets from up to 2100 games. Includes Halo 3/2/4/ODST/Reach tools. Contains help instructions, documentation, and links to sources.
 - [Halo2 Gravemind Tool Extractor v1.6B](https://www.moddb.com/games/halo-2/downloads/halo2-gravemind-tool-extractor) - Extractor tool for Halo 2 assets including models, sounds, textures, and maps (v1.6B).
@@ -391,6 +411,7 @@
 - [Halo 3 Map Variant Editor](https://github.com/twist84/map_variant_yaml_test) - Browser-based editor for Halo 3 Forge map variants that opens `.map`, `.mvar`, `.bin` or `.blf` files as YAML via a Rust/WebAssembly codec, resolves object and quota indices to tag names, and exports a new map-variant binary.
 - [Alteration](https://github.com/Xenomega/Alteration) - Halo 3 modding tool (created in 2008) used by the modding community to research the game's file formats and modify or extract its assets, with map package support. Also includes HaloDevelopmentExtender, a library for talking to Xbox 360 development units over the debug socket (TCP 730).
 - [ScaleformTools](https://github.com/Sopitive/ScaleformTools) - Desktop editor for Halo MCC Scaleform UI assets: inspects and edits GFX/SWF layouts, decompiles and recompiles AS3 (AVM2) scripts, and edits UFG `.perm.bin`/`.temp.bin` texture packs with PNG/DDS import and export.
+- [AnvilDedicatedServer](https://github.com/yokimklein/AnvilDedicatedServer) (taken down; [mirror](https://github.com/Drakdodare/AnvilDedicatedServer)) - Modification for Halo Online (build 11.1.604673 cert_ms29) restoring missing dedicated-server hosting features, part of the Anvil Station project reviving the original Halo Online game.
 
 ##### Destiny
 
@@ -405,11 +426,11 @@
 - [destinydocs](https://github.com/cohaereo/destinydocs) - Documentation for Destiny 1/2 internals.
 - [DestinyDocs](https://github.com/MontagueM/DestinyDocs) - Documentation on Destiny game files, particularly for recent versions of Destiny 2. Includes Charm wiki, engine overview, and tag format explanations.
 - [D2StaticDocs](https://github.com/nblockbuster/D2StaticDocs) - Documentation on the Destiny 2 Beyond Light static model format. Covers main model files, subfiles, material tables, and loadzone structures.
-- [destinypkgtool](https://github.com/v4nguard/destinypkgtool) (archived) - Rust library and tools for working with Destiny 1 pkg files (unpacker, verification).
+- [destinypkgtool](https://github.com/v4nguard/destinypkgtool) - Rust library and tools for working with Destiny 1 pkg files (unpacker, verification).
 - [DestinyUnpackerCPP](https://github.com/nblockbuster/DestinyUnpackerCPP) - C++ unpacker for Destiny 1 (PS4/PS3/X360) and Destiny 2 PC packages. Supports WEM conversion, TXTP generation, hex ID naming, and music-only extraction. See also [MontagueM/DestinyUnpackerCPP](https://github.com/MontagueM/DestinyUnpackerCPP) for the original version.
 - [DestinyPKGTool](https://github.com/cra0kalo/DestinyPKGTool) - Package extractor for Destiny (Xbox 360/PS3) packages.
-- [destiny-unpacker-rs](https://github.com/nblockbuster/destiny-unpacker-rs) - Rust implementation of Destiny unpacker (archived).
-- [D2StaticExtractor](https://github.com/nblockbuster/D2StaticExtractor) - Static model extraction tool that converts Destiny 2 static models into FBX files. Supports Beyond Light and later versions. Note: Superseded by Charm, but still useful for specific use cases (archived).
+- [destiny-unpacker-rs](https://github.com/nblockbuster/destiny-unpacker-rs) - Rust implementation of Destiny unpacker.
+- [D2StaticExtractor](https://github.com/nblockbuster/D2StaticExtractor) - Static model extraction tool that converts Destiny 2 static models into FBX files. Supports Beyond Light and later versions. Note: Superseded by Charm, but still useful for specific use cases.
 - [D2TextureRipper](https://github.com/nblockbuster/D2TextureRipper) - Batch texture and image ripper for Destiny 2. Supports versions 1.0.0.1 through 4.0.0.1 (The Witch Queen). Extracts textures from package files with batch processing support.
 - [MontevenDynamicExtractor](https://github.com/nblockbuster/MontevenDynamicExtractor) - Fork of MDE for extracting Destiny 2 dynamic models to FBX. Supports textures, skeletons, weighted models, and batch extraction. See also [MontagueM/MontevenDynamicExtractor](https://github.com/MontagueM/MontevenDynamicExtractor) for the original version.
 - [Destiny-API-Ripper-Extension](https://github.com/nblockbuster/Destiny-API-Ripper-Extension) - Extension and GUI for Destiny Collada Generator and Monteven Dynamic Extractor. Provides automated workflow for extracting Destiny 2 assets via API.
@@ -417,11 +438,12 @@
 - [DestinyOSTListGen](https://github.com/nblockbuster/DestinyOSTListGen) - Tool to generate a list (OSTs.db) of all GinsorIDs of music from Destiny. Uses WwiseParser to parse soundbanks. Supports comparison with previous lists and SFX filtering.
 - [DestinyWwiseParserScript](https://github.com/nblockbuster/DestinyWwiseParserScript) - Python script to create and parse JSON files created by WwiseParser, specialized for Destiny and Destiny 2. Supports automatic WAV export and version switching (D1/pre-BL).
 - [bungie-lua-decompiler](https://github.com/nblockbuster/bungie-lua-decompiler) - Tool to decompile Bungie's Lua scripts found in the Destiny 1 Alpha with format 14.
+- [ddkf](https://github.com/v4nguard/ddkf) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fv4nguard%2Fddkf)) - Destiny Decryption Key Finder.
 
 ##### Marathon (1994)
 
 - [alephone](https://github.com/Aleph-One-Marathon/alephone) - Open source continuation of Bungie's Marathon, Marathon 2: Durandal, and Marathon Infinity game engines; loads and plays the original commercial scenario/map, Shapes, and Sounds data files.
-- [m2-infinity-source-code](https://github.com/Aleph-One-Marathon/m2-infinity-source-code) (archived) - Original Bungie-released source code for Marathon 2: Durandal and Marathon Infinity, the authoritative reference for the original engine's native map/shapes/sounds format handling.
+- [m2-infinity-source-code](https://github.com/Aleph-One-Marathon/m2-infinity-source-code) - Original Bungie-released source code for Marathon 2: Durandal and Marathon Infinity, the authoritative reference for the original engine's native map/shapes/sounds format handling.
 
 ##### Myth
 
@@ -451,6 +473,7 @@
 - [driversf-forza](https://github.com/xob0t/driversf-forza) - Python pipeline that converts cars from Forza Horizon and Forza Motorsport 4 disc images into Driver: San Francisco (PC) cars.
 - [FH1-Map-Manager](https://github.com/CuteTenshii/FH1-Map-Manager) - Qt 6/C++20 viewer for the world of Forza Horizon (Xbox 360) read from an extracted disc: overlays gameplay objects, routes, collision, nav nodes and AI routes parsed from the game's XML, `.nav` and `.owt` files on its satellite map.
 - [carbin-garage](https://github.com/ItsNotPaths/carbin-garage) - Alpha cross-game car-archive editor for Xbox 360 era Forza titles (Forza Motorsport 4, Forza Horizon): imports cars, swaps parts between donors, retextures and deploys as a Forza Horizon DLC package.
+- [forzatech-localization-toolkit](https://github.com/7akeem0/forzatech-localization-toolkit) (taken down) - Reverse engineering documentation and tools for ForzaTech engine's text/localization system (string tables, font formats, UI archives), covering Forza Horizon 4/5/6 and Forza Motorsport.
 
 ##### Age of Empires
 
@@ -475,7 +498,7 @@
 
 ##### 3D Movie Maker
 
-- [Microsoft-3D-Movie-Maker](https://github.com/microsoft/Microsoft-3D-Movie-Maker) (archived) - Official Microsoft-released original 1995 source code for 3D Movie Maker, the upstream basis for the preservation/reverse-engineering projects below.
+- [Microsoft-3D-Movie-Maker](https://github.com/microsoft/Microsoft-3D-Movie-Maker) - Official Microsoft-released original 1995 source code for 3D Movie Maker, the upstream basis for the preservation/reverse-engineering projects below.
 - [3DMMForever](https://github.com/foone/3DMMForever) - Preservation and modernization project for Microsoft 3D Movie Maker, reading and importing the original program's archive, model, and asset formats.
 - [3dmm-source-notes](https://github.com/benstone/3dmm-source-notes) - Research notes on Microsoft 3D Movie Maker's leaked source code, documenting its internal data structures and file formats.
 - [3dmmInternals](https://github.com/foone/3dmmInternals) - Reverse engineering notes and tools for Microsoft 3D Movie Maker's internal formats.
@@ -503,7 +526,7 @@
 - [engine-51](https://github.com/bigianb/engine-51) - Experimental tools for Area 51 (2005) engine.
 - [dfs-tool](https://github.com/ProjectDreamland/dfs-tool) - CLI utility for working with Area 51's DFS (Data File System) archive format, based on Inevitable Entertainment's original C++ implementation.
 - [json-playsurface-processer](https://github.com/Source2Spy/json-playsurface-processer) - Blender script that rebuilds Area 51 playsurface maps by placing glTF models at the transforms from a playsurface `.json` exported by engine-51's DFS Viewer.
-- [Inevitable-MATX-Toolkit](https://github.com/Source2Spy/Inevitable-MATX-Toolkit) (archived) - Blender add-on for importing and exporting `.matx` mesh files (File > Import/Export > MATX), including skinned/armature data and a rigid-body visualizer, made for the GeomCompiler and Art2Code tools from the Area 51 source release.
+- [Inevitable-MATX-Toolkit](https://github.com/Source2Spy/Inevitable-MATX-Toolkit) - Blender add-on for importing and exporting `.matx` mesh files (File > Import/Export > MATX), including skinned/armature data and a rigid-body visualizer, made for the GeomCompiler and Art2Code tools from the Area 51 source release.
 - [audiopkgextractor](https://github.com/ProjectDreamland/audiopkgextractor) - QuickBMS-based extractor for Area 51's audiopkg audio package files.
 - [xbmp-converter](https://github.com/ProjectDreamland/xbmp-converter) - Converts Area 51's XBMP texture files to and from standard image formats.
 - [000extractor](https://github.com/ProjectDreamland/000extractor) - QuickBMS script for extracting Area 51's 000 archive files.
@@ -524,6 +547,7 @@
 ##### Hydro Thunder
 
 - [HydroThunderTool](https://github.com/pakahenepy/HydroThunderTool) - Single-file stdlib Python tool for Hydro Thunder (PC, Midway/Eurocom 2000): unpacks `Hydro.fsd` (EDL1 Huffman+LZ codec), recovers 536 of 542 original filenames from `HYDRO.EXE` and converts the EGF UI, world and track-surface textures (3dfx Glide formats) to PNG.
+- [HydroThunder-TimeTool](https://github.com/AkBKukU/HydroThunder-TimeTool) - Exports and imports the high-score times of Hydro Thunder Arcade as CSV by reading the raw data stored at the end of a full hard-drive image (not CHD).
 
 ##### Mortal Kombat
 
@@ -573,9 +597,24 @@
 - [wizardofwor](https://github.com/dabadab/wizardofwor) - Reverse-engineered disassembly of the Commodore 64 version of Wizard of Wor (1983), reconstructed into re-assemblable 6502 source code.
 
 
+#### Miitopia
+
+- [Miitopia-Save-Editor](https://github.com/Brionjv/Miitopia-Save-Editor) - Save editor for Miitopia (3DS) that edits `common.sav`, `hero.sav` and `quest.sav`: money and items, Mii stats, classes, relationships and encyclopedia unlocks.
+  - Also: [Miitopia-Save-Editor-Switch-Version](https://github.com/Brionjv/Miitopia-Save-Editor-Switch-Version) for the Switch port.
+
+#### Millennium Kitchen
+
+##### Attack of the Friday Monsters! A Tokyo Tale
+
+- [AttackFridayMonsters](https://github.com/pleonex/AttackFridayMonsters) (taken down; [mirror](https://github.com/graficaindipendente/AttackFridayMonsters), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fpleonex%2FAttackFridayMonsters)) - Tools and format documentation for translating the 3DS game Attack of the Friday Monsters! A Tokyo Tale. *(Archived on GitHub; development continues at the author's self-hosted [Forgejo instance](https://code.pleonex.dev/pleonex/AttackFridayMonsters).)*
+
 #### Milon's Secret Castle
 
 - [milondasm](https://github.com/spannerisms/milondasm) - Complete disassembly of Milon's Secret Castle (NES) that assembles to the original version, with music data parsed from the ROM into LilyPond (.ly) files; graphics binaries must be supplied by the user.
+
+#### Mina the Hollower
+
+- [MTH_YCPackUnpacker](https://github.com/MrIkso/MTH_YCPackUnpacker) - Extracts and injects files in the custom `.pak.yc` and `.stb.yc` packages of Mina the Hollower, with ImHex templates for `.anb.yc`, `.pak.yc`, `.stb.yc` and `.sndbnk.yc`.
 
 #### Mindscape
 
@@ -592,7 +631,7 @@
 
 #### Virtys (Mist Legacy)
 
-- [ML.DAT.Parsed](https://github.com/Ekey/ML.DAT.Parsed) (archived) - Parsed database tables extracted from Mist Legacy.
+- [ML.DAT.Parsed](https://github.com/Ekey/ML.DAT.Parsed) - Parsed database tables extracted from Mist Legacy.
 
 #### Mithis Entertainment
 
@@ -646,7 +685,7 @@
 - [nbtpp](https://github.com/JaanDev/nbtpp) - Modern C++ library for reading and writing Minecraft's NBT (Named Binary Tag) file format.
 - [mc-anvil](https://github.com/hpratt/mc-anvil) - TypeScript library for reading Minecraft's Anvil region-file format and NBT data in the browser.
 - [libanvil](https://github.com/majestic53/libanvil) - C++ library for reading and writing Minecraft's Anvil region-file format. (Archived.)
-- [rpw (Resource Pack Workbench)](https://github.com/mcRPW/rpw) (archived) - Standalone application for editing and managing Minecraft resource packs.
+- [rpw (Resource Pack Workbench)](https://github.com/mcRPW/rpw) - Standalone application for editing and managing Minecraft resource packs.
 - [MCEdit-Unified](https://github.com/Podshot/MCEdit-Unified) - Combined MCEdit and Pymclevel world editor for Minecraft Java Edition; reads and edits chunk/region world save data for large-scale terrain and structure editing.
 - [Amulet Editor](https://github.com/Amulet-Team/Amulet-Map-Editor) - Actively maintained Minecraft world editor/converter supporting all versions since Java 1.12 and Bedrock 1.7, the spiritual successor to MCEdit. Reads and writes world/chunk save data through its own library stack: [Amulet-Core](https://github.com/Amulet-Team/Amulet-Core) (Java/Bedrock save format I/O), [PyMCTranslate](https://github.com/Amulet-Team/PyMCTranslate) (cross-version block/entity/biome translation), [Amulet-NBT](https://github.com/Amulet-Team/Amulet-NBT) (binary/stringified NBT library), and [Minecraft-Model-Reader](https://github.com/Amulet-Team/Minecraft-Model-Reader) (block model/resource pack reader).
   - In-development rewrite: [Amulet-Editor](https://github.com/Amulet-Team/Amulet-Editor) reimplements the same editor on a new modular library stack — [Amulet-Level](https://github.com/Amulet-Team/Amulet-Level) (world/structure API), [Amulet-Anvil](https://github.com/Amulet-Team/Amulet-Anvil) (Java Anvil region format), [Amulet-LevelDB](https://github.com/Amulet-Team/Amulet-LevelDB) (Mojang's modified LevelDB for Bedrock worlds), [Amulet-Game](https://github.com/Amulet-Team/Amulet-Game) (per-version data translation), and [Amulet-Resource-Pack](https://github.com/Amulet-Team/Amulet-Resource-Pack) (resource pack parsing) — and documents a new cross-version [Construction schematic format](https://github.com/Amulet-Team/construction-specification) for exchanging world sections between editors.
@@ -666,7 +705,7 @@
 
 ##### Minecraft Legends
 
-- [LegendsToolbox](https://github.com/LukeFZ/LegendsToolbox) (archived) - Work-in-progress tool for parsing Minecraft: Legends save files and its custom serialization format, including Xbox/Store save files, `level.dat` + LevelDB world storage, and serialized "badger" ECS world-database components, with (de)serialization code generation for C# component representations.
+- [LegendsToolbox](https://github.com/LukeFZ/LegendsToolbox) - Work-in-progress tool for parsing Minecraft: Legends save files and its custom serialization format, including Xbox/Store save files, `level.dat` + LevelDB world storage, and serialized "badger" ECS world-database components, with (de)serialization code generation for C# component representations.
 
 #### Monolith Productions
 
@@ -750,7 +789,7 @@
 - [Xenoblade-Switch-Model-Importer-Noesis](https://github.com/Turk645/Xenoblade-Switch-Model-Importer-Noesis) - Noesis plugin for importing 3D models from all 3 Xenoblade Chronicles Switch titles (Definitive Edition, X, 3), with mesh/material/texture export, morph support, and LOD toggles.
 - [XenoLib](https://github.com/PredatorCZ/XenoLib) - Independent serialization library and CLI toolset for Xenoblade Engine formats.
   - Formats: MXMD models (camdo/wimdo), DRSM/MXMD streams (casmt/wismt), MTXT/LBIM textures (witex/catex), XBC1 compression, SAR archives, BDAT data, MTHS shaders, BC (SKEL/ANIM/ASM), ARH/ARD archives, MSMD streamed maps (casm/wism).
-- [XenoMax](https://github.com/PredatorCZ/XenoMax) (archived) - 3ds Max plugin built on XenoLib for importing Xenoblade Engine models, built on the same format support.
+- [XenoMax](https://github.com/PredatorCZ/XenoMax) - 3ds Max plugin built on XenoLib for importing Xenoblade Engine models, built on the same format support.
 - [xc3_lib](https://github.com/ScanMountGoat/xc3_lib) - Rust libraries and tools for Xenoblade Engine rendering file formats across Xenoblade Chronicles X, 1 (Definitive Edition), 2, 3, and X Definitive Edition (Switch/PC/Wii U). Covers MXMD models (wimdo/pcmdo/camdo), MSRD/MSMD streaming data (wismt/pcsmt/casmt), BC skeletal animations, and more; complements XenoLib above with broader multi-title/platform coverage. See also [xc3_model_py](https://github.com/ScanMountGoat/xc3_model_py) for Python bindings.
 - [xenoblade_blender](https://github.com/ScanMountGoat/xenoblade_blender) - Blender addon built on xc3_lib for importing Xenoblade Engine models, maps, and animations.
 - [recordkeeper](https://github.com/roccodev/recordkeeper) - Save file editor for Xenoblade Chronicles 3 and Future Redeemed.

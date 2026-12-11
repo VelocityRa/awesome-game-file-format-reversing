@@ -32,14 +32,14 @@
   - See also the author's [SoulTools-1](https://github.com/smb123w64gb/SoulTools-1) (Soulcalibur Dreamcast model, motion, and OLK/PKG package tools with Blender importers), [SoulTools-3](https://github.com/smb123w64gb/SoulTools-3) (Soulcalibur III: PKG/NPAC packages, animation and hit-data dumpers), and [SoulTools-4](https://github.com/smb123w64gb/SoulTools-4) (Soulcalibur IV: SPD extract/inject, PKG, and PSP NTPP/NMD patterns).
 - [Tekken5_Tools](https://github.com/smb123w64gb/Tekken5_Tools) - Tekken 5 modding tools for PS2, System 2x6 arcade, PSP, and PS3: file-table extractors, NUDP model converter, PSP decryption and injection, and ImHex patterns.
   - See also [TekkenTT_tools](https://github.com/smb123w64gb/TekkenTT_tools) (Tekken Tag Tournament: PKG extract/make, NLZ1 decompression, executable patterns) and [Tekken4_Tools](https://github.com/smb123w64gb/Tekken4_Tools) (Tekken 4 file-table extractor).
-- [Tek3Ex](https://github.com/xan1242/Tek3Ex) (archived) - Unpacks and repacks Tekken 3's `TEKKEN3.BNS` BinStream file by reading the LBA table from the game executable (autodetected, with a manual mode); repacking requires the same number of files.
+- [Tek3Ex](https://github.com/xan1242/Tek3Ex) - Unpacks and repacks Tekken 3's `TEKKEN3.BNS` BinStream file by reading the LBA table from the game executable (autodetected, with a manual mode); repacking requires the same number of files.
 - [BinarySerializer.Klonoa](https://github.com/BinarySerializer/BinarySerializer.Klonoa) - Serializer for Klonoa games.
 - [TalesOfFantasy (Noesis)](https://himeworks.com/noesis-plugins/) - Noesis plugins for Tales series.
 - [ARC](https://github.com/Bigchillghost/ARC) - Animation Recipe Cracker for Bandai Namco games.
 - [MBTL.BIN.Tool](https://github.com/Ekey/MBTL.BIN.Tool) - Tool for extracting BIN archives from MELTY BLOOD: TYPE LUMINA.
 - [RRUnpacker](https://github.com/Nenkai/RRUnpacker) - Unpacker for Ridge Racer PSP/6/7/PS Vita and Go Vacation .DAT files. Supports extraction of all files including custom compressed ones.
 - [BBFSUnpacker](https://github.com/Nenkai/BBFSUnpacker) - Extraction tool for Ridge Racer Drifttopia files.
-- [R4Extract](https://github.com/xan1242/R4Extract) (archived) - Extracts Ridge Racer Type 4's `R4.BIN` into separate files per sector (packing not implemented).
+- [R4Extract](https://github.com/xan1242/R4Extract) - Extracts Ridge Racer Type 4's `R4.BIN` into separate files per sector (packing not implemented).
 - [ggst_collision_editor_rs](https://github.com/WistfulHopes/ggst_collision_editor_rs) - Collision editor for Guilty Gear Strive.
   - See also [GGSTCollisionEditor](https://github.com/WistfulHopes/GGSTCollisionEditor), the author's earlier WinUI 3/C# hitbox editor for Guilty Gear -Strive- PAC files (edits, adds and removes boxes on existing sprites; archived).
 - [noclip.website (Klonoa)](https://github.com/magcius/noclip.website/tree/main/src/rres) - In-browser Klonoa viewer.
@@ -111,6 +111,7 @@
 - [LibXenoverse](https://github.com/DarioSamo/LibXenoverse) - Library and tools for Dragon Ball Xenoverse's file formats (models, animations, archives); supports both little-endian (PC) and big-endian (Xbox 360) files.
   - See also [Olganix's LibXenoverse2](https://github.com/Olganix/LibXenoverse2), an independently maintained variant focused specifically on Dragon Ball Xenoverse 2.
 - [DragonByteZ](https://github.com/spicybung/DragonByteZ) - Reverse-engineering and analysis tool with GUI and CLI for the Game Boy Advance Webfoot Dragon Ball Z games: The Legacy of Goku (Europe), The Legacy of Goku II (Europe, USA), and Buu's Fury (USA). CLI commands inspect the ROM header, analyze the game, export graphics and the soundtrack, and decompress data at a given offset; no ROM data is included.
+- [binunpack](https://github.com/shibbo/binunpack) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fshibbo%2Fbinunpack)) - Program for unpacking the BIN archives in DragonBall: Revenge of King Piccolo, written in Python 3.
 
 ##### Tales Of
 
@@ -120,7 +121,7 @@
 - [gracesf_model_tool](https://github.com/eArmada8/gracesf_model_tool) - Tool to extract mesh/model data from Tales of Graces f (PS3); converts to .glb/.fmt formats.
 - [XV2-Tools](https://github.com/LazyBone152/XV2-Tools) - Set of tools for modifying Dragon Ball Xenoverse 2 files. See also [EEPKOrganiser](https://github.com/LazyBone152/EEPKOrganiser) (editor for the game's EEPK effect files) and [XenoKit](https://github.com/LazyBone152/XenoKit) (3D editor for skills and characters).
 - [klo-gba.js](https://github.com/macabeus/klo-gba.js) - Reverse engineering tool for Klonoa Empire of Dreams (Game Boy Advance), covering the game's file formats.
-- [kl-eod-decomp](https://github.com/Dream-Atelier/kl-eod-decomp) - Decompilation project for Klonoa: Empire of Dreams (Game Boy Advance), complementing klo-gba.js above.
+- [kl-eod-decomp](https://github.com/macabeus/kl-eod-decomp) - Decompilation project for Klonoa: Empire of Dreams (Game Boy Advance), complementing klo-gba.js above.
 - [kleod](https://github.com/testyourmine/kleod) - Independent decompilation project for Klonoa: Empire of Dreams (Game Boy Advance), a parallel effort to kl-eod-decomp above.
 - [KlonoaBytePairEncoder](https://github.com/RayCarrot/KlonoaBytePairEncoder) - Console app for compressing/decompressing the byte-pair encoding used in Klonoa handheld games.
 - [KlonoaHeroesPatcher](https://github.com/RayCarrot/KlonoaHeroesPatcher) - Tool for replacing text and graphics in Klonoa Heroes: Densetsu no Star Medal (Game Boy Advance).
@@ -137,6 +138,7 @@
   - Formats: PS2 `FILE.FPB` archive with a pointer table embedded in `SLPS_251.72`, PSP `FILE.FPB` inside `EBOOT.BIN`, the `SCED` script format, and the `SLPS_251.72`-embedded `TM2` font format.
   - Same author also publishes similar translation/RE projects for other Tales Of titles, including [Tales-of-Destiny-DC](https://github.com/lifebottle/Tales-of-Destiny-DC), [Tales-of-Innocence-R](https://github.com/lifebottle/Tales-of-Innocence-R), and [Tales-of-Phantasia-X](https://github.com/lifebottle/Tales-of-Phantasia-X). See also [Star-Ocean-2](https://github.com/lifebottle/Star-Ocean-2) above for the same author's work on a Bandai Namco-published Square Enix/tri-Ace title.
 - [berseria_model_tool](https://github.com/eArmada8/berseria_model_tool) - Scripts to export meshes from Tales of Berseria and Zestiria `.TOMDLB_D`/`.TOMDLP_P` files as raw buffers for the 3DMigoto Blender importer (plus glTF) and import them back.
+- [rage-racer-pc](https://github.com/khasinski/rage-racer-pc) (taken down; [mirror](https://github.com/RidgeRacerForever/rage-racer-pc), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fkhasinski%2Frage-racer-pc)) - Native Windows/Linux/macOS port of Rage Racer built on rage-racer-decomp, reading a legally obtained disc image via a pinned PSY-Z compatibility layer.
 
 ##### Eternal Sonata
 
@@ -150,7 +152,7 @@
 ##### Taiko no Tatsujin
 
 - [tja-js](https://github.com/jozsefsallai/tja-js) - Parsing library for the TJA (Taikojiro) chart format for JavaScript/Node.js, used by Taiko no Tatsujin fan simulators to store song metadata and notation.
-- [PyTaiko](https://github.com/Yonokid/PyTaiko) - TJA player and Taiko simulator written in Python using the raylib library. (Archived)
+- [PyTaiko](https://github.com/Yonokid/PyTaiko) - TJA player and Taiko simulator written in Python using the raylib library.
 - [Taiko Web Plugins](https://github.com/KatieFrogs/taiko-web-plugins) - Plugin collection extending the Taiko Web fan simulator with additional features.
 - [Taiko Sound Editor](https://github.com/NotImplementedLife/TaikoSoundEditor) - GUI tool to convert and edit song audio data into Taiko no Tatsujin Nijiiro's .nus3bank format (arcade).
 - [taiko3ds1tl](https://github.com/Yonokid/taiko3ds1tl) - Scripts and GUI for translating Taiko no Tatsujin 3DS1 story scripts: extract exefs/romfs from `.cia`, unpack/rebuild the `packed`/`packedlist` archive, and dump/repack Huffman-compressed `.msb` dialogue files to JSON.
@@ -185,6 +187,10 @@
 ##### Ridge Racer Revolution
 
 - [extraction-racer-revolution](https://github.com/AcidicVoid/extraction-racer-revolution) - Reverse-engineered asset extractor for the PS1 version that exports textures and 3D models.
+
+##### Ridge Racer (Hi-Spec Demo)
+
+- [ridge-racer-hispec](https://github.com/rndtrash/ridge-racer-hispec) - Python scripts and notes on the files of the Ridge Racer Hi-Spec Demo (PS1, 60 fps), including a MAP.RIM viewer and RIDGE.EXE notes.
 
 ##### SoulCalibur II (System 246)
 
@@ -223,7 +229,7 @@
 
 #### Armature Studio (Batman: Arkham Origins Blackgate)
 
-- [BAOB.ARA.Tool](https://github.com/Ekey/BAOB.ARA.Tool) (archived) - Tool for extracting ARA archives from Batman: Arkham Origins Blackgate.
+- [BAOB.ARA.Tool](https://github.com/Ekey/BAOB.ARA.Tool) - Tool for extracting ARA archives from Batman: Arkham Origins Blackgate.
 
 #### Shin's Entertainment (Battle Blues)
 
@@ -331,6 +337,7 @@
 - [tes3util](https://github.com/rfuzzo/tes3util) - Command-line tool for Morrowind plugins: dumps/packs/serializes records to YAML/TOML/JSON, computes worldspace atlas coverage, and exports to a SQL database. Also underlies [tes3-records](https://github.com/rfuzzo/tes3-records), a searchable YAML record dump/database (~55,000 records) covering Morrowind, Tribunal, Bloodmoon, and major community content packs (Tamriel_Data, TR_Mainland, OAAB_Data).
 - [bsapack](https://github.com/xyzz/bsapack) - Windows command-line packer/unpacker for Morrowind BSA archives (list, unpack, create), with source included.
 - [tes4skyrim](https://github.com/bryantmh/tes4skyrim) - Python pipeline converting Oblivion master and plugin files (records, meshes, textures, collision, animations, sounds, dialogue, scripts) to Skyrim format; pre-alpha.
+- [skyrim-record-parser](https://github.com/Holastor/skyrim-record-parser) - Python parser for Skyrim SE/AE plugin files (`.esm`, `.esp`, `.esl`) that decodes record payloads (NPC_, ARMO, WEAP, SPEL, ALCH), localized `.STRINGS`/`.DLSTRINGS`/`.ILSTRINGS` and template inheritance into conflict-resolved JSON databases.
 
 ##### Fallout (Bethesda)
 
@@ -396,7 +403,7 @@
 - [KotOR_IO](https://github.com/LaneDibello/KotOR_IO) - .NET class library for reading, writing, and constructing file types used by Star Wars: Knights of the Old Republic, commissioned by the KotOR speedrunning community.
 - [Kotor-Randomizer](https://github.com/LaneDibello/Kotor-Randomizer) - Randomizer for Star Wars: Knights of the Old Republic that reads and rewrites the game's module, item, table, audio, and text data to shuffle placements for challenge runs. By the same author as Kotor-Patch-Manager above.
 - [kmdlswap](https://github.com/jryantomes/kmdlswap) - Scoped tool ("kmdlfun") that replaces the geometry of a single mesh node inside a vanilla KOTOR 1 model while leaving everything else byte-identical; round-trip verified against all 2832 vanilla K1 models.
-- [reone](https://github.com/seedhartha/reone) (archived) - Open-source reimplementation of the Aurora/Odyssey engine capable of running Star Wars: Knights of the Old Republic and KotOR II: The Sith Lords, reading original game data files directly. Written in C++.
+- [reone](https://github.com/seedhartha/reone) - Open-source reimplementation of the Aurora/Odyssey engine capable of running Star Wars: Knights of the Old Republic and KotOR II: The Sith Lords, reading original game data files directly. Written in C++.
 - [KOTORMax](https://github.com/OpenKotOR/KOTORMax) - 3ds Max/gmax plugin for importing and exporting BioWare's Odyssey MDL/MDX model format used by Star Wars: Knights of the Old Republic and KotOR II; originally by bead-v, extended from NWmax.
 - [mdlops](https://github.com/ndixUR/mdlops) - Cross-platform utility for compiling and decompiling Odyssey engine MDL/MDX model and walkmesh files.
 - [tga2tpc](https://github.com/ndixUR/tga2tpc) - Electron GUI that converts TGA images into the TPC texture format used by Odyssey engine games, with queued batch conversion, DXT1/5 compression, mipmap downsampling, cube maps, and animated textures.
@@ -477,7 +484,7 @@
 ##### World of Warcraft
 
 - [wow.export](https://github.com/Kruithne/wow.export) - Export toolkit for World of Warcraft models and textures.
-- [WoWExportTools](https://github.com/Marlamin/WoWExportTools) (archived) - Export World of Warcraft assets to portable formats.
+- [WoWExportTools](https://github.com/Marlamin/WoWExportTools) - Export World of Warcraft assets to portable formats.
 - [WMVx](https://github.com/Frostshake/WMVx) - Fork and rewrite of Wow Model Viewer for browsing World of Warcraft models, supporting multiple client versions including Vanilla 1.12.1, TBC 2.4.3 and WotLK 3.3.5.
 - [WoWDBDefs](https://github.com/wowdev/WoWDBDefs) - Client database definitions for World of Warcraft (DBD files for extracting game data).
 - [BananaMpq](https://github.com/sgraf812/BananaMpq) - C# library that reads World of Warcraft MPQ archives and converts ADT terrain, WMO and doodad geometry into a scene for NavMesh generation, with a dumper example and an ADT geometry viewer.
@@ -515,6 +522,11 @@
 - [DBC-Editing-Workflow](https://github.com/stoneharry/DBC-Editing-Workflow) - Documents a workflow for keeping World of Warcraft DBC client data in SQL tables, converting to and from DBC with the WoW-Spell-Editor's structure bindings and a headless exporter, and automating export and deployment with a Jenkins job.
 - [parp-tools](https://github.com/akspa0/parp-tools) - Preservation and analysis suite for World of Warcraft client data (Alpha 0.5.3 through WotLK, partial later and CASC support): 3D world viewer and a CLI to inspect, dump and convert M2, MDX, BLP, WMO, ADT and WDT files.
 - [AdtToObjParser](https://github.com/Vegoo89/AdtToObjParser) - Python parser that reads WoW Legion (7.3.5) ADT terrain files through CASC and writes OBJ geometry (vertices, faces and water) for navmesh generation.
+- [wow.tools.local](https://github.com/Marlamin/wow.tools.local) - Locally runnable version of the wow.tools website that browses an installed client's CASC files, DB2/DBC tables and file history in the browser.
+- [Warcraft.NET](https://github.com/ModernWoWTools/Warcraft.NET) - C# library that reads and writes most World of Warcraft binary formats (ADT, WDT, WDL, WMO and more) from Wrath of the Lich King through the current retail expansions.
+- [salmiak](https://github.com/ViggoL/salmiak) - C# World editor for WoW 1.12 maps: terrain sculpting and texture painting, doodads, WMOs, taxi nodes and zones.
+- [MapUpconverter](https://github.com/ModernWoWTools/MapUpconverter) - Converts WoW 3.3.5 WDT, WDL and ADT map files to the 7.3.5, 8.3.x and 9.2.x+ formats, with FileDataID conversion and a convert-on-save mode for Noggit.
+- [gillijimproject](https://github.com/mjollna-wow/gillijimproject) - C++ converter for alpha-era WoW WDT/ADT maps to the Wrath (or Cataclysm) ADT format; also usable as a base for other ADT programs.
 
 ##### StarCraft (original) & Brood War
 
@@ -525,12 +537,14 @@
 - [pcxtopng](https://github.com/mechpaul/pcxtopng) - Windows drag-and-drop converter from StarCraft: Brood War PCX images to PNG.
 - [stargus](https://github.com/Wargus/stargus) - Importer and scripts for the Stratagus-based StarCraft port that extracts graphics, sounds and data from a StarCraft installation using StormLib, with tools for GRP, iscript and `dat` files.
 - [startsconverter](https://github.com/andreas-volz/startsconverter) - Converts proprietary StarCraft graphics, videos, sounds and data files from the original CD into open formats, for the StarTS engine reimplementation.
+- [icecc](https://github.com/andreas-volz/icecc) - IceCC (Iscript Code Compiler) source, a compiler/decompiler with GUI for editing StarCraft: Brood War's image script `iscript.bin`.
+- [StarClone](https://github.com/infbonzay/StarClone) - Linux reimplementation of StarCraft and Brood War in C++ that runs on the original `StarDat.mpq`/`BrooDat.mpq` archives (GRP graphics, campaigns, maps) via its own mpqlib and grplib.
 
 ##### StarCraft II & Heroes of the Storm
 
 - [s2protocol](https://github.com/Blizzard/s2protocol) - Python library to decode StarCraft II replay protocols.
 - [heroprotocol](https://github.com/Blizzard/heroprotocol) - Python library to decode Heroes of the Storm replays.
-- [m3addon](https://github.com/SC2Mapster/m3addon) (archived) - Blender addon to import and export .m3 files used in StarCraft II and Heroes of the Storm.
+- [m3addon](https://github.com/SC2Mapster/m3addon) - Blender addon to import and export .m3 files used in StarCraft II and Heroes of the Storm.
 - [M3_Import](https://github.com/CaptainD001/M3_Import) - 3ds Max importer for StarCraft II M3 models.
 - [Starcraft Modding Tools](https://www.moddb.com/games/starcraft/downloads/starcraft-modding-tools) - Collection of tools for editing StarCraft's primary data (DAT) files.
 - [SC2Mapster Community Site](https://github.com/SC2Mapster/sc2mapster.github.io) - Guides documenting StarCraft II's plain-text Galaxy Editor data formats and other map/mod development internals.
@@ -666,7 +680,7 @@
 
 ###### Diablo III
 
-- [D3Edit](https://github.com/GoobyCorp/D3Edit) (archived) - Save editor for Diablo III.
+- [D3Edit](https://github.com/GoobyCorp/D3Edit) - Save editor for Diablo III.
 - [CPKReaderWV](https://github.com/zeroKilo/CPKReaderWV) - Reader/extractor for Diablo III's CPK archive format.
 - [Diablo3ROSPS3Editor](https://github.com/asp22/Diablo3ROSPS3Editor) - Python tool for modifying Diablo III: Reaper of Souls PS3 save data.
 - [D3ModelViewer](https://github.com/Darithos/D3ModelViewer) - Windows desktop viewer and exporter for Diablo III models, browsing every in-game appearance with texture previews.
@@ -741,7 +755,7 @@
 
 #### Gamania Digital Entertainment (Bright Shadow)
 
-- [BS.PAK.Tool](https://github.com/Ekey/BS.PAK.Tool) (archived) - Tool for extracting PAK archives from Bright Shadow.
+- [BS.PAK.Tool](https://github.com/Ekey/BS.PAK.Tool) - Tool for extracting PAK archives from Bright Shadow.
 
 #### Brno Transit
 
@@ -840,15 +854,15 @@
 
 ##### Creation
 
-- [creation_tk](https://github.com/hogsy/creation_tk) (archived) - Utility for reading, extracting, and converting files from Bullfrog's cancelled game Creation.
+- [creation_tk](https://github.com/hogsy/creation_tk) - Utility for reading, extracting, and converting files from Bullfrog's cancelled game Creation.
 
 ##### Theme Park
 
 - [OpenTPW](https://github.com/OpenTPW/OpenTPW) - Open-source re-implementation of Bullfrog's Sim Theme Park / Theme Park World (1999).
 - [ThemeParkResourceViewer](https://github.com/tigrouind/ThemeParkResourceViewer) - Resource viewer/extractor for Theme Park (1994).
 - [OpenTPW.FileFormats](https://github.com/OpenTPW/OpenTPW.FileFormats) - Documentation for the file formats used in Theme Park World / Sim Theme Park (1999), for use with OpenTPW above.
-- [WADView](https://github.com/OpenTPW/WADView) (archived) - Viewer and extractor for Theme Park World's BFWD files.
-- [RSSEQCompiler](https://github.com/OpenTPW/RSSEQCompiler) (archived) - Compiler and decompiler for the RSSEQ Ride/Sideshow SEQuence format used by Theme Park World. See also [RSSEQ-VSCode-Highlighting](https://github.com/OpenTPW/RSSEQ-VSCode-Highlighting) for editor syntax support.
+- [WADView](https://github.com/OpenTPW/WADView) - Viewer and extractor for Theme Park World's BFWD files.
+- [RSSEQCompiler](https://github.com/OpenTPW/RSSEQCompiler) - Compiler and decompiler for the RSSEQ Ride/Sideshow SEQuence format used by Theme Park World. See also [RSSEQ-VSCode-Highlighting](https://github.com/OpenTPW/RSSEQ-VSCode-Highlighting) for editor syntax support.
 
 ##### Quake III: Revolution
 
@@ -903,7 +917,7 @@
 - [RszTool](https://github.com/kagenocookie/RszTool) - Resource editor for RE Engine `.user`, `.pfb`, and `.scn` files. Supports editing RSZ data in a GUI.
 - [RE_RSZ](https://github.com/SilverEzredes/RE_RSZ) - 010 Editor template for RE Engine RSZ data.
 - [RE-Engine-VSDF-Template](https://github.com/Silvris/RE-Engine-VSDF-Template) - Template for RE Engine VSDF files.
-- [RE-Mesh-Editor](https://github.com/NSACloud/RE-Mesh-Editor) (archived) - Visual scene and mesh editor for RE Engine games.
+- [RE-Mesh-Editor](https://github.com/NSACloud/RE-Mesh-Editor) - Visual scene and mesh editor for RE Engine games.
   - See also [fmt_RE_MESH-Noesis-Plugin](https://github.com/alphazolam/fmt_RE_MESH-Noesis-Plugin) for the modern version with extensive format support.
   - [REME](https://github.com/TrueShadow01/REME-RE-Engine-Blender-Addon) - Actively maintained community continuation of the Blender addon (224 commits ahead of upstream) with compatibility fixes, newer RE Engine game formats, and expanded Street Fighter 6 material reconstruction; newer-game formats and some blend-shape paths are noted as experimental.
 - [REE-Content-Editor](https://github.com/kagenocookie/REE-Content-Editor) - Mod development editor and file patcher for RE Engine games.
@@ -972,7 +986,7 @@
 - [RE1_GC_TOOLS](https://github.com/JADERLINK/RE1_GC_TOOLS) - Extraction-only tool for DAT, EMD, EMG, and BIN container files from Resident Evil (GameCube).
 - [bio-tools](https://github.com/Nisto/bio-tools) - Assorted per-game tools for Biohazard (Resident Evil) formats, with folders for Zero (alz-tool, arcex, text-extract), RE1 (hsbsplit), RE1 GameCube (snd-extract), RE2/RE3 (bgmsplit), RE4 (midi-smp-extract, str-extract), and Code: Veronica (Multspq1.py).
 - [re4 (decomp)](https://github.com/adonis-singh/re4) - Byte-identical matching decompilation of the Resident Evil 4 (GameCube) debug build G4BE08 ("Nov 25 2004" prototype), reproducing main.dol and all 114 REL overlays exactly; includes a bytecmp/fdiff verification toolchain and a motion-export tool converting the game's own animation data to glTF/BVH.
-- [libthanatos](https://github.com/Fothsid/libthanatos) (archived) - C++ library for reading and writing the `.nbd` 3D model format used by Resident Evil Outbreak and Resident Evil Outbreak File #2.
+- [libthanatos](https://github.com/Fothsid/libthanatos) - C++ library for reading and writing the `.nbd` 3D model format used by Resident Evil Outbreak and Resident Evil Outbreak File #2.
 - [Biohazard2 (PlayJS)](https://github.com/yanmingsohu/Biohazard2) - Independent JavaScript reimplementation of Resident Evil 2 (1998 PC) that loads the original game's 3D models, animations, and map/occlusion data; requires the original game files.
 - [R3ditor](https://github.com/themitosan/R3ditor) - NW.js editor for Resident Evil 3 (classic) files: `Bu00.sav` saves, `.msg` messages and Room Data Table (`.RDT`) files (rooms WIP). Development moved to R3ditor V2; this repo is on hold.
 - [RE6-ARC-Tool](https://github.com/Dimcirui/RE6-ARC-Tool) - GUI unpacker, previewer and repacker for Resident Evil 6 (PC) `.arc` archives with TEX preview and TEX/DDS write-back.
@@ -998,6 +1012,8 @@
   - Same author's [MonsterHunterStories](https://github.com/turtle-insect/MonsterHunterStories) editor for Monster Hunter Stories (Switch).
 - [Mod3-MHW-Importer](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer) - Blender Import-Exporter for Monster Hunter World Mod3 model format.
 - [RingingBloom](https://github.com/Silvris/RingingBloom) - WWise audio editing toolkit for Monster Hunter: World and other Capcom titles.
+- [MHW-Audio-Research](https://github.com/Silvris/MHW-Audio-Research) - 010 Editor templates and scripts for the Wwise audio containers of Monster Hunter: World (NPCK, WWPK, WWBK, WWEV and related chunks) with WEM replacement and truncation helpers.
+- [mhf-patterns](https://github.com/ezemania2/mhf-patterns) - ImHex patterns for Monster Hunter Frontier files (mhfdat, mhfemd, mhfinf, mhfpac and quest `.bin` files, ECD-encrypted and JPK-compressed containers).
 - [mhw_armor_edit](https://github.com/fre-sch/mhw_armor_edit) - Editor for Monster Hunter World game data formats (*.am_dat, *.wp_dat, *.eq_crt, etc.) for armor, weapons, and equipment.
 - [MH-Tools-and-Scripts](https://github.com/Silvris/MH-Tools-and-Scripts) - Tools and scripts for handling Monster Hunter series files (MH1-GU, Frontier, World, Generations Ultimate).
 - [MHR-Texture-Scripts](https://github.com/Silvris/MHR-Texture-Scripts) - Scripts for manipulating and viewing Monster Hunter Rise textures.
@@ -1101,6 +1117,14 @@
 - [Mega Man 6 (NES) Static Recomp](https://github.com/Junior-Jones/Mega-Man-6-NES-Static-Recomp) - Static recompilation of Mega Man 6 (NES) into a native Windows executable; no ROM included.
 - [NoesisImporters](https://github.com/thtrandomlurker/NoesisImporters) - Noesis import scripts for Mega Man X Command Mission (GameCube) `.4` models (well supported) and partly supported `.5` skeletons, plus an unpacker for its `.arc` archives; also imports Go! Go! Hypergrind `.amd` models with `.skn` skeletons, `.ld` animations and CMPR-only `.tpl` textures.
 - [Mega_Man_ZX_Editor](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor) - Python GUI editor for Mega Man ZX (Nintendo DS) ROMs, built on ndspy, with a level editor, 3D model viewer and dialogue file editing.
+- [TeheManX_Editor](https://github.com/Kuumba123/TeheManX_Editor) - .NET level editor for Mega Man X1-X3 (SNES) ROMs covering levels, enemies, checkpoints, camera triggers, backgrounds and palettes.
+- [actimagine](https://github.com/CharlesVanEeckhout/actimagine) - Python library for decoding and encoding ActImagine `.vx` video files, targeting the version used in Mega Man ZX (DS).
+- [Miku-Legends-2](https://github.com/kion-dgl/Miku-Legends-2) - TypeScript encoder and decoder code for Mega Man Legends 2 (PS1) model and archive files, used to patch a CUE/BIN image and replace the player model; format docs at [format.dashgl.com/mml2](https://format.dashgl.com/mml2/).
+
+##### Sengoku Basara 2 Heroes
+
+- [odore](https://github.com/anasrar/odore) - Go viewer/modifier for Sengoku Basara 2 Heroes (PS2) with notes on the `linkData.afs` contents (T32 textures, MDB models, MTN animations, YZ2 compression) and the character index.
+- [yz2](https://github.com/anasrar/yz2) - Go tool to decompress and recompress YZ2 files used by Capcom on PS2 (Sengoku Basara 2, Resident Evil 4); rewrite of a community Python script.
 
 ##### Gregory Horror Show
 
@@ -1129,6 +1153,7 @@
 - [The Great Ace Attorney 1 & 2 - English 3DS Patches (senyarom)](https://github.com/senyarom/tgaa2-en-patch) - Alternate unofficial English patch for the Japanese 3DS releases of Dai Gyakuten Saiban 1 & 2, building on Scarlet Study's DGS2-3DS-Release. Uses the official PC localization for the main episodes, with TGAA1's Special Issue and both TGAA2 DLC mini-episodes translated directly from Japanese; includes custom clean-room GMD/ARC/BPS/IPS tooling (`dgs2tool/`).
 - [TurnaboutTools](https://github.com/FrozenFish24/TurnaboutTools) - Python tools for modifying Dai Gyakuten Saiban: Naruhodo Ryunosuke no Boken (3DS), including arcUnpack.py and arcRepack.py for Capcom ARC files (the manifest preserves file order and compression level).
 - [AceAttorneyScriptDumper](https://github.com/AdmiralCurtiss/AceAttorneyScriptDumper) - C# text dumper and LP update generator for the Nintendo DS Ace Attorney games.
+- [PWAAT-Save-Editor](https://github.com/XcantloadX/PWAAT-Save-Editor) - Save editor for Phoenix Wright: Ace Attorney Trilogy that imports/exports saves, converts them between Steam, Xbox and Android (and Switch), unlocks chapters, edits in-court HP, manages save slots and encrypts/decrypts game resource files.
 
 ##### Dragon's Dogma
 
@@ -1154,6 +1179,7 @@
 - [cpp_dead_rising_4_tool](https://github.com/coreynguyen/cpp_dead_rising_4_tool) - C++ tool to unpack and repack archives in Dead Rising 4.
 - [DeadRisingArcTool](https://github.com/grimdoomer/DeadRisingArcTool) - Modding tool for Dead Rising 1, allowing texture reskinning, item spawn changes, and viewing models/animations; can create patch files that override original game files without modifying them directly.
 - [DeadRisingEx](https://github.com/grimdoomer/DeadRisingEx) - Unofficial update and mod SDK for Dead Rising 1 on PC, adding new features, expanding modding capabilities, and fixing crashes/stability issues in the vanilla release.
+- [mh3g-hd-mods](https://github.com/ennsia/mh3g-hd-mods) (taken down) - HD texture mods for Monster Hunter 3G, working with the game's original texture formats.
 
 ##### Breath of Fire
 
@@ -1199,7 +1225,7 @@
 - [WolvenKit (legacy)](https://github.com/WolvenKit/WolvenKit-7) - REDEngine 3 file editor designed to simplify and accelerate modding workflow for The Witcher 3.
 - [TW3-PS4-Texture-Patcher](https://github.com/Backporter/TW3-PS4-Texture-Patcher) - Tool for patching The Witcher 3 PS4 texture file formats with custom data
 - [Witcher-3-ModKit-UI](https://github.com/rfuzzo/Witcher-3-ModKit-UI) - GUI and workflow automation wrapper around wcc_lite, the official REDkit command-line cook/uncook tool for The Witcher 3.
-- [Witcher-3-Conflicts-Manager](https://github.com/rfuzzo/Witcher-3-Conflicts-Manager) (archived) - Mod conflict manager for The Witcher 3, using WolvenKit's bundle/cache libraries to detect overlapping files across installed mods.
+- [Witcher-3-Conflicts-Manager](https://github.com/rfuzzo/Witcher-3-Conflicts-Manager) - Mod conflict manager for The Witcher 3, using WolvenKit's bundle/cache libraries to detect overlapping files across installed mods.
 - [Witcher3-Blender-Tools](https://github.com/dingdio/Witcher3-Blender-Tools) - Blender add-on to import/export Witcher 3 `.w2mesh`, `.w2rig` and `.w2anims`, import maps (`.w2l`, `.w2w`), entities (`.w2ent`) and lipsync, with partial Witcher 2 support.
 
 ##### The Witcher
@@ -1233,7 +1259,7 @@
 - [Cyberpunk-TweakDB-Schema](https://github.com/gibbed/Cyberpunk-TweakDB-Schema) - Reverse-engineered schema documentation for Cyberpunk 2077's TweakDB binary file format (tweakdb.bin)
 - [CyberpunkSaveEditor](https://github.com/PixelRick/CyberpunkSaveEditor) - Editor for Cyberpunk 2077 .sav.dat save files; manipulates node tree structures, inventory, quest flags, and item properties
 - [Hash2077](https://github.com/0x1F9F1/Hash2077) - Optimized brute-force dehasher for recovering symbol names in Cyberpunk 2077 using the Adler-32/SHA-256 hashes recorded in cyberpunk2077_addresses.json.
-- [CP77Tools](https://github.com/WolvenKit/CP77Tools) (archived) - Command-line archive modding tools for Cyberpunk 2077's REDEngine 4 file formats.
+- [CP77Tools](https://github.com/WolvenKit/CP77Tools) - Command-line archive modding tools for Cyberpunk 2077's REDEngine 4 file formats.
 - [red4ext-rs-dumper](https://github.com/jac3km4/red4ext-rs-dumper) - RED4ext plugin that dumps Cyberpunk 2077's live RTTI type system (classes, enums, bitfields, offsets, alignment) into Rust source definitions.
 - [red4ext-rs](https://github.com/jac3km4/red4ext-rs) - Rust bindings for RED4ext, enabling native Cyberpunk 2077 mods and RTTI/game-data introspection to be written in Rust.
 - [cybertracer](https://github.com/jac3km4/cybertracer) - ASI plugin for dumping stack traces for Cyberpunk 2077 redscript crashes.
@@ -1241,6 +1267,7 @@
 - [red4lib](https://github.com/rfuzzo/red4lib) - Rust library for reading REDengine 4 (Cyberpunk 2077) files: partial .archive I/O and CR2W resource header parsing.
 - [Cyberpunk-utility](https://github.com/rfuzzo/Cyberpunk-utility) - Suite of Cyberpunk 2077 modding utilities: RED4-Conflicts (archive/file conflict checker), RED4-Update (patch-update checker), a Cyberpunk-Tweak browser for REDmod tweak records, and Tweak-Doxygen (converts tweak records to C# Doxygen documentation).
 - [Cyberpunk-2077-Material-Importer-for-Blender](https://github.com/Turk645/Cyberpunk-2077-Material-Importer-for-Blender) - Blender script that recreates a Cyberpunk 2077 material (including mask handling) on the active mesh from CP77Tools-uncooked surface textures and mltemplate/mlsetup data extracted to JSON; minor manual tweaks are still needed.
+- [010_CP77_TweakDB](https://github.com/flibdev/010_CP77_TweakDB) - 010 Editor templates (with ImHex and Kaitai versions) for Cyberpunk 2077's TweakDB.
 
 ##### Gwent
 
@@ -1251,7 +1278,7 @@
 
 ##### Bermuda Syndrome
 
-- [bermuda](https://github.com/cyxx/bermuda) (archived) - Reimplementation of the engine used in Bermuda Syndrome, reading the original DOS release's data files; ports to Emscripten, libretro, and SDL2.
+- [bermuda](https://github.com/cyxx/bermuda) - Reimplementation of the engine used in Bermuda Syndrome, reading the original DOS release's data files; ports to Emscripten, libretro, and SDL2.
 
 #### Sports Interactive (Championship Manager)
 
@@ -1329,7 +1356,7 @@
 
 #### Codemasters
 
-- [codemasters-file-formats](https://github.com/AlexKimov/codemasters-file-formats) (archived) - File formats and tools for Codemasters games.
+- [codemasters-file-formats](https://github.com/AlexKimov/codemasters-file-formats) - File formats and tools for Codemasters games.
 - [dirt3-modding](https://github.com/miek/dirt3-modding) - Research and tools for modding DiRT 3, including 010 Editor templates and a PSSG Manager tool for loading PSSG files (model and texture data); much of the research is applicable to other Codemasters games.
 - [OFP Extractor](https://github.com/NoahDomingues/OFP-Extractor) - Extraction tool for the win_000 archives of Operation Flashpoint: Dragon Rising and Red River (Codemasters), decompressing and decrypting DDS textures, FSB audio, and other packed game files.
   - Companion tools by the same author: [STF-DDS-Converter](https://github.com/NoahDomingues/STF-DDS-Converter) (`.stf`/DDS texture conversion), [FUI-SWF-Converter](https://github.com/NoahDomingues/FUI-SWF-Converter) (`.fui`/SWF UI file conversion), [XML-Extractor](https://github.com/NoahDomingues/XML-Extractor) (extracts embedded XML blocks from EXE/DLL containers), and [OFP-uberlod-XML-Unpacker](https://github.com/NoahDomingues/OFP-uberlod-XML-Unpacker) (unpacks XML from `uberlod.tpk` archives).
@@ -1346,6 +1373,11 @@
 
 - [ColdWinterPS2_Model_Viewer](https://github.com/FrankoU28/ColdWinterPS2_Model_Viewer) - Work-in-progress Noesis plugin (`fmt_ColdWinter_DFF.py`) to view and extract character and object meshes from Cold Winter (PS2), without textures yet.
 
+#### Visual Concepts (College Hoops 2K8)
+
+- [choops-extractor](https://github.com/bep713/choops-extractor) - Command-line tool that extracts the IFF archives of College Hoops 2K8 (PS3) and converts the textures to DDS.
+  - Related: [2k-tools](https://github.com/bep713/2k-tools) (Node.js scripts for 2K Sports games: IFF decompression and sub-file extraction, texture replacement and repacking, hash lookup).
+
 #### Com2uS
 
 
@@ -1354,9 +1386,14 @@
 - [noesis-smon](https://github.com/Ilemni/noesis-smon) - Noesis plugin for importing Summoners War: Sky Arena models.
 - [SWProxy](https://github.com/kakaroto/SWProxy) - Parses data captured from the initial Summoners War login traffic to extract information on the user's monsters and runes.
 
+##### Inotia4
+
+- [reverse_inotia4](https://github.com/sunflower9264/reverse_inotia4) (taken down) - Local reverse-engineering toolkit for Inotia4 (Com2uS) Android APK resources; extracts and parses maps, text, images, and audio from the APK and generates a web-viewable dataset via a built-in viewer.
+
 #### Commandos: Strike Force
 
 - [csf-editor](https://github.com/eonflux7/csf-editor) - Mission editor for Commandos: Strike Force (Windows, Linux): Blender map building, objectives, triggers and cutscenes without script text, replacement mission archive deployment, plus a RenderWare `.rws` inspection toolkit.
+- [Commandos-strike-force-extractor](https://github.com/Husamdababneh/Commandos-strike-force-extractor) - Asset extractor for Commandos: Strike Force with ImHex patterns and a PDF of the game's file types.
 
 #### Conic Games
 
@@ -1527,7 +1564,7 @@
 - [sappers-TRLE-addons](https://github.com/sapper-trle/sappers-TRLE-addons) - Blender addons for Tomb Raider Level Editor builders: exports UV-mapped meshes to Metasequoia (`.mqo`) for StrPix's importer, and UV rectangles to `.rec` files for TextureAdd texturing.
 - [WAD2 Remapper](https://github.com/sapper-trle/WAD2Remapper) - Remaps outfit vertex indices in Tomb Raider Level Editor WAD2 files, filling a gap left by Tomb Editor's WadTool.
 - [Gimp-Plugins (TRLE)](https://github.com/sapper-trle/Gimp-Plugins) - GIMP Python plug-in for opening Tomb Raider Level Editor logo and sky `.raw`/`.pak` files.
-- [TR2X](https://github.com/LostArtefacts/TR2X) (archived) - Open-source enhancement/remaster project for Tomb Raider II, based on decompilation and reading the original game data.
+- [TR2X](https://github.com/LostArtefacts/TR2X) - Open-source enhancement/remaster project for Tomb Raider II, based on decompilation and reading the original game data.
 - [OpenLara](https://github.com/XProger/OpenLara) - Open-source reimplementation of the classic Tomb Raider engine, reading the original games' level and asset data.
 - [TR2Main](https://github.com/Arsunt/TR2Main) - Open source reimplementation of Tomb Raider II (1997) via DLL injection into the original EXE, decompiling and fixing the original game while reading its original level/asset data.
 - [TR2Draw](https://github.com/Arsunt/TR2Draw) - Dynamic library implementing Tomb Raider II's graphic routines, a companion project to TR2Main.
@@ -1562,7 +1599,7 @@
 
 #### Picroma (Cube World)
 
-- [cube-alpha-decomp (decomp)](https://github.com/qad3n/cube-alpha-decomp) (archived) - Highly accurate decompiled source for Cube World Alpha's client (`Cube.exe`) and dedicated server (`Server.exe`), reconstructing the game's original class architecture and file layout via Ghidra-based RTTI/call-graph analysis of the 2013 alpha build (paraglider-fix version).
+- [cube-alpha-decomp (decomp)](https://github.com/qad3n/cube-alpha-decomp) - Highly accurate decompiled source for Cube World Alpha's client (`Cube.exe`) and dedicated server (`Server.exe`), reconstructing the game's original class architecture and file layout via Ghidra-based RTTI/call-graph analysis of the 2013 alpha build (paraglider-fix version).
 
 #### Studio MDHR (Cuphead)
 

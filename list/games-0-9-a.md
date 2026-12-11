@@ -90,6 +90,8 @@
 - [duke3d](https://github.com/icculus/duke3d) - icculus.org's Linux port of Duke Nukem 3D, built from the officially released source code, reading the original game's GRP/ART/MAP data.
 - [jfduke3d](https://github.com/jonof/jfduke3d) - JonoF's port of Duke Nukem 3D, built on his [jfbuild](https://github.com/jonof/jfbuild) Build engine port, reading the original game's GRP/ART/MAP data.
 - [DukeNukem3D_Lib](https://github.com/AbitTheGray/DukeNukem3D_Lib) - C# library for parsing Duke Nukem 3D's GRP archive and ART tile/texture files.
+- [DukeMapT3D](https://github.com/jmarshall23/DukeMapT3D) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fjmarshall23%2FDukeMapT3D)) - Converts Duke Nukem 3D (Build engine) maps to Unreal Engine T3D format.
+- [DukeSharp](https://github.com/jmarshall23/DukeSharp) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fjmarshall23%2FDukeSharp)) - Complete C# Unity port of Duke Nukem 3D's Build engine and game code from the original 1.4 Atomic Edition source, including a CON-to-C# (DukeScript) converter for existing mods.
 
 ##### Duke Nukem: Manhattan Project
 
@@ -103,6 +105,7 @@
 
 - [Blender to CPJ Plugin for DNF2001](https://www.moddb.com/mods/dnf2001-restoration-project/downloads/blender-to-cpj-plugin-for-dnf2001) - This plugin will allow you to export to the proprietary CPJ format for DNF2001 from blender.
 - [Updated Blender to CPJ Plugin (Duke Nukem Forever 2001)](https://www.moddb.com/mods/dnf2001-restoration-project/downloads/updated-blender-to-cpj-plugin) - This plugin will allow you to export to the proprietary CPJ format for DNF2001 from blender.
+- [DukeNukemForever](https://github.com/jmarshall23/DukeNukemForever) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fjmarshall23%2FDukeNukemForever)) - Remake of the leaked 2001 Duke Nukem Forever build on the idTech 4 engine, reading the leaked build's original assets.
 
 ##### Duke Nukem Forever (2011)
 
@@ -201,6 +204,11 @@
 
 - [WinTex](https://github.com/ElakaSnarne/WinTex) - Windows-native C++/Direct3D 11 engine reimplementation for Tex Murphy: Under a Killing Moon (and eventually The Pandora Directive), loading the original game files, which must be supplied.
 
+#### Ace Combat 3: Electrosphere
+
+- [ac3es-tools](https://github.com/loadwordteam/ac3es-tools) - Python tools for Ace Combat 3 (PS1): ULZ compressor/decompressor, `bin` container and TIM editing, and ACE.BPB/BPH archive handling.
+- [AC3TimSwallow](https://github.com/Ailyth99/AC3TimSwallow) - GUI translation tool for Ace Combat 3: Electrosphere that previews and converts 4bpp/8bpp TIM images, edits VRAM coordinates, merges two CLUT bitmaps into one TIM and compresses it to ULZ.
+
 #### Acornsoft
 
 ##### Elite
@@ -226,7 +234,7 @@
 - [HydraX](https://github.com/Scobalula/HydraX) - Asset decompiler for Call of Duty: Black Ops 3 mod tools data, exporting specialized assets such as localize strings, AI files, sound and FX tables, and weapon variants.
 - [blender-cod](https://github.com/CoDEmanX/blender-cod) - Blender add-on for Call of Duty modding.
 - [PyCoD](https://github.com/SE2Dev/PyCoD) - Python library for reading/writing Call of Duty's `*_EXPORT`/`*_bin` model and animation files; used by blender-cod and Autodesk Maya's CODTools plugin.
-- [WraithXArchon](https://github.com/dtzxporter/WraithXArchon/) (archived) - Legendary Call of Duty asset extraction tool.
+- [WraithXArchon](https://github.com/dtzxporter/WraithXArchon/) - Legendary Call of Duty asset extraction tool.
 - [Cordycep](https://github.com/Scobalula/Cordycep) - Tool that utilizes modified game executables to load fast files for Call of Duty.
 - [IWI DDS Fast Converter V1.40 (Call of Duty 2)](https://www.moddb.com/games/call-of-duty-2/downloads/iwi-dds-fast-converter-v140)
 - [x to xmodel_export converter 1.6 cod5 Version (Call of Duty: World at War)](https://www.moddb.com/games/call-of-duty-world-at-war/downloads/x-to-xmodel-exporter-converter-16-cod5-version) - Converter for DirectX (*.x) and Wavefront Object (*.obj) files to Call of Duty: World at War xmodel_export format. Converted files can then be converted to xmodel using the Asset Manager. Place xconv.exe in CoD5 directory and run (v1.6).
@@ -242,12 +250,12 @@
 - [DDS/IWI Converter 1.5 (Call of Duty 2)](https://www.moddb.com/games/call-of-duty-2/downloads/dds-iwi-converter-1-5)
 - [cod1-xmodel-gallery (xmodelview)](https://github.com/riicchhaarrd/cod1-xmodel-gallery) - Standalone XModel viewer and gallery generator for Call of Duty 1 (v1.1-v1.5).
 - [xmodelconverter](https://github.com/riicchhaarrd/xmodelconverter) - Converts compiled Call of Duty 2 `xmodel`/`xanim` binaries back into text-readable `xmodel_export`/`xanim_export` files, for use with a companion Blender import add-on.
-- [ifs-tool](https://github.com/FreeTheTech101/ifs-tool) (archived) - Extraction tool for Call of Duty: Online's IFS archive system (Activision/Tencent), used from client version 1.2.1.12 onward.
+- [ifs-tool](https://github.com/FreeTheTech101/ifs-tool) - Extraction tool for Call of Duty: Online's IFS archive system (Activision/Tencent), used from client version 1.2.1.12 onward.
 - [Texture Smith](https://github.com/echo000/texture_smith) - GPU-accelerated texture processing tool for packed/compressed textures, with channel splitting, normal map reconstruction (BC5, DXT5, hemi-octahedron), and format conversion; includes dedicated support for separating Call of Duty's fused texture formats.
 - [ManyPacker](https://github.com/ManyAsset/ManyPacker) - Asset packer for Call of Duty 4 that automatically resolves and packages every file connected to a specific asset from a raw folder.
-- [PAKExtractor](https://github.com/FreeTheTech101/PAKExtractor) (archived) - Decompresses and converts PAK/XMA archive files from early Call of Duty titles.
-- [iwd-decryptor](https://github.com/FreeTheTech101/iwd-decryptor) (archived) - Decrypts Activision's encrypted IWD archives.
-- [t5exp](https://github.com/FreeTheTech101/t5exp) (archived) - Black Ops (T5) model exporter, for use with T6-ZoneTool-based fastfile pipelines.
+- [PAKExtractor](https://github.com/FreeTheTech101/PAKExtractor) - Decompresses and converts PAK/XMA archive files from early Call of Duty titles.
+- [iwd-decryptor](https://github.com/FreeTheTech101/iwd-decryptor) - Decrypts Activision's encrypted IWD archives.
+- [t5exp](https://github.com/FreeTheTech101/t5exp) - Black Ops (T5) model exporter, for use with T6-ZoneTool-based fastfile pipelines.
 - [SEFormatConvertor](https://github.com/GEEKiDoS/SEFormatConvertor) - Converter between Call of Duty's SEModel/SEAnim formats and other 3D interchange formats (SMD, DTX/PNG textures).
 - [CoDMayaTools](https://github.com/TheEnbyWitch/CoDMayaTools) - Maya plugin for exporting Call of Duty models, animations, and camera animations (xcams) to the engine's `.xmodel_export`/`.xanim_export`/`.xcam_export` formats, with SEAnim/Wraith/tanim notetrack support and Black Ops 3 Export2Bin/ExportX compatibility. Archived; see [ManyAsset/CODMayaTools](https://github.com/ManyAsset/CODMayaTools) for an actively maintained alternative.
 - [ManyAnims](https://github.com/ManyAsset/ManyAnims) - Batch animation exporter for Maya, exporting `anim_export`/`anim_bin` and importing `.cast`/SEAnim files.
@@ -260,7 +268,7 @@
 
 - [iwd-tool](https://github.com/ZoneTool/iwd-tool) - Command-line tool for generating IWD files for Call of Duty.
 - [zonebuilder](https://github.com/RagdollPhysics/zonebuilder) - Fastfile generator for IW4 (Modern Warfare 2).
-- [iw4-open-formats](https://github.com/iw4x/iw4-open-formats/blob/main/src/iw4-of/assets/assets.cpp) - Asset conversion system for MW2 formats.
+- [iw4-open-formats](https://github.com/iw4x-community/iw4-open-formats/blob/main/src/iw4-of/assets/assets.cpp) - Asset conversion system for MW2 formats.
 - [iw4-zone-asset-finder](https://github.com/XLabsProject/iw4-zone-asset-finder) - Zone asset finder and source builder for IW4 (Modern Warfare 2).
   - [snd-alias-converter](https://github.com/XLabsProject/snd-alias-converter) - C# tool to convert sound aliases between ZoneTool and Zonebuilder formats (JSON, and binary `.xss` used by newer ZoneTool releases).
 - [x64 ZoneTool](https://github.com/auroramod/x64-zt) - Fastfile unlinker and linker for x64 Call of Duty titles.
@@ -274,7 +282,7 @@
 
 ###### Map & Level Editing Tools
 
-- [Mappie](https://github.com/timing1337/Mappie) (archived) - Call of Duty map extraction tool for modern titles (MW19, BOCW, VG, MWII).
+- [Mappie](https://github.com/timing1337/Mappie) - Call of Duty map extraction tool for modern titles (MW19, BOCW, VG, MWII).
 - [BSP Decompiler (Call of Duty)](https://www.moddb.com/games/call-of-duty/downloads/bsp-decompiler) - Hereby we release our decompiler and the sources. May it prove to be useful for you or your team.
 - [KV Map Converter v2 Beta2 (Call of Duty 4: Modern Warfare)](https://www.moddb.com/games/call-of-duty-4-modern-warfare/downloads/kv-map-converter-v2-beta2) - Utility by KillerVirus for converting Source Engine maps to Call of Duty 4: Modern Warfare format (v2 Beta2).
 - [iw3xo-radiant](https://github.com/xoxor4d/iw3xo-radiant) - Enhanced Radiant level editor modification for Call of Duty 4 (IW3 Engine).
@@ -282,11 +290,11 @@
 - [iw3x-port](https://github.com/iw4x-community/iw3x-port) - Community-driven map/asset converter for porting Call of Duty 4 (2007, IW3) content to IW4 (Modern Warfare 2), used with IW4x's ZoneBuilder.
 - [iw5x-port](https://github.com/iw4x-community/iw5x-port) - Asset/map export and conversion port utility for IW5 (Call of Duty: Modern Warfare 2 2009), analogous to iw3x-port for IW4.
 - [iw4x-map-porting-utility](https://github.com/iw4x-community/iw4x-map-porting-utility) - Middleware to simplify porting maps from Call of Duty 4 (IW3) to Modern Warfare 2 (IW4), unifying export from iw3x-port to ZoneBuilder.
-- [zonebuilder-wrapper](https://github.com/iw4x/zonebuilder-wrapper) - Wrapper around ZoneBuilder for building IW4x-compatible Call of Duty assets.
+- [zonebuilder-wrapper](https://github.com/iw4x-archive/zonebuilder-wrapper) - Wrapper around ZoneBuilder for building IW4x-compatible Call of Duty assets.
 - [iw4x-client](https://github.com/iw4x/iw4x-client) - Client reimplementation/mod for Call of Duty: Modern Warfare 2 (IW4 engine) multiplayer, including the built-in ZoneBuilder asset/fastfile pipeline tool used by the IW3x/IW5x porting utilities.
 - [cod2map](https://github.com/7894752/cod2map) - Fully reconstructed, bit-identical C source for `cod2map.exe`, Call of Duty 2's BSP map compiler, reverse-engineered from the original 2005 binary; covers BSP tree construction, portal visibility, lightmap allocation, collision mesh generation, and shadow computation.
 - [C2M](https://github.com/sheilan102/C2M) - Tool to export maps from Call of Duty games. See also [C2Mv3](https://github.com/o-Astral-o/C2Mv3), an actively maintained continuation covering many more titles (up through Black Ops 6/7) with OBJ and Radiant .MAP export.
-- [C2MConverter](https://github.com/timing1337/C2MConverter) - Converts `.c2m` map files to the Cast model format by drag and drop. See also [Mappie](https://github.com/timing1337/Mappie) (archived) above.
+- [C2MConverter](https://github.com/timing1337/C2MConverter) - Converts `.c2m` map files to the Cast model format by drag and drop. See also [Mappie](https://github.com/timing1337/Mappie) above.
 - [bsp.c](https://github.com/riicchhaarrd/bsp.c) - BSP parser and decompiler for Call of Duty 2 (IW2 engine); reads compiled `.d3dbsp` files and can decompile them back to editable `.map` format for CoD Radiant.
 - [d3dbsp](https://github.com/riicchhaarrd/d3dbsp) - Earlier D3DBSP reader for Call of Duty 2, focused on extracting rendering data (including lightmaps) for use in a custom renderer.
 - [map2obj](https://github.com/riicchhaarrd/map2obj) - Converts Call of Duty 2/4 `.MAP` file brushes into `.OBJ` meshes.
@@ -327,6 +335,7 @@
 - [iw3_linker](https://github.com/riicchhaarrd/iw3_linker) - Clean-room C++17 reimplementation of `linker_pc.exe` from the CoD4/IW3 mod-tools verification package, buildable as a drop-in replacement.
 - [OpenT5](https://github.com/paleauraaaa/OpenT5) - Open-source Rust reimplementation of T5, the engine running Call of Duty: Black Ops.
 - [CoD4-Mod-Optimizer](https://github.com/Iswenzz/CoD4-Mod-Optimizer) - Removes unnecessary assets from a Call of Duty 4 mod to reclaim space for additional content.
+- [KisakCOD](https://github.com/SwagSoftware/KisakCOD/) (taken down; [mirror](https://github.com/AlexBoops/kisakcod), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FSwagSoftware%2FKisakCOD)) - Open-source, fully buildable reimplementation of Call of Duty 4 multiplayer; aimed at mod developers.
 
 ###### Save Tools
 
@@ -373,6 +382,7 @@
 - [KAT2WAV](https://github.com/DCxDemo/KAT2WAV) - Converts the KAT and XSB soundbank container formats used by Treyarch's Dreamcast and Xbox ports of Tony Hawk's Pro Skater and THPS2X to WAV.
 - [rme-formats](https://github.com/Kalmarv/rme-formats) - Rust library that reads Tony Hawk: Shred (PS3, 2010) game files from Robomodo's RME engine.
   - Formats: PAK v4, level meshes (`.scp`, `.mlp`, `.mmp`, `.mgp`), skin meshes, material banks, texture headers (`.thp`, `.txp`), `MAIN.DB`.
+- [qb-tools](https://github.com/chc/qb-tools) - Tools for Neversoft QB script and archive formats (tested on THPG and THAW PC): converts between the token-dump and symbol-dump QB formats, decompiles QB to readable Q, unpacks and builds PAK/PAB/PRE archives and extracts PS2 HED/WAD files.
 
 ##### Ghostbusters
 
@@ -416,6 +426,7 @@
 - [twin-e](https://github.com/LBALab/twin-e) - TwinEngine, a from-scratch reimplementation of the Little Big Adventure 1 engine that plays the original game using its data files; forked to become ScummVM's twine engine.
 - [lba-midi-play](https://github.com/LBALab/lba-midi-play) - CLI player for the MIDI music embedded in Little Big Adventure 1's `MIDI_MI.HQR`/`MIDI_SB.HQR` HQR resource archives.
 - [LBA1-Save-Game-Editor](https://github.com/LBALab/LBA1-Save-Game-Editor) - Save file editor for the original Little Big Adventure 1 save format.
+- [LBA Assembler](https://github.com/P-h-r-e-a-k/LBAAssembler) - Windows WPF viewer and editor for Little Big Adventure 1 & 2 game data (scenes, bodies, animations, islands) with a 3D view, script compiler and LBA2 race track layout, reading the original game folders. See also the Avalonia-based Linux port [Linux Big Assembler](https://github.com/P-h-r-e-a-k/Linux-Big-Assembler).
 
 ##### Little Big Adventure 2
 
@@ -465,7 +476,7 @@
 
 *Sea Dogs, Pirates of the Caribbean, Age of Pirates.*
 
-- [storm-engine](https://github.com/storm-devs/storm-engine) (archived) - Open-source reimplementation of the Storm Engine, the game engine behind Sea Dogs, Pirates of the Caribbean, and Age of Pirates, reading original game assets.
+- [storm-engine](https://github.com/storm-devs/storm-engine) - Open-source reimplementation of the Storm Engine, the game engine behind Sea Dogs, Pirates of the Caribbean, and Age of Pirates, reading original game assets.
 - [seadogs-file-formats](https://github.com/AlexKimov/seadogs-file-formats) - File format documentation for Storm engine games: Sea Dogs, Sea Dogs 2 (Age of Sail 2 / Privateer's Bounty), Sea Dogs 2: Pirates of the Caribbean, and Sea Dogs 3.
   - Formats: TX, TF, PAK, IDF, CFF, CLF, SC, CMP, DLT, DLM, DEF, ANI, AN, SLS, ZAP, SHP, GM.
   - Documentation hosted on the repo's wiki.
@@ -566,7 +577,7 @@
 - [Coords2YMAP](https://github.com/indirivacua/Coords2YMAP) - Converts GTA San Andreas/Vice City .IDE/.OPL map coordinate files into GTA V's RAGE .YTYP/.YMAP formats, for porting classic-era map mods.
 - [blender_io_GTA5Ped](https://github.com/lucasvinbr/blender_io_GTA5Ped) - Blender import/export add-on for GTA V pedestrian (ped) meshes via OpenIV's openFormats (.odd/.odr/.mesh/.skel).
 - [GTA5VehicleFlagTool](https://github.com/adam10603/GTA5VehicleFlagTool) - Web-based tool for inspecting and modifying strModelFlags, strHandlingFlags, strDamageFlags, and strAdvancedFlags values in GTA V's handling files, using a flag lookup table.
-- [unarpack](https://github.com/HalanoSiblee/unarpack) (archived) - Linux-ported unpacker for .AR archives from the Midtown Madness CTPAX-X Team release.
+- [unarpack](https://github.com/HalanoSiblee/unarpack) - Linux-ported unpacker for .AR archives from the Midtown Madness CTPAX-X Team release.
 - [GTAVHandlingParserJs](https://github.com/adam10603/GTAVHandlingParserJs) - Node.js library for reading and parsing `.meta` vehicle handling files from Grand Theft Auto V.
 - [rdr2-unpack](https://github.com/QUITFIL3/rdr2-unpack) - Reads a local Red Dead Redemption 2 install into open formats: world index, GLB models, PNG textures, and parsed `.ymap` placements. No game data or keys included.
 - [mc3-save-editor](https://github.com/izwave/mc3-save-editor) - Save game editor for Midnight Club 3: DUB Edition Remix.
@@ -580,6 +591,7 @@
 - [MCLA-Decompiled-Scripts](https://github.com/Foxxyyy/MCLA-Decompiled-Scripts) - Midnight Club: Los Angeles SCO scripts decompiled to C.
 - [MC3-Garage-Vehicles-Importer](https://github.com/WiltonZQA/MC3-Garage-Vehicles-Importer) - Blender add-on and Python tools importing the garages and 42 traffic vehicles of Midnight Club 3: DUB Edition Remix (original Xbox) with textures, lightmaps and baked lighting, from the Xbox ISO or extracted `assets_x.dat*` files; can also convert to glTF.
 - [mc3-znx-tools](https://github.com/znxee/mc3-znx-tools) - Python toolkit and file format notes for Midnight Club 3: DUB Edition Remix (PS2), with side tools for Midnight Club 2 and Midnight Club: L.A.
+- [mc_research](https://github.com/znxee/mc_research) - Tool repository by the same author for Midnight Club II, Midnight Club 3: DUB Edition Remix and Midnight Club: L.A. (PS2, PSP, Xbox and the native recompilations), organised by title, platform and type with a tool index and runner script.
 
 #### Aniimo
 
@@ -611,7 +623,7 @@
 - [EBME](https://github.com/Supremekirb/EBME) - GUI editor for EarthBound's overworld areas.
 - [ebbinex](https://github.com/Herringway/ebbinex) - Simple utility for extracting data from Earthbound ROM files.
 - [ebsrc](https://github.com/Herringway/ebsrc) - Source recreation of EarthBound (SNES), disassembled and reorganized into buildable C/asm source.
-- [nspcplay](https://github.com/Herringway/nspcplay) (archived) - Player and parser for NSPC, the SNES music sequence format used by EarthBound and other SNES games.
+- [nspcplay](https://github.com/Herringway/nspcplay) - Player and parser for NSPC, the SNES music sequence format used by EarthBound and other SNES games.
 - [mother3 (decomp)](https://github.com/Kurausukun/mother3) - Decompilation of Mother 3 (GBA).
 - [m12 (decomp)](https://github.com/Normmatt/m12) - Disassembly of Mother 1+2 (Japan) for the GBA.
 - [MOTHER-3-Battle-Sprite-Graphics](https://github.com/Lorenzooone/MOTHER-3-Battle-Sprite-Graphics) - Inserts custom enemy sprites into Mother 3 (GBA). See also the author's [EnemySpritesFreeSpace-MOTHER3](https://github.com/Lorenzooone/EnemySpritesFreeSpace-MOTHER3), which frees up ROM space for such insertions.
@@ -673,14 +685,14 @@
 #### HuneX (Arcana Famiglia)
 
 - [arcana-famiglia-psp-tools](https://github.com/Anonym271/arcana-famiglia-psp-tools) - Experimental explorer and archive extractor for the PSP version of Arcana Famiglia -La storia della Arcana Famiglia-.
-- [psp-ayakashibito_tools](https://github.com/mchubby/psp-ayakashibito_tools) (archived) - Unmaintained collection of programs/documentation for processing `.mrg`/`.nam`/`.hed` script archives from the PSP HuneX game engine. The author recommends [Hintay's PS-HuneX_Tools](https://github.com/Hintay/PS-HuneX_Tools) as an actively working alternative.
+- [psp-ayakashibito_tools](https://github.com/mchubby/psp-ayakashibito_tools) - Unmaintained collection of programs/documentation for processing `.mrg`/`.nam`/`.hed` script archives from the PSP HuneX game engine. The author recommends [Hintay's PS-HuneX_Tools](https://github.com/Hintay/PS-HuneX_Tools) as an actively working alternative.
 - [VitaScenariosTool](https://github.com/Hintay/VitaScenariosTool) - Scenario/script converter for the PS Vita HuneX engine, tested with Fate/hollow ataraxia and Fate/stay night.
 - [HunexRev](https://github.com/shiikwi/HunexRev) - Unpacker for the Nintendo Switch HuneX engine (tested with Hoshizora Tetsudou to Shiro no Tabi), extracting `.hpb`/`.hph` archives and unpacking/exporting `.heslnk`/`.hdlg` script files.
 - [hunex-tools](https://github.com/aaronbamblett/hunex-tools) - Rust CLI and library crates for HuneX engine files (scripts, archives, text, images, audio, fonts) as used in Tsukihime -A piece of blue glass moon- and Witch on the Holy Night; lists, converts, edits and rebuilds files, and documents the HuneX VM script opcodes.
 
 #### Webzen (Archlord 2)
 
-- [A2.APK.Tool](https://github.com/Ekey/A2.APK.Tool) (archived) - Tool for extracting APK archives from Archlord 2.
+- [A2.APK.Tool](https://github.com/Ekey/A2.APK.Tool) - Tool for extracting APK archives from Archlord 2.
 - [mu-file-viewer](https://github.com/beater-studios/mu-file-viewer) - Web-based viewer for MU Online game assets; browse and preview textures, 3D models, images, audio, and fonts directly in the browser.
 
 #### Argentum Online
@@ -749,6 +761,7 @@
   - See also: [ZounaBlender](https://github.com/ZounaModding/ZounaBlender) - Blender importer for Ratatouille/WALL-E `Skin_Z` and `Animation_Z` files (Blender 3.3; verified on 4.3.2 per its README).
 - [fuel-brute](https://github.com/widberg/fuel-brute) - CRC32 brute-force solver for FUEL, a companion tool to the FMTK modding toolkit above.
 - [rat](https://github.com/seilc/rat) - Decompilation project for a separate, earlier Ratatouille (GameCube) prototype build, dated January 18, 2006.
+- [RatDecomp](https://github.com/ZounaModding/RatDecomp) (taken down; [mirror](https://github.com/ThePlayerRolo/RatDecomp), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FZounaModding%2FRatDecomp)) - Decompilation project for Ratatouille (GameCube) with original game data parsing and reconstruction.
 
 #### Aspyr
 
@@ -786,7 +799,7 @@
   - [p5spc.saveutil](https://github.com/zarroboogs/p5spc.saveutil) - Save decryption, encryption and conversion utility for Persona 5 Strikers PC (`SAVEDATA.BIN`, keyed by Steam account ID).
   - [sh2.fileutil](https://github.com/zarroboogs/sh2.fileutil) - Command-line utility for Soul Hackers 2 that (de)compresses saves (gzipped JSON) and (en/de)crypts game assets.
 - [io_plg](https://github.com/zarroboogs/io_plg) - Blender import/export addon for the PLG mesh-collection format found in some Atlus games.
-- [Aogami](https://github.com/supremetakoyaki/Aogami) (archived) - Shin Megami Tensei V save editor (C#); edits name, play time, difficulty, Macca, Nahobino level and stats and items, with export/import of the save data in decrypted form.
+- [Aogami](https://github.com/supremetakoyaki/Aogami) - Shin Megami Tensei V save editor (C#); edits name, play time, difficulty, Macca, Nahobino level and stats and items, with export/import of the save data in decrypted form.
 - [p5-rte](https://github.com/TheHiddenHour/p5-rte) - Real-time editing tool for Persona 5 on jailbroken PS3. Allows editing of persona slots, stats, and skills using PS3Lib.
 - [GMDTool](https://github.com/lemoncove/GMDTool) - Command-line utility to convert Persona .GMD model files to Collada .DAE format. Uses GFDLibrary for GMD loading.
 - [PersonaEditor](https://github.com/Meloman19/PersonaEditor) - File editor for Persona series (3, 4, 5) supporting multiple container formats (BIN, PAK, PAC, CPK, P00, ARC, PM1, BF, BVP, TBL, FTD) with asset extraction and modification.
@@ -802,10 +815,10 @@
 - [P2-FR-IS-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) - French fan translation project for Persona 2: Innocent Sin (PSP), with romhacking tools and reverse-engineering documentation for extracting and reinjecting dialogue scripts, the `eboot.bin`, audio files, and images, plus a web-based xdelta patcher. Community QA tooling for the project includes [JsonVerify](https://github.com/Garloulou/JsonVerify) (validates translated dialogue JSON against the game's binary text-size limits) and [p2is-relecture](https://github.com/CodeByHaamza/p2is-relecture) (renders the translated scripts as an in-browser visual novel for proofreading, with one-click GitHub issue generation for corrections).
 - [P4GModelConverter](https://github.com/ShrineFox/P4GMOdelConverter) - Tool for creating custom models that work in Persona 4 Golden.
 - [gmo2amd](https://github.com/Timo654/gmo2amd) - Converts Persona 3 Portable/Persona 4 Golden .gmo model files to Persona 4 Golden .amd by adding the amd header.
-- [EVTEditor](https://github.com/ShrineFox/EVTEditor) (archived) - Persona 5 Event Editor GUI. See also [CaptainSwag101's fork](https://github.com/CaptainSwag101/EVTEditor).
+- [EVTEditor](https://github.com/ShrineFox/EVTEditor) - Persona 5 Event Editor GUI. See also [CaptainSwag101's fork](https://github.com/CaptainSwag101/EVTEditor).
 - [AtlusScriptGUI](https://github.com/ShrineFox/AtlusScriptGUI) - GUI that automatically passes command-line arguments to AtlusScriptCompiler.
 - [Starfield](https://github.com/tge-was-taken/Starfield) - WIP Persona 5 field editor.
-- [PersonaText](https://github.com/Meloman19/PersonaText) (archived) - Older Persona 3/4 text editor. See also [CaptainSwag101's fork](https://github.com/CaptainSwag101/PersonaText).
+- [PersonaText](https://github.com/Meloman19/PersonaText) - Older Persona 3/4 text editor. See also [CaptainSwag101's fork](https://github.com/CaptainSwag101/PersonaText).
 - [SMT-text-editing](https://github.com/AFriendlyIrin/SMT-text-editing) - Text hacks for various Shin Megami Tensei games, mainly for relocalizing demon races.
 - [P4G_PC_Music_Converter](https://github.com/CaptainSwag101/P4G_PC_Music_Converter) - Prepares WAV files for use with the Persona 4 Golden PC mod loader, enabling custom music. See also the author's [P3TableExporter](https://github.com/CaptainSwag101/P3TableExporter) (WIP tool for exporting Persona 3 TBL files as CSV).
 - [preappfile](https://github.com/tge-was-taken/preappfile) - Archive (un)packer for games developed by Preapp Partners, including the PC ports of Persona 4 Golden and the Compile Heart Neptunia games.

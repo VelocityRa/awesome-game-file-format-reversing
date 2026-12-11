@@ -3,6 +3,7 @@
 
 - [saber-file-formats](https://github.com/AlexKimov/saber-file-formats) - File formats and viewer plugins for Saber Interactive games.
 - [SnowRunner-Save-Editor](https://github.com/MrBoxik/SnowRunner-Save-Editor) - Desktop save editor for SnowRunner (also a website version) that edits money, rank, game rules, difficulty and time settings, completes missions/tasks/contests, unlocks upgrades, watchtowers and garages, and edits fog of war and achievements; supports the base maps and Seasons 1-18.
+- [Snowrunner-Model-Importer](https://github.com/Brooen/Snowrunner-Model-Importer) - Blender add-on that imports SnowRunner vehicle and environment models (not terrain) from `.pak` files unpacked with 7-Zip, with textures from the editor pak.
 
 #### Sachi Soft
 
@@ -16,11 +17,12 @@
   - Format: FunkCode.bin bytecode baking, achieving byte-perfect roundtrip against all 132 vanilla game .bin files.
 - [sacred-minimap-viewer](https://github.com/Qronikarz/sacred-minimap-viewer) - Tool to view the whole minimap of Sacred.
 - [grn2glb](https://github.com/ancaria-dev/grn2glb) - C++ library (64-bit DLL with a C ABI) that converts Sacred Gold Granny 1.2 `.grn` models to binary glTF in memory.
+- [glb2grn](https://github.com/ancaria-dev/glb2grn) - C++ library (64-bit DLL with a C ABI) that converts binary glTF `.glb` models into Sacred Gold Granny 1.2 `.grn` models in memory (meshes, skeleton, skin weights, materials, textures with optional VTex compression); the reverse of grn2glb above.
   - Features: meshes, skeleton, skin weights, materials and embedded raw/compressed VTex textures as PNG.
 
 #### Southend Interactive (Sacred Citadel)
 
-- [SC.VFS.Tool](https://github.com/Ekey/SC.VFS.Tool) (archived) - Tool for extracting and repacking VFS archives from Sacred Citadel.
+- [SC.VFS.Tool](https://github.com/Ekey/SC.VFS.Tool) - Tool for extracting and repacking VFS archives from Sacred Citadel.
 
 #### Safari Software
 
@@ -108,7 +110,7 @@
 
 ##### Project Sekai
 
-- [SekaiToon](https://github.com/festivities/SekaiToon) - Unity (Built-in Render Pipeline) shader replicating Project Sekai: Colorful Stage!'s in-game character shading, for datamined assets. (Archived)
+- [SekaiToon](https://github.com/festivities/SekaiToon) - Unity (Built-in Render Pipeline) shader replicating Project Sekai: Colorful Stage!'s in-game character shading, for datamined assets.
 - [sekai-exporter](https://github.com/StarMoe-org/sekai-exporter) - Rust exporter that converts Project SEKAI Unity asset bundles and game data tables into open formats.
   - Outputs: images, audio, video, story scenes, Live2D models, 3D costumes, virtual lives, MySekai furniture.
 
@@ -130,6 +132,10 @@
 
 - [Azel](https://github.com/yaz0r/Azel) - Reverse engineering toolkit for Panzer Dragoon Saga (Sega Saturn), covering the game's executable and file formats.
 
+##### Panzer Dragoon Orta
+
+- [pdo_tex_tool](https://github.com/Ailyth99/pdo_tex_tool) - Go command-line tools for Panzer Dragoon Orta (Xbox) that compress and decompress the game's PCMP (LZSS variant) packed TXB files and handle its TXB textures.
+
 ##### Ryu Ga Gotoku Studio (Dragon Engine)
 
 - [ParManager](https://github.com/Kaplas80/ParManager) - Tools for Yakuza series PAR archive files.
@@ -150,11 +156,11 @@
 - [gmt_lib](https://github.com/Fronkln/gmt_lib) - Library for reading/writing Yakuza series GMT animation files; maintained continuation of mosamadeeb's archived original.
 - [yakuza-gmt-blender](https://github.com/Fronkln/yakuza-gmt-blender) - Blender import/export script for Yakuza series GMT animation files, built on gmt_lib above; maintained continuation of mosamadeeb's archived original.
 - [Yakuza-010-Editor-Templates](https://github.com/Fronkln/Yakuza-010-Editor-Templates) - 010 Editor templates for file formats used in the Yakuza games; extends [Ret-HZ's original template set](https://github.com/Ret-HZ/Yakuza-010-Editor-Templates).
-- [reARMP](https://github.com/Ret-HZ/reARMP) (archived) - ARMP `.bin` file exporter/importer for Dragon Engine games, built on LibARMP above.
+- [reARMP](https://github.com/Ret-HZ/reARMP) - ARMP `.bin` file exporter/importer for Dragon Engine games, built on LibARMP above.
 - [Lib20070319](https://github.com/Ret-HZ/Lib20070319) - Library to read/write Ryu Ga Gotoku Studio's proprietary "20070319" data-table format used across Yakuza games.
 - [DungeonMaster](https://github.com/Ret-HZ/DungeonMaster) - Dungeon layout editor for Like a Dragon: Infinite Wealth's DGRF format, covering grid and room-type mechanics.
-- [rELPKckr](https://github.com/Ret-HZ/rELPKckr) (archived) - ELPK archive extractor/packer for Kurohyou: Ryu Ga Gotoku Shinsho and Kurohyou 2: Ryu Ga Gotoku Ashura Hen, RGG Studio's syn Sophia-developed PSP spin-offs.
-- [yagami-decryption-agency](https://github.com/mosamadeeb/yagami-decryption-agency) (archived) - Decrypts/encrypts Judgment and Lost Judgment's PC `chara.par` archives. See also [PARCrypt](https://github.com/Ret-HZ/PARCrypt), a companion PXD Archive (PARC) decryptor/encryptor built on this library.
+- [rELPKckr](https://github.com/Ret-HZ/rELPKckr) - ELPK archive extractor/packer for Kurohyou: Ryu Ga Gotoku Shinsho and Kurohyou 2: Ryu Ga Gotoku Ashura Hen, RGG Studio's syn Sophia-developed PSP spin-offs.
+- [yagami-decryption-agency](https://github.com/mosamadeeb/yagami-decryption-agency) - Decrypts/encrypts Judgment and Lost Judgment's PC `chara.par` archives. See also [PARCrypt](https://github.com/Ret-HZ/PARCrypt), a companion PXD Archive (PARC) decryptor/encryptor built on this library.
 - [kuma](https://github.com/Timo654/kuma) - Python GUI karaoke editor for Dragon Engine games (Like a Dragon/Yakuza series). Imports maps from Lost Judgment dancing, Persona Dancing, old-engine karaoke, Yakuza 5 Princess League, Ishin dancing, Zero disco, Project DIVA MegaMix+ beatmaps and Project Heartbeat JSON; exports JSON and experimental Lost Judgment dbd.
 - [karaConv](https://github.com/Timo654/karaConv) - Converts karaoke song bin files between Yakuza 4/Dead Souls and Yakuza 5/Ishin/Zero/Kiwami.
 - [YakuzaPythonExtractor](https://github.com/JessiGodsibb/YakuzaPythonExtractor) - Pure-Python unpacker, converter and repacker for the Yakuza (PS2, SLUS-21348) disc.
@@ -176,6 +182,7 @@
 - [DTPKUtil](https://github.com/Shenmue-Mods/DTPKUtil) - Extracts and decompresses samples from Dreamcast AM2 DTPK `.SND` audio files used in Shenmue, converting ADPCM to PCM and expanding decompressed `.SND` files for playback in the 2018 HD ports.
 - [shenmue-translation-pack](https://github.com/sizious/shenmue-translation-pack) - Mirror of the original Pascal/Delphi Shenmue Translation Pack, a toolset for translating What's Shenmue (DC), Shenmue (DC) and Shenmue 2 (DC/Xbox).
 - [pvrx2png](https://github.com/sizious/pvrx2png) - Converts PVR-X texture images used by some original Xbox games (e.g. Shenmue II) to PNG; supports GBIX/PVR-X, plain PVR-X and DDS variants.
+- [Shenmunity](https://github.com/brynnb/Shenmunity) (taken down; [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2Fbrynnb%2FShenmunity)) - Lets you use Shenmue assets in Unity; automatically finds the Shenmue install via Steam.
 
 ##### Phantasy Star
 
@@ -198,7 +205,7 @@
 - [gasetools](https://github.com/essen/gasetools) - Original set of command-line tools to manipulate SEGA game file formats, including Phantasy Star Universe.
 - [gasetoolsWin](https://github.com/Shadowth117/gasetoolsWin) - Windows port of essen/gasetools, rebuilt with Visual Studio for easy Windows builds.
 - [tenora-works](https://github.com/Agrathejagged/tenora-works) - PSULib and PSU Generic Parser for Phantasy Star Universe.
-- [PSO2 CLI Tools](https://github.com/dummycount/Pso2Cli) (archived) - Command-line tools for parsing and editing Phantasy Star Online 2 game data files (character making index, color channels, game formats).
+- [PSO2 CLI Tools](https://github.com/dummycount/Pso2Cli) - Command-line tools for parsing and editing Phantasy Star Online 2 game data files (character making index, color channels, game formats).
 - [newserv](https://github.com/fuzziqersoftware/newserv) - Game server, proxy, and reverse-engineering tool for Phantasy Star Online (PC, GameCube, Blue Burst, Episode 3). Handles quest files, client patch files, item tables, and GameCube DOL binaries.
 - [rust-ages-prs](https://github.com/HybridEidolon/rust-ages-prs) - PRS compression/decompression library for Rust, used across SEGA game formats including Phantasy Star Online.
 - [yaqp](https://github.com/jtuu/yaqp) - Phantasy Star Online Blue Burst (PSOBB) quest file (.qst) parser with a disassembler; dumps binary quest data and outputs enemy counts as JSON.
@@ -221,7 +228,7 @@
 
 - [Sonic-1-2-2013-Decompilation (decomp)](https://github.com/RSDKModding/RSDKv4-Decompilation) - Matching decompilation of Sonic 1 & 2 (2013 mobile) and Retro Engine v4.
 - [Sonic-CD-11-Decompilation (decomp)](https://github.com/RSDKModding/RSDKv3-Decompilation) - Matching decompilation of Sonic CD (2011 mobile) and Retro Engine v3.
-- [sa1 (decomp)](https://github.com/SAT-R/sa1) (archived) - Matching decompilation of Sonic Advance (GBA, Europe).
+- [sa1 (decomp)](https://github.com/SAT-R/sa1) - Matching decompilation of Sonic Advance (GBA, Europe).
 - [sa2 (decomp)](https://github.com/SAT-R/sa2) - Matching decompilation of Sonic Advance 2 (GBA).
 - [sa3 (decomp)](https://github.com/SAT-R/sa3) - Matching decompilation of Sonic Advance 3 (GBA).
 - [SA-Trilogy-Animation-Exporter](https://github.com/JaceCear/SA-Trilogy-Animation-Exporter) - Extracts animation data from Sonic Advance 1-3 ROMs.
@@ -243,11 +250,11 @@
 - [RSDKv2-Decompilation](https://github.com/RSDKModding/RSDKv2-Decompilation) - Decompilation of the 2008 Retro Engine v2 demo of Sonic Nexus.
 - [RSDKv3-Script-Decompilation](https://github.com/RSDKModding/RSDKv3-Script-Decompilation) - Decompilation of Retro Engine v3 (Sonic CD) scripts.
 - [RSDKv4-Script-Decompilation](https://github.com/RSDKModding/RSDKv4-Script-Decompilation) - Decompilation of Retro Engine v4 scripts, covering Sonic 1 & 2 (2013 mobile) and Sonic CD (Sega Classics release).
-- [CD-Proto-Diffs](https://github.com/RSDKModding/CD-Proto-Diffs) (archived) - Ghidra-diff analysis documenting binary changes across a sequence of leaked Sonic CD (2011 mobile) prototype builds.
+- [CD-Proto-Diffs](https://github.com/RSDKModding/CD-Proto-Diffs) - Ghidra-diff analysis documenting binary changes across a sequence of leaked Sonic CD (2011 mobile) prototype builds.
 - [RSonic3D-Decompilation](https://github.com/RSDKModding/RSonic3D-Decompilation) - Decompilation of *Retro-Sonic 3D: Sky Worlds* (2005), an early Retro Engine tech demo fan game; requires original assets and adds a mod loader plus an OpenGL/SDL renderer replacing the original DirectX 7 code.
 - [SoniCPort](https://github.com/cuckydev/SoniCPort) - C port of Sonic the Hedgehog (1991, Sega Genesis/Mega Drive), built on the s1disasm disassembly.
 - [stfdisasm](https://github.com/biggestsonicfan/stfdisasm) - Disassembly of Sonic the Fighters (arcade), the basis for the stfdecomp decompilation attempt above.
-- [SonicCD-WindowsPhone-Decompilation (decomp)](https://github.com/tge-was-taken/SonicCD-WindowsPhone-Decompilation) - Decompilation and PC port of the Windows Phone version of Sonic CD (archived).
+- [SonicCD-WindowsPhone-Decompilation (decomp)](https://github.com/tge-was-taken/SonicCD-WindowsPhone-Decompilation) - Decompilation and PC port of the Windows Phone version of Sonic CD.
 - [s2smsdisasm](https://github.com/sonicretro/s2smsdisasm) - Disassembly of Sonic the Hedgehog 2 (1992, Sega Master System).
 - [Sonic-1-Prototype](https://github.com/Mega-Drive-Developers-Collective/Sonic-1-Prototype) - Research disassembly of the Sonic 1 (Genesis) prototype released by Hidden Palace in 2020.
 - [skdisasm](https://github.com/sonicretro/skdisasm) - Disassembly of Sonic & Knuckles (Sega Genesis/Mega Drive).
@@ -295,7 +302,7 @@
 ###### Sonic Adventure
 
 - [SCHG:Sonic_Adventure](https://info.sonicretro.org/SCHG:Sonic_Adventure) - Sonic Community Hacking Guide documentation for Sonic Adventure.
-- [sadtools](https://github.com/FraGag/sadtools) (archived) - Command-line tools for Sonic Adventure file formats.
+- [sadtools](https://github.com/FraGag/sadtools) - Command-line tools for Sonic Adventure file formats.
 - [sa_tools](https://github.com/X-Hax/sa_tools) - Modding toolkit for Sonic Adventure series. Supports Sonic Adventure DX (SADX) and Sonic Adventure 2 PC (SA2PC).
   - Companion repo [sa_tools_research](https://github.com/X-Hax/sa_tools_research): command-line tools moved out of SA Tools for advanced users, including MLTExtract, RecreatePVM, GBIXScan, njConvert and SoundBankEditor.
   - [SACompGC](https://github.com/X-Hax/SACompGC): Decompressor library/CLI for the `SaCompGC`-headed `.rel` files of the GameCube version of Sonic Adventure DX.
@@ -325,11 +332,11 @@
 - [ShadowSETIDTBLEditor](https://github.com/igorseabra4/ShadowSETIDTBLEditor) - SET ID Table editor for Shadow the Hedgehog.
 - [ShadowSplineTool](https://github.com/igorseabra4/ShadowSplineTool) - Extracts `.PTP` splines from Shadow the Hedgehog.
 - [HeroesONE-R](https://github.com/Heroes-Hacking-Central/HeroesONE-R) - C# library for reading and writing .ONE archive files from Sonic Heroes and Shadow the Hedgehog.
-  - [HeroesONE-Reloaded](https://github.com/Sewer56/HeroesONE-Reloaded) (archived): Rewrite of HeroesONE with a C# library and GUI for parsing, modifying and saving `.ONE` archives from Sonic Heroes and Shadow the Hedgehog. Succeeded by [ShadowONE](https://github.com/ShadowTheHedgehogHacking/ShadowONE), a cross-platform `.ONE` editor with search/filter, in-archive file moves and compression metadata display.
+  - [HeroesONE-Reloaded](https://github.com/Sewer56/HeroesONE-Reloaded): Rewrite of HeroesONE with a C# library and GUI for parsing, modifying and saving `.ONE` archives from Sonic Heroes and Shadow the Hedgehog. Succeeded by [ShadowONE](https://github.com/ShadowTheHedgehogHacking/ShadowONE), a cross-platform `.ONE` editor with search/filter, in-archive file moves and compression metadata display.
 - [Heroes-Disassembly](https://github.com/Heroes-Hacking-Central/Heroes-Disassembly) - Community-maintained IDA disassembly of Sonic Heroes.
 - [Blender-3D-SH-Dma-plugin](https://github.com/Psycrow101/Blender-3D-SH-Dma-plugin) - Blender plugin to import and export Sonic Heroes Delta Morph animation (.dma) files.
 - [prs-rs](https://github.com/Sewer56/prs-rs) - Fast compressor/decompressor for the Sega PRS compression scheme used by Sonic Heroes and other Sega titles.
-  - [dlang-prs](https://github.com/Sewer56/dlang-prs) (archived): Earlier D-language PRS compressor/decompressor with a C# wrapper, superseded by prs-rs.
+  - [dlang-prs](https://github.com/Sewer56/dlang-prs): Earlier D-language PRS compressor/decompressor with a C# wrapper, superseded by prs-rs.
 - [HeroesLayoutEditor](https://github.com/igorseabra4/HeroesLayoutEditor) - Layout editor for Sonic Heroes.
 - [HeroesModelTool](https://github.com/igorseabra4/HeroesModelTool) - BSP model file importer/exporter for Sonic Heroes.
 - [HeroesCameraEditor](https://github.com/igorseabra4/HeroesCameraEditor) - Camera editor for Sonic Heroes.
@@ -400,7 +407,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [Sonic-06-Character-Swapper](https://github.com/hyperbx/Sonic-06-Character-Swapper) - Character swapping tool for Sonic the Hedgehog (2006), built on the Marathon toolkit's file format APIs.
 - [RFL2HMM](https://github.com/hyperbx/RFL2HMM) - Converts Hedgehog Engine 2 reflection (RFL) data into Hedge Mod Manager code definitions.
 - [PXDAnimationTools](https://github.com/WistfulHopes/PXDAnimationTools) - Blender addon for importing and exporting compressed Hedgehog Engine 2 `.anm.pxd` animations and `.skl.pxd` skeletons (batch import/export as actions, root motion support), with a C++ ACL-based decompression helper for Sonic Frontiers animations (not archived).
-- [Unleashed-Mod-Manager](https://github.com/hyperbx/Unleashed-Mod-Manager) (archived) - Tool to handle mod copying and organisation for Sonic Unleashed.
+- [Unleashed-Mod-Manager](https://github.com/hyperbx/Unleashed-Mod-Manager) - Tool to handle mod copying and organisation for Sonic Unleashed.
 - [HavokAnimationExporter](https://github.com/blueskythlikesclouds/HavokAnimationExporter) - Tool for generating animation and skeleton data for Sonic games that use Havok.
 - [SonicUnleashed_ModToolbox](https://github.com/PTKay/SonicUnleashed_ModToolbox) - Batch-script toolbox automating common Sonic Unleashed modding tasks.
 - [ForcesModInstaller](https://github.com/PTKay/ForcesModInstaller) - Installs mods into Sonic Forces using PackCPK.exe.
@@ -422,7 +429,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [Alien Isolation BML Converter](https://www.moddb.com/mods/alien-isolation-extractors/downloads/alien-isolation-bml-converter) - BML file converter for Alien Isolation enabling modding of behaviors, weapons, and more.
 - [Alien Isolation UI Mod Tool](https://www.moddb.com/mods/alien-isolation-extractors/downloads/alien-isolation-ui-mod-tool)
 - [Alien Isolation Audio Extractor](https://github.com/MattFiler/Alien-Isolation-Audio-Extractor) - Extracts and names sound files from Alien: Isolation's Wwise BNK/WEM audio banks, outputting files with human-readable names derived from the game's sound event data.
-- [AssetEditor](https://github.com/OpenCAGE/AssetEditor) (archived) - Browse and modify Alien: Isolation's asset PAK archives.
+- [AssetEditor](https://github.com/OpenCAGE/AssetEditor) - Browse and modify Alien: Isolation's asset PAK archives.
   - Formats: PAK2 (UI.PAK, ANIMATIONS.PAK), Texture PAK (LEVEL_TEXTURES.ALL.PAK, GLOBAL_TEXTURES.ALL.PAK), Models PAK (LEVEL_MODELS.PAK, GLOBAL_MODELS.PAK), Shaders PAK (*_SHADERS_DX11.PAK), Material Mappings PAK (MATERIAL_MAPPINGS.PAK).
 - [AlienBML](https://github.com/x1nixmzeng/AlienBML) - Command-line C# tool converting Alien: Isolation's XML to and from its binary BML format.
 - [LevelViewer](https://github.com/OpenCAGE/LevelViewer) - Views Alien: Isolation levels in Unity, companion to the OpenCAGE modding toolkit and AssetEditor above.
@@ -556,6 +563,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [Obj2StF](https://github.com/coatlessali/Obj2StF) - Converts Blender-exported Wavefront OBJ models into Sonic the Fighters' native .stfmdl/.stfmat 3D model/material format, for injecting custom character models via hex-edited pointer tables. GUI-adding fork of [GophUndMe/Obj2StF](https://github.com/GophUndMe/Obj2StF).
 - [stf-tools](https://github.com/coatlessali/stf-tools) - Small utility collection for Sonic the Fighters (Sonic Championship), including a DDS header fixer and a wrapper around MikuMikuLibrary's FarcPack archive tool.
 - [libHoneyBadger](https://github.com/coatlessali/libHoneyBadger) - Utilities for SEGA Model 2 games on PS3, including DDSFixHeader for repairing DDS texture headers so the game reads them correctly.
+- [cricmp](https://github.com/zeesworth/cricmp) - C tool to extract and recompress CRICMP compressed files used in several Sega AM2 games (Sonic Gems Collection, Fighting Vipers, Virtua Fighter 4 Evolution, Macross).
 
 #### Septerra Core
 
@@ -635,7 +643,8 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
   - Formats: `.SPK` game archives, `.MDL` meshes (Hakenberg format + BMP textures), panorama backgrounds.
   - Features: Batch extraction, asset modification, cross-platform unified GUI.
 - [qfg5model](https://github.com/bairesearch/qfg5model) - Command-line tool to export and import textures and meshes from Quest for Glory V, with support for importing high-resolution replacement textures and meshes.
-- [qfg5-reenigne](https://github.com/zhmu/qfg5-reenigne) (archived) - Reverse engineering notes and tools for Quest for Glory V: Dragonfire.
+- [qfg5-reenigne](https://github.com/zhmu/qfg5-reenigne) - Reverse engineering notes and tools for Quest for Glory V: Dragonfire.
+- [qfg5pano-gui](https://github.com/sariousness/qfg5pano-gui) (taken down) - GUI tool for converting Quest for Glory V panorama files (`.NOD` + `.IMG`) to `.BMP`.
 
 ##### Leisure Suit Larry
 
@@ -664,6 +673,8 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [SroPk2Studio](https://github.com/aloneanqel1453/SroPk2Studio) - Editor and viewer for Silkroad Online client archives with live 3D model, effect and UI previews.
   - Formats: JMXPACK `.pk2`/`.pk3`/`.lib`, SailSafe PK2, PK2v2 (read-only), VSROPLUS `.vp`, `.2dt` interface files, textdata tables.
 - [silkroad-docs](https://github.com/ferdoran/silkroad-docs) - Documentation of Silkroad Online internals, including asset formats, data tables, class hierarchy and network messages.
+- [GFXFileManager](https://github.com/aloneanqel1453/GFXFileManager) - Drop-in reimplementation of Silkroad Online's `GFXFileManager.dll` with a standalone Blowfish PK2 reader/writer and a native API to list, build, extract, encrypt and inject PK2 archive content.
+- [SRO-2DT-Editor](https://github.com/aloneanqel1453/SRO-2DT-Editor) - Visual editor with DDJ texture preview for Silkroad Online's binary `.2dt` UI files and `ResInfo` text files.
 
 #### Spiral House (Silver)
 
@@ -687,6 +698,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 - [sky-browser](https://github.com/mablay/sky-browser) - Web-based asset explorer for Sky: Children of the Light, decoding the game's ETC2-compressed KTX textures and mesh data directly in the browser.
 - [that-sky-level-meshes](https://github.com/that-sky-project/that-sky-level-meshes) - Dependency-free Python converter for Sky level `.meshes` files to OBJ, reversible byte for byte, with the meshopt vertex codec rewritten in pure Python so it runs on mobile (Termux).
+- [SkyEngineTools](https://github.com/oldmud0/SkyEngineTools) - Tools for importing and exporting assets of the engine used by Sky: Children of the Light (based on version 0.10.0).
 
 #### Digital Illusions (SkyRoads / Pinball Fantasies)
 
@@ -740,6 +752,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 ##### Metal Slug
 
 - [mslug-rom-extractor](https://github.com/terminatorhex/mslug-rom-extractor) - Python script to extract MAME-compatible ROM archives from the DotEmu releases of Metal Slug 1, 2, and X.
+- [ms_pak_utils](https://github.com/wyz-2015/ms_pak_utils) - C command-line tools to unpack and repack several PAK container formats of Metal Slug 3D, 6, 7 and XX, plus a compressor/decompressor for their PKLZ compression.
 
 ##### Neo Geo Pocket
 
@@ -751,7 +764,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 ##### SNK Heroines
 
-- [SNK.WAD.Tool](https://github.com/Ekey/SNK.WAD.Tool) (archived) - Tool for extracting WAD archives from SNK Heroines: Tag Team Frenzy.
+- [SNK.WAD.Tool](https://github.com/Ekey/SNK.WAD.Tool) - Tool for extracting WAD archives from SNK Heroines: Tag Team Frenzy.
 
 #### Snowblind Studios
 
@@ -765,11 +778,11 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 ##### Treasure Island (2005)
 
-- [TI.DAT.Tool](https://github.com/Ekey/TI.DAT.Tool) (archived) - Extractor for RC4-encrypted DAT/PACK archives from Treasure Island (2005), a Russian PC adventure game published by SoftClub.
+- [TI.DAT.Tool](https://github.com/Ekey/TI.DAT.Tool) - Extractor for RC4-encrypted DAT/PACK archives from Treasure Island (2005), a Russian PC adventure game published by SoftClub.
 
 #### SoftLab-NN
 
-- [HardTruck-RignRoll-file-formats](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats) (archived) - File formats, specs, and script tools for Hard Truck 1/2 and Rig'n'Roll.
+- [HardTruck-RignRoll-file-formats](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats) - File formats, specs, and script tools for Hard Truck 1/2 and Rig'n'Roll.
 - [SeelTools](https://github.com/Zvetkov/SeelTools) - Work-in-progress Python/Qt GUI toolkit for Ex Machina / Hard Truck Apocalypse that loads the game's XML prototypes, resources, affixes and faction relationships and displays them as a tree for inspecting prototype properties. Read-only viewer in practice (data can be written back, but not edited from the GUI); the author describes it as mostly abandoned.
 
 #### SoftStar Entertainment
@@ -797,6 +810,10 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [jsw](https://github.com/TobyLobster/jsw) - Disassembly of Jet Set Willy for the BBC Micro.
 - [jsw2021](https://github.com/TobyLobster/jsw2021) - Jet Set Willy remastered on the BBC Micro, built on the jsw disassembly above.
 
+#### Sonic & All-Stars Racing
+
+- [Sonic-All-Star-Racing-Repacker-Tool](https://github.com/zenderovpaulo95/Sonic-All-Star-Racing-Repacker-Tool) - Go tool that unpacks and repacks the archives of Sonic & All-Stars Racing and Sonic & All-Stars Racing Transformed (TOC decryption based on aluigi's script).
+
 #### Sonic Boom: Rise of Lyric
 
 - [SynergyTools](https://github.com/Soreepeong/SynergyTools) - Modding tool for Sonic Boom: Rise of Lyric (Wii U paths). Extracts and repacks `.wiiu.stream` archives, exports models as glTF, converts glTF models into shareable `.wiiu.stream` mod files, and imports mods made by others. Fork of ik-01/WiiUStreamTool with these additions.
@@ -805,7 +822,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 ##### Guerrilla Games (Decima Engine)
 
-- [ProjectZeroDawn](https://github.com/neptuwunium/ProjectZeroDawn) (archived) - File format research and tools for Horizon Zero Dawn.
+- [ProjectZeroDawn](https://github.com/neptuwunium/ProjectZeroDawn) - File format research and tools for Horizon Zero Dawn.
 - [decima-workshop](https://github.com/ShadelessFox/decima-workshop) - GUI application for viewing and editing resources found in games powered by Decima Engine. Supports browsing and editing core objects, previewing models/textures/shaders, exporting assets, and repacking archives. Works with Horizon Zero Dawn, Death Stranding, and other Decima Engine games.
 - [decima-native](https://github.com/ShadelessFox/decima-native) - Native library components for Decima Engine tools.
 - [Decima Explorer](https://github.com/Jayveer/Decima-Explorer) - Unpacker and packer for games using the Decima engine (Horizon Zero Dawn, Death Stranding).
@@ -829,8 +846,8 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [ALERT](https://github.com/Tkachov/ALERT) - Amazing Luna Engine Research Tools. Python toolkit for researching and modifying Insomniac Games assets with dat1lib library and web-based Assets Browser.
   - Games: Sunset Overdrive, Marvel's Spider-Man (Remastered, Miles Morales, 2), Marvel's Wolverine, Ratchet & Clank: Rift Apart.
   - Features: Model conversions (.model/.ascii/.gltf), animation application, soundbank audio injection, DSAR archive compression, asset extraction.
-- [rivet](https://github.com/neptuwunium/rivet) (archived) - File format research project for Ratchet & Clank: Rift Apart.
-- [ripped_apart](https://github.com/chaoticgd/ripped_apart) (archived) - Modding toolkit for Ratchet & Clank: Rift Apart.
+- [rivet](https://github.com/neptuwunium/rivet) - File format research project for Ratchet & Clank: Rift Apart.
+- [ripped_apart](https://github.com/chaoticgd/ripped_apart) - Modding toolkit for Ratchet & Clank: Rift Apart.
 - [insomniac-model](https://github.com/sleepyzay/insomniac-model) - Research and tools for Insomniac Games model formats.
 - [DDLParser](https://github.com/macton/DDLParser) - Parser for Insomniac's Data Definition Language (DDL) format.
 - [replanetizer](https://github.com/RatchetModding/replanetizer) - Full-featured level editor for PS3 Ratchet & Clank games.
@@ -838,7 +855,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [RaCSaveEditor](https://github.com/zyzalfors/RaCSaveEditor) - GUI save editor for the PlayStation 2 Ratchet & Clank 1, 2, 3 and Deadlocked/Gladiator `.bin` saves (all versions/regions): bolts, nanotech, weapons/items, ammo, skill points, crystals and raritanium.
 - [RaCTrilogy-PS3-Tools](https://github.com/thtrandomlurker/RaCTrilogy-PS3-Tools) - Python scripts for extracting armor and model meshes from Ratchet & Clank PS3 Trilogy.
   - [io_mesh_rctrilogy](https://github.com/thtrandomlurker/io_mesh_rctrilogy) - WIP Blender importer for the Ratchet & Clank Trilogy `armor*.ps3` model files (PS3 and Vita).
-- [wrench](https://github.com/chaoticgd/wrench) (archived) - Set of modding tools for the Ratchet & Clank PS2 games.
+- [wrench](https://github.com/chaoticgd/wrench) - Set of modding tools for the Ratchet & Clank PS2 games.
 - [noclip.website (Ratchet & Clank)](https://github.com/magcius/noclip.website/tree/main/src/RatchetAndClank) - In-browser level viewer for Ratchet & Clank and Ratchet & Clank: Going Commando (PS2). Parses the level `.bin` TOC/core/gameplay containers and renders tfrag terrain, tie and shrub instances, moby actors, collision meshes, and skies, including a VIF/VU microcode unpacker for the PS2 display lists.
 - [horizon-forge](https://github.com/Horizon-Private-Server/horizon-forge) - Map editor for Ratchet: Deadlocked Multiplayer (PS2).
 - [Overstrike](https://github.com/Tkachov/Overstrike) - Open-source mod manager for PC ports of Insomniac Games' games.
@@ -856,7 +873,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [spyro-1 (decomp)](https://github.com/TheMobyCollective/spyro-1) - Matching decompilation of Spyro the Dragon.
   - Same organization's matching decompilations of the other PS1 games: [spyro-2](https://github.com/TheMobyCollective/spyro-2) (Spyro 2: Ripto's Rage!, NTSC-U) and [spyro-3](https://github.com/TheMobyCollective/spyro-3) (Spyro: Year of the Dragon, NTSC-U).
 - [noclip.website (Spyro)](https://github.com/magcius/noclip.website/tree/main/src/Spyro) - In-browser level viewer for the PS1 Spyro trilogy (Spyro the Dragon, Spyro 2: Ripto's Rage!, Spyro: Year of the Dragon), parsing the games' WAD subfile geometry, sky, and texture-tile data. Data structures derived from Kly_Men_COmpany's Spyro World Viewer.
-- [Spyro-Scope](https://github.com/FranklyGD/Spyro-Scope) - Program that peers into the PS1 Spyro games' data, converting it for easier viewing and analysis (archived).
+- [Spyro-Scope](https://github.com/FranklyGD/Spyro-Scope) - Program that peers into the PS1 Spyro games' data, converting it for easier viewing and analysis.
 - [game-re-patterns](https://github.com/egartley/game-re-patterns) - ImHex patterns for file formats of the PS1 Spyro games and Spyro: Enter the Dragonfly (`dat1`, `geom`, `list`, `mrb`, `pxt`), plus Meet the Robinsons `.dbl`; incomplete and not fully accurate by the author's own account.
 - [RCRA Forge](https://github.com/ROStudios25/RCRA-Forge) - Standalone Python/PyQt6 asset browser and model exporter for Ratchet & Clank: Rift Apart (PC), browsing 340,000+ assets and exporting models/zones to glTF/GLB/OBJ/FBX with correct skeletons, skin weights, UVs, and textures, without Ninja Ripper.
 - [rac-modding-resources](https://github.com/RatchetModding/rac-modding-resources) - Curated list of resources for modding and reverse engineering the Ratchet & Clank series.
@@ -900,8 +917,8 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [ctr-native](https://github.com/CTR-tools/ctr-native) - Native (C++) reverse-engineering of Crash Team Racing (PS1).
 - [io_ctr_tools](https://github.com/CTR-tools/io_ctr_tools) - Blender plugin for importing CTR: Crash Team Racing (PS1) levels with vertex colors, parsing LEV format via Kaitai Struct.
 - [Crash-NST-Level-Editor](https://github.com/kishimisu/Crash-NST-Level-Editor) - Level editor, archive editor, and mod manager for Crash Bandicoot N. Sane Trilogy.
-- [CrashBashEx](https://github.com/xan1242/CrashBashEx) (archived) - Extractor for Crash Bash archive/music files.
-- [OpenSanityNeo](https://github.com/NeoKesha/OpenSanityNeo) (archived) - Crash Twinsanity (Xbox, PAL) decompilation/disassembly project using Ghidra and code generation, aiming for an accurate rebuildable disassembly.
+- [CrashBashEx](https://github.com/xan1242/CrashBashEx) - Extractor for Crash Bash archive/music files.
+- [OpenSanityNeo](https://github.com/NeoKesha/OpenSanityNeo) - Crash Twinsanity (Xbox, PAL) decompilation/disassembly project using Ghidra and code generation, aiming for an accurate rebuildable disassembly.
 - [crash-ps2 (decomp)](https://github.com/calmsacibis995/crash-ps2) - Matching decompilation of Crash Bandicoot: The Wrath of Cortex (PS2).
 - [LibTWOC](https://github.com/Open-Travelers/LibTWOC) - C# library for reading and writing the file formats used by Crash Bandicoot: The Wrath of Cortex. See also [twoc-tools](https://github.com/NoahStolk/twoc-tools), a cross-platform tool built on this library.
 - [travelers-toolkit](https://github.com/Open-Travelers/travelers-toolkit) - C++/ImGui level viewer for Crash Bandicoot: The Wrath of Cortex, parsing compressed `.gsc` (or raw `.nus` on GameCube) scene files extracted from the disc; aims to grow into a full level editor.
@@ -946,7 +963,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [dc](https://github.com/icemesh/dc) - Format specification (work in progress) for the script files used in the Naughty Dog Engine.
 - [sidbase-dumper](https://github.com/icemesh/sidbase-dumper) - Extracts data from sidbase.bin files used in the Naughty Dog engine.
 - [TLOU_PSARC_Tool](https://github.com/5l41dev/TLOU_PSARC_Tool) - Extraction/repacking tool for The Last of Us PSARC archives.
-- [NaughtyDogLocalizationTool](https://github.com/rm-NoobInCoding/NaughtyDogLocalizationTool) (archived) - Exports and imports localization files (`.subtitles`, `.common`, `.subtitles-systemic`, `.web`) across all Naughty Dog games (Uncharted and The Last of Us series) on PS3, PS4, PS5, and PC.
+- [NaughtyDogLocalizationTool](https://github.com/rm-NoobInCoding/NaughtyDogLocalizationTool) - Exports and imports localization files (`.subtitles`, `.common`, `.subtitles-systemic`, `.web`) across all Naughty Dog games (Uncharted and The Last of Us series) on PS3, PS4, PS5, and PC.
 
 ##### Polyphony Digital
 
@@ -959,13 +976,14 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [esprima-dotnet](https://github.com/Nenkai/esprima-dotnet) - Fork of Esprima .NET to target the scripting language for Gran Turismo series, Adhoc.
 - [GT-File-Specifications-Documentation](https://github.com/Nenkai/GT-File-Specifications-Documentation) - File specifications and documentation for various Gran Turismo file types.
 - [gtseq2midi](https://github.com/xan1242/gtseq2midi) - Converts Gran Turismo sequence files to MIDI.
-- [gtarctool](https://github.com/xan1242/gtarctool) (archived) - Extracts and repacks Polyphony Digital GT-ARC archives, with filename-list support for archives that ship one (such as MENU_RAW.ARC); tested only with Gran Turismo 1 NTSC-J, and LZSS compression/decompression is not implemented.
+- [gtarctool](https://github.com/xan1242/gtarctool) - Extracts and repacks Polyphony Digital GT-ARC archives, with filename-list support for archives that ship one (such as MENU_RAW.ARC); tested only with Gran Turismo 1 NTSC-J, and LZSS compression/decompression is not implemented.
 - [GT2SaveEditor](https://github.com/zyzalfors/GT2SaveEditor) - Save file editor for Gran Turismo 2.
 - [GT3SaveEditor](https://github.com/zyzalfors/GT3SaveEditor) - Save file editor for Gran Turismo 3.
 - [GT5SaveEditor](https://github.com/zyzalfors/GT5SaveEditor) - Save file editor for Gran Turismo 5.
-- [gt7tool](https://github.com/flatz/gt7tool) (archived) - Decrypts and unpacks files from Gran Turismo 7 archives.
+- [gt7tool](https://github.com/flatz/gt7tool) - Decrypts and unpacks files from Gran Turismo 7 archives.
 - [gttool](https://github.com/flatz/gttool) - Earlier unpacking/decryption tool for Gran Turismo volume archives, predating gt7tool.
 - [Blender-GT-Tonemapper](https://github.com/festivities/Blender-GT-Tonemapper) - Blender implementation of the Gran Turismo series' in-game tone mapping, for previewing datamined assets under the game's actual color grading.
+- [AdhocScriptEngine](https://github.com/Nenkai/AdhocScriptEngine) (taken down; [mirror](https://github.com/AlexHaust/AdhocScriptEngine), [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https%3A%2F%2Fgithub.com%2FNenkai%2FAdhocScriptEngine)) - Reverse engineering the adhoc script/assembly language & system of the Gran Turismo series.
 
 ##### Santa Monica Studio
 
@@ -979,7 +997,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 - [sly1 (decomp)](https://github.com/TheOnlyZac/sly1) - Matching decompilation of Sly Cooper and the Thievius Raccoonus (PS2).
 - [SlyTools](https://github.com/VelocityRa/SlyTools) - Sly Cooper (PS2/PS3 games) modding tools & research
-- [Sly2ModelRE](https://github.com/froggestspirit/Sly2ModelRE) (archived) - Researching the model format in Sly 2: Band of Thieves.
+- [Sly2ModelRE](https://github.com/froggestspirit/Sly2ModelRE) - Researching the model format in Sly 2: Band of Thieves.
 - [sly_dec.py](https://github.com/yukinogatari/Reverse-Engineering/blob/573fc1c20796fb40a982f11dfda4039eb480a34e/Sly%20Cooper/sly_dec.py) - Python script for decrypting Sly Cooper files.
 - [fmt_GoT_SPS-Noesis-Plugin](https://github.com/SilverEzredes/fmt_GoT_SPS-Noesis-Plugin) - Noesis plugin for Ghost of Tsushima assets.
 - [PS23DFormat (Sly 2)](https://web.archive.org/web/20160205080914/http://ps23dformat.wikispaces.com/Sly+2+Band+of+Thieves) - Archived documentation for Sly 2 3D format.
@@ -1036,6 +1054,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [warpgate](https://github.com/ryanjsims/warpgate) - C++ model exporter for PlanetSide 2's Forgelight engine assets.
   - [synthium](https://github.com/ryanjsims/synthium) - C++ library for extracting assets from PlanetSide 2's `.pack2` archive files, used by warpgate above.
   - [dbg-pack](https://github.com/ryanjsims/dbg-pack) - Python library for reading PlanetSide 2's legacy `.pack` and `.pack2` archive formats; actively-maintained fork adding convenience search/save methods and multiprocessing for faster loading.
+- [Mandible](https://github.com/PS2Sanctuary/Mandible) - .NET library and CLI for ForgeLight engine assets (PlanetSide 2 and related games): reads and writes `.pack2` archives and `.dma` materials/`.zone` files/locale data, reads `.pack` archives and the Daybreak CDN manifest, and converts PS4/PS5 `.gnf` textures to DDS.
 - [vanguard-saga-of-heroes-asset-extractor](https://github.com/brynnb/vanguard-saga-of-heroes-asset-extractor) - Extracts, converts, and exports 3D models, animations, audio, and other assets from Vanguard: Saga of Heroes, an Unreal Engine 2.5 MMORPG.
 - [eqsage](https://github.com/knervous/eqsage) - Converts EverQuest S3D/EQG assets on the fly to render them in the browser; includes a zone database editor and viewer.
 - [eqrequiem](https://github.com/knervous/eqrequiem) - Brings EverQuest to the browser using the BabylonJS engine and Go, converting and extracting the original game's assets.
@@ -1047,7 +1066,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [quail](https://github.com/xackery/quail) - Command-line EverQuest asset manager (archived, early-preview status): zip/unzip PFS archives (EQG, S3D, PAK, PFS), converts between PFS archives and the .quail/WCE (WorldCom Emu) folder format, and inspects binary WLD/MOD/MDS files.
 - [LanternUnityTools](https://github.com/LanternEQ/LanternUnityTools) - EverQuest zone/object/character/equipment importer and visualization toolset for the Unity engine, built on intermediate format exports from LanternExtractor above.
 - [EQZip](https://github.com/Shendare/EQZip) - Windows EverQuest archive manager that creates, loads, and saves .S3D, .EQG, .PFS, and .PAK packages, with texture thumbnails (RGB16/24/32, DXT1-5, V8U8) and automatic conversion between .dds and PNG/GIF/BMP/JPG on import and export.
-- [eqgzi](https://github.com/xackery/eqgzi) (archived) - Command-line EverQuest .eqg zone importer for EQEmu zone making, converting Blender-exported .obj zones to EQG (water, lava, PvP, and zoneline regions, material shader properties); based on Zaela's EQG zone importer and requires Blender 3 or older.
+- [eqgzi](https://github.com/xackery/eqgzi) - Command-line EverQuest .eqg zone importer for EQEmu zone making, converting Blender-exported .obj zones to EQG (water, lava, PvP, and zoneline regions, material shader properties); based on Zaela's EQG zone importer and requires Blender 3 or older.
 - [EQGWeaponModelImporter](https://github.com/Zaela/EQGWeaponModelImporter) - Windows GUI viewer and importer for EQEmu that builds EverQuest .eqg weapon and shield models (.mod) with particle effects (.prt/.pts) from .obj and .ply meshes.
 - [ascii-blender](https://github.com/xackery/ascii-blender) - Blender scripts that parse EverQuest ASCII WLD data (WCE, WorldCom Emu format) into Blender assets, handling material and sprite definitions, hierarchical skeletons, tracks, and polyhedra.
 - [OpenEQ (Rust)](https://github.com/daeken/OpenEQ) - Rust and Bevy EverQuest client that reads the original game assets, including classic WLD zones, EQG zones (EQGZ v1/v2), EQTZP heightmap terrain, EQG models and water materials, and original UI and audio.
@@ -1097,9 +1116,14 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 - [SpeedRacerTool](https://github.com/Kermalis/SpeedRacerTool) - Tool to rip models from Speed Racer (PS2/Wii).
 
+#### SpeedX 3D
+
+- [SX3DCreator](https://github.com/YugamiSekai/SX3DCreator) - Editor for the level files of SpeedX 3D and SpeedX 3D: Hyper Edition (C, Code::Blocks).
+
 #### Spike Chunsoft
 
 - [nonary-mods-tools](https://github.com/samsungapore/nonary-mods-tools) - Extracts, translates, rebuilds and checks the 60 system messages in `data/etc/sysmes.dat` of the Nintendo DS release of Nine Hours, Nine Persons, Nine Doors (fixing the byte-position references that text edits would break), and adds accented font characters to four system-font files and replaces the Yes/No and empty-save labels.
+- [ZeroEscapeRE](https://github.com/KerJoe/ZeroEscapeRE) - Resource extractor for the PC version of the Zero Escape duology (Zero Escape: The Nonary Games), exporting character and room models through Blender.
 
 ##### Danganronpa
 
@@ -1112,7 +1136,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [V3SaveManager](https://github.com/IndacoSub/V3SaveManager) - C# save editor with a GUI for Danganronpa V3: Killing Harmony; work in progress, tested with the legacy Steam PC version.
 - [SpiralFormats](https://github.com/UnderMybrella/SpiralFormats) - Core format library for SPIRAL, a Danganronpa modding framework.
 - [Danganronpa-Modding](https://github.com/BitesizeBird/Danganronpa-Modding) - Documentation of Danganronpa 2's DAT/LIN opcode formats, GMO model format, and other file structures, with Nonstop Debate DAT converters and voice-line extraction utilities.
-- [danganronpa-tools](https://github.com/vn-tools/danganronpa-tools) - LIN script compiler/decompiler (Danganronpa 1 and 2) plus WAD and PAK archive packers/unpackers for the Danganronpa PC releases (archived).
+- [danganronpa-tools](https://github.com/vn-tools/danganronpa-tools) - LIN script compiler/decompiler (Danganronpa 1 and 2) plus WAD and PAK archive packers/unpackers for the Danganronpa PC releases.
 - [Ultra-Despair-Extractor](https://github.com/ContinualDissapointment/Ultra-Despair-Extractor) - Open native extractor for Danganronpa Another Episode: Ultra Despair Girls (PC), converting .cpk/.bnc/.btx files to posed, UV-mapped, textured .obj models.
 - [danganronpa-v3-tools](https://github.com/wdominik/danganronpa-v3-tools) - Rust CLI toolkit and library crates for Danganronpa V3: Killing Harmony data: CPK and SPC archives (list/extract/pack), STX, DAT, WRD, SRD and SpFt round-trip parsing, and a JSON translation patching pipeline.
 
@@ -1121,7 +1145,8 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [kamaitachi-sfc-english](https://github.com/ButThouMust/kamaitachi-sfc-english) - Fan translation project for Kamaitachi no Yoru (Chunsoft, SNES), working with the game's original script and ROM data formats.
 - [otogirisou-english](https://github.com/ButThouMust/otogirisou-english) - Fan translation patch project for Otogirisou (Chunsoft, Super Famicom, 1992), reverse-engineering the original sound novel's script and font data.
 - [otogirisou-tools](https://github.com/ButThouMust/otogirisou-tools) - Translation tooling (script and font extraction/repacking utilities) supporting the Otogirisou (Super Famicom) fan translation project.
-- [DRV3-Tools](https://github.com/CaptainSwag101/DRV3-Tools) (archived) - Toolset for Danganronpa V3's original archive and script formats.
+- [DRV3-Tools](https://github.com/CaptainSwag101/DRV3-Tools) - Toolset for Danganronpa V3's original archive and script formats.
+- [otogirisou-ps1](https://github.com/ButThouMust/otogirisou-ps1) (taken down) - Reverse-engineering notes for Otogirisou: Sosei-Hen, Chunsoft's 1999 PlayStation remake of Otogirisou, covering format changes and additions versus the Super Famicom original.
 
 ##### Fushigi no Dungeon: Fuurai no Shiren Gaiden
 
@@ -1139,6 +1164,10 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 - [PakTool](https://github.com/seilc/PakTool) - Qt-based archive editor for the `.pak` files used by SpongeBob SquarePants: Lights, Camera, Pants! (GameCube/PS2/Xbox).
 - [gm-lcp](https://github.com/seilc/gm-lcp) - Compiles and extracts the GameMonkey Script debug library files embedded in Lights, Camera, Pants!'s archives, supporting both the GameCube and PS2 versions.
+
+#### SpongeBob SquarePants: Revenge of the Flying Dutchman
+
+- [chum-world](https://github.com/Jellonator/chum-world) - Rust inspector and editor (libchum, gdchum, GUI and chumcli) for the GameCube games SpongeBob SquarePants: Revenge of the Flying Dutchman and Jimmy Neutron: Boy Genius, reading and writing their NGC/DGC archives; file formats documented on its wiki.
 
 #### Sprite
 
@@ -1175,13 +1204,13 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [FFXIV Explorer](https://github.com/goaaats/ffxiv-explorer-fork) - Modern fork of FFXIV-Explorer with updated support for recent game patches.
 - [sharlayan](https://github.com/FFXIVAPP/sharlayan) - Memory reading and scanning library for Final Fantasy XIV.
 - [machina](https://github.com/ravahn/machina) - Network capture library for realtime TCP/IP decoding and FFXIV data capture.
-- [aetherometer](https://github.com/ff14wed/aetherometer) (archived) - Framework for processing network-level information from Final Fantasy XIV via a GraphQL API.
+- [aetherometer](https://github.com/ff14wed/aetherometer) - Framework for processing network-level information from Final Fantasy XIV via a GraphQL API.
 - [xiv-datamining](https://github.com/xivapi/ffxiv-datamining) - Repository for sharing Final Fantasy XIV datamining information, including CSV exports and documentation on various systems.
   - See also [ffxiv-datamining-ko](https://github.com/Ra-Workspace/ffxiv-datamining-ko) for Korean version specific data.
 - [FFNx](https://github.com/julianxhokaxhiu/FFNx) - Next-generation modding platform and graphics enhancement framework for Final Fantasy VII (Steam, 2026 Rerelease, GOG, Windows Store) and Final Fantasy VIII (Steam), supporting DirectX 11/12, OpenGL, and Vulkan.
-- [ffvii (decomp)](https://github.com/Drahsid/ffvii) (archived) - In-progress matching decompilation of Final Fantasy VII (PSX).
+- [ffvii (decomp)](https://github.com/Drahsid/ffvii) - In-progress matching decompilation of Final Fantasy VII (PSX).
 - [FF16FontMaker](https://github.com/eprilx/FF16FontMaker) - GUI tool for modding fonts in Final Fantasy XVI / 16 Engine games, built on FF16Tools.
-- [FFPRSaveEditor](https://github.com/Anub1sR0cks/FFPRSaveEditor) (archived) - Save game editor for the Final Fantasy Pixel Remaster series (FF I-VI).
+- [FFPRSaveEditor](https://github.com/Anub1sR0cks/FFPRSaveEditor) - Save game editor for the Final Fantasy Pixel Remaster series (FF I-VI).
 - [FFPixelRemaster](https://github.com/turtle-insect/FFPixelRemaster) - Save data editor for Final Fantasy Pixel Remaster (Switch).
 - [FF1](https://github.com/turtle-insect/FF1) - Save data editor for Final Fantasy (3DS).
 - [FF12](https://github.com/turtle-insect/FF12) - Save data editor for Final Fantasy XII (Switch).
@@ -1216,6 +1245,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [POLUnpack](https://github.com/pmgr/POLUnpack) - Unpacks Square Enix's PlayOnline (POL1) custom-packed PE binaries used by the Final Fantasy XI client, outputting a clean, research-friendly executable.
 - [ffxi-macro-editor](https://github.com/ejouanchicot/ffxi-macro-editor) - Windows editor for Final Fantasy XI macro books and sets in the `USER` folder, showing auto-translate phrases as text, with search across all books and characters, drag-and-drop move/copy, and plain text/JSON export and import.
 - [xi-tools](https://github.com/vekien/xi-tools) - Python CLI for Final Fantasy XI DAT modding on private servers: export/import of models, skeletal animations, zones, gear, mounts, VFX, audio, UI and events, with glTF/GLB round-tripping (optional FBX via Blender) and packaging.
+- [FFXIDat](https://github.com/XiyanFlowC/FFXIDat) - C++ toolset for extracting, editing and rebuilding Final Fantasy XI DAT files: parsers for XISTRING/d_msg strings, item and status data, event strings and actors (evev/evac/evsb), Records of Eminence and menu textures (DXT1/DXT3), with CSV/JSON export, translation injection and a menu texture GUI editor.
 
 ##### Final Fantasy XV
 
@@ -1268,7 +1298,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [DoCTextTool](https://github.com/Surihix/DoCTextTool) - Extracts and re-converts text files for Dirge of Cerberus: Final Fantasy VII.
 - [DoCCryptTool](https://github.com/Surihix/DoCCryptTool) - Decrypts and encrypts the text bin, class (script), kelstr.bin and .at3 bgm files from Dirge of Cerberus: Final Fantasy VII.
 - [DoCMovieTool](https://github.com/Surihix/DoCMovieTool) - Unpacks and repacks the movie archive files of Dirge of Cerberus: Final Fantasy VII (can only replace existing files within an archive).
-- [DoCPathsGenerator](https://github.com/Surihix/DoCPathsGenerator) (archived) - Companion tool that generates paths for Dirge of Cerberus: Final Fantasy VII files that have no path defined in the game's filelist.
+- [DoCPathsGenerator](https://github.com/Surihix/DoCPathsGenerator) - Companion tool that generates paths for Dirge of Cerberus: Final Fantasy VII files that have no path defined in the game's filelist.
 - [ff7-decomp (decomp)](https://github.com/xeeynamo/ff7-decomp) - Matching decomp of Final Fantasy VII for PlayStation 1
 - [Gaia](https://github.com/LaZar00/Gaia) - Command-line tool for exporting/importing Final Fantasy VII world map .MAP files to/from .OBJ format.
 - [ff7-worldmap](https://github.com/ergonomy-joe/ff7-worldmap) - Decompiled Final Fantasy VII world map engine.
@@ -1293,9 +1323,9 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 ##### Final Fantasy VIII
 
-- [FF8-Rinoa-s-Toolset](https://github.com/MaKiPL/FF8-Rinoa-s-Toolset) (archived) - All-in-one modding toolkit for Final Fantasy VIII. Supports ripping/viewing battle stages, world map segments, models, and texture mixing.
+- [FF8-Rinoa-s-Toolset](https://github.com/MaKiPL/FF8-Rinoa-s-Toolset) - All-in-one modding toolkit for Final Fantasy VIII. Supports ripping/viewing battle stages, world map segments, models, and texture mixing.
 - [Esthar](https://github.com/Albeoris/Esthar) - Resource editor for Final Fantasy VIII.
-- [ff8-garden](https://github.com/Keyaku/ff8-garden) (archived) - Final Fantasy VIII editor based on Qhimm's source. Supports decompiling data files, editing game text, and recompiling.
+- [ff8-garden](https://github.com/Keyaku/ff8-garden) - Final Fantasy VIII editor based on Qhimm's source. Supports decompiling data files, editing game text, and recompiling.
 - [maelstrom](https://github.com/sleepeybunney/maelstrom) - Seed randomizer for Final Fantasy VIII PC (Remastered and 2013 Steam release).
 - [FF8](https://github.com/marfsama/FF8) - Python tools for reading various Final Fantasy VIII file formats including TIM textures, MCH character models, and battle models.
 - [deling](https://github.com/myst6re/deling) - Final Fantasy VIII field/worldmap archive editor.
@@ -1307,16 +1337,16 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [zzzDeArchive](https://github.com/Sebanisu/zzzDeArchive) - Tool to create, extract, and merge `.zzz` archives for Final Fantasy VIII Remastered.
 - [ff8_mch](https://github.com/julianxhokaxhiu/ff8_mch) - Blender plugin for importing/exporting Final Fantasy VIII field MCH character models.
 - [Moomba](https://github.com/julianxhokaxhiu/Moomba) - Final Fantasy VIII CAM editor.
-- [PuPuSharp](https://github.com/julianxhokaxhiu/PuPuSharp) (archived) - C# port of the original PuPu Project, a Final Fantasy VIII field importer/exporter. *(Deprecated, superseded by Field-Map-Editor)*
+- [PuPuSharp](https://github.com/julianxhokaxhiu/PuPuSharp) - C# port of the original PuPu Project, a Final Fantasy VIII field importer/exporter. *(Deprecated, superseded by Field-Map-Editor)*
 - [FF8SND](https://github.com/julianxhokaxhiu/FF8SND) - Final Fantasy VIII audio extraction app, originally made by Qhimm.com.
 - [ff8-decomp](https://github.com/roengstrom/ff8-decomp) - Decompilation of Final Fantasy VIII.
 - [FF8ModdingWiki](https://hobbitdur.github.io/FF8ModdingWiki/) - Wiki documenting Final Fantasy VIII file formats and modding techniques. ([source](https://github.com/HobbitDur/FF8ModdingWiki))
 - [FF8UltimateEditor](https://github.com/HobbitDur/FF8UltimateEditor) - All-in-one editor for modding Final Fantasy VIII game data.
-- [ShumiTranslator](https://github.com/HobbitDur/ShumiTranslator) (archived) - Universal translator tool for Final Fantasy VIII text files.
-- [FF8GameData](https://github.com/HobbitDur/FF8GameData) (archived) - Python library exposing Final Fantasy VIII game data structures, used by several other HobbitDur FF8 tools.
-- [IfritAI](https://github.com/HobbitDur/IfritAI) (archived) - Editor for Final Fantasy VIII monster AI data.
+- [ShumiTranslator](https://github.com/HobbitDur/ShumiTranslator) - Universal translator tool for Final Fantasy VIII text files.
+- [FF8GameData](https://github.com/HobbitDur/FF8GameData) - Python library exposing Final Fantasy VIII game data structures, used by several other HobbitDur FF8 tools.
+- [IfritAI](https://github.com/HobbitDur/IfritAI) - Editor for Final Fantasy VIII monster AI data.
 - [pandemona](https://github.com/HobbitDur/pandemona) - Editor for Final Fantasy VIII Guardian Force (GF) capability data.
-- [CC-Group](https://github.com/HobbitDur/CC-Group) (archived) - Editor for Final Fantasy VIII's Triple Triad card game data.
+- [CC-Group](https://github.com/HobbitDur/CC-Group) - Editor for Final Fantasy VIII's Triple Triad card game data.
 - [charone_extractor](https://github.com/klavierworks/charone_extractor) - Blender plugin for importing the chara.one model format (meshes and animations) used in Final Fantasy VIII.
 - [ff8-sound-remixed](https://github.com/myst6re/ff8-sound-remixed) - Reader for Final Fantasy VIII audio.dat and audio.fmt sound archive files.
 - [JumboCactuar](https://github.com/Nihil-1/JumboCactuar) - Easy-to-use editor for Final Fantasy VIII .out data files.
@@ -1343,7 +1373,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 ##### Xenogears
 
-- [xenogears-decomp (decomp)](https://github.com/ladysilverberg/xenogears-decomp) (archived) - Matching decompilation of Xenogears.
+- [xenogears-decomp (decomp)](https://github.com/ladysilverberg/xenogears-decomp) - Matching decompilation of Xenogears.
 - [Noah (decomp)](https://github.com/yaz0r/Noah) - Non-matching decompilation of Xenogears.
 - [xenogears-recomp](https://github.com/OpokXeno/xenogears-recomp) - Static recompilation of Xenogears (PS1) into a native executable.
 
@@ -1375,7 +1405,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 ##### Sleeping Dogs
 
-- [TheoryEngine](https://github.com/SDmodding/TheoryEngine) (archived) - WIP reverse-engineered reimplementation of the Sleeping Dogs: Definitive Edition engine using shipped debug symbols (PDB); header-focused for embedding in tools and mods.
+- [TheoryEngine](https://github.com/SDmodding/TheoryEngine) - WIP reverse-engineered reimplementation of the Sleeping Dogs: Definitive Edition engine using shipped debug symbols (PDB); header-focused for embedding in tools and mods.
 - [Gibbed.SleepingDogs](https://github.com/gibbed/Gibbed.SleepingDogs) - Archive unpacking and packing tools for Sleeping Dogs game files.
 - [MXS_Sleeping_Dogs_Definitive_Edition_PC](https://github.com/coreynguyen/MXS_Sleeping_Dogs_Definitive_Edition_PC) - MaxScript for importing and exporting 3D character models from Sleeping Dogs: Definitive Edition (PC), building on format research from the SDmodding project.
 - [CPP_Sleeping_Dogs_Definitive_Edition_PC](https://github.com/coreynguyen/CPP_Sleeping_Dogs_Definitive_Edition_PC) - Archive manager for Sleeping Dogs: Definitive Edition's `.big`/`.bix` data buffer and index files, supporting file export/import with CRC32-based file identification.
@@ -1397,11 +1427,11 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 ##### Hitman
 
-- [re47 (decomp)](https://github.com/0danny/re47) (archived) - Matching decompilation of Hitman: Codename 47 (2000).
+- [re47 (decomp)](https://github.com/0danny/re47) - Matching decompilation of Hitman: Codename 47 (2000).
 - [HiTMAN Archive Manager](https://www.moddb.com/games/hitman-world-of-assassination/downloads/hitman-archive-manager) - Use this tool to install HiTMAN mods or extract the *.rpkg archives in which HiTMAN files are stored.
 - [ZHM5PatchBuilder](https://github.com/pawREP/ZHM5PatchBuilder) - Patch builder for Hitman 2 (2018) Rpkg archives.
 - [HMC47](https://github.com/americusmaximus/HMC47) - Open source implementation of Hitman: Codename 47, parsing and rendering original game data, resource files, models, and textures.
-- [hitman-file-formats](https://github.com/AlexKimov/hitman-file-formats) (archived) - Documentation and research on IO Interactive (Hitman) game file formats.
+- [hitman-file-formats](https://github.com/AlexKimov/hitman-file-formats) - Documentation and research on IO Interactive (Hitman) game file formats.
 - [Hitman2Loc](https://github.com/x1nixmzeng/Hitman2Loc) - Command-line C# tool converting Hitman 2: Silent Assassin locale (.loc) files to and from XML language exports.
 - [Glacier Modding Resources](https://github.com/glacier-modding/Modding-Resources) - Community-maintained collection of file format templates, structure definitions, and research tools for IO Interactive's Glacier 2 engine, by the Glacier 2 Modding organization.
   - Formats: 010 Editor templates and C-style structure definitions for RPKG resources across Hitman: Absolution, Hitman (2016), Hitman 2, and Hitman 3/World of Assassination.
@@ -1412,6 +1442,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
   - See also [BloodMoneySaveEditorWeb](https://github.com/ReGlacier/BloodMoneySaveEditorWeb), a browser-based `Profile.pro` save editor for both the PC and PS2 builds, and [ReHitman.ScriptingRuntime](https://github.com/ReGlacier/ReHitman.ScriptingRuntime), a C# scripting/modding runtime embedded via Mono.
 - [h2sa-arsenal-editor](https://github.com/Darithos/h2sa-arsenal-editor) - Desktop editor for the weapon and ammunition tables inside Hitman 2: Silent Assassin (2002).
 - [hitman-contracts-toolkit](https://github.com/Darithos/hitman-contracts-toolkit) - Free camera and weapon-table editor for Hitman: Contracts (2004), patching a compiled-out camera routine into the retail PC exe and exposing all 58 weapons/10 ammo types with automatic backups before any file write.
+- [glacier-bin1](https://github.com/atampy25/glacier-bin1) - Rust serialization and deserialization for the Glacier 2 BIN1 format used by the HITMAN games, with per-game type layouts for H1, H2 and H3 and an ImHex pattern.
 
 ##### Kingdom Hearts
 
@@ -1440,8 +1471,14 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [KH1 Hex Editor](https://github.com/Yokimitsuro/Kh1HexEditor) - Windows hex editor for Kingdom Hearts 1 that extracts text sequences from binary files and edits them alongside the hex view using TBL character tables, with highlighting of modified bytes and automatic backups.
 - [KHMoMVideoReplacer](https://github.com/Yokimitsuro/KHMoMVideoReplacer) - Standalone GUI tool for replacing the movie video in Kingdom Hearts: Melody of Memory Unity asset bundles (decrypted bundles only) with an H.264 MP4, updating the frame count and size and swapping the `.resource` file.
 - [KH3-UASSET-SWF-Export-Import](https://github.com/kh0shn4w/KH3-UASSET-SWF-Export-Import) - Export/import tool for SWF movie data embedded in Kingdom Hearts III UASSET files.
-- [SabfMabfExtract](https://github.com/Rikux3/SabfMabfExtract) - Extracts `.sab`/`.mab` files from Kingdom Hearts 0.2 and Kingdom Hearts III (archived).
-- [KH_PS4_Misc-Tools](https://github.com/Rikux3/KH_PS4_Misc-Tools) - Collection of PS4-specific Kingdom Hearts modding utilities (archived): GnfHelper (converts images to/from the PS4 GNF texture format), ShimEditor (edits, extracts, and deletes shim files), and ShimEx (drag-and-drop shim file extractor).
+- [SabfMabfExtract](https://github.com/Rikux3/SabfMabfExtract) - Extracts `.sab`/`.mab` files from Kingdom Hearts 0.2 and Kingdom Hearts III.
+- [KH_PS4_Misc-Tools](https://github.com/Rikux3/KH_PS4_Misc-Tools) - Collection of PS4-specific Kingdom Hearts modding utilities: GnfHelper (converts images to/from the PS4 GNF texture format), ShimEditor (edits, extracts, and deletes shim files), and ShimEx (drag-and-drop shim file extractor).
+- [KH2-Worldpoint-Editor](https://github.com/Kite2810/KH2-Worldpoint-Editor) (taken down) - Opens from Kingdom Hearts 2 00Worldpoint.bin and is able to edit the values there.
+- [KH1_KH2_Sklt_Editor](https://github.com/Kite2810/KH1_KH2_Sklt_Editor) (taken down) - Editor for Kingdom Hearts 1 (MDLS) and Kingdom Hearts 2 (MDLX) skeleton files.
+- [KHRecom_ANN_Editor](https://github.com/Kite2810/KHRecom_ANN_Editor) (taken down) - Editor for .ANN files from Kingdom Hearts Re:Chain of Memories, with import/export support.
+- [KH3D-FSM-Editor](https://github.com/Kite2810/KH3D-FSM-Editor) (taken down) - Experimental editor for Kingdom Hearts 3D [Dream Drop Distance] FSM (Finite State Machine) files.
+- [KH2-Libretto-Editor](https://github.com/Kite2810/KH2-Libretto-Editor) (taken down) - Editor for Libretto files from Kingdom Hearts 2.
+- [KH2-Anm-Generator](https://github.com/Kite2810/KH2-Anm-Generator) (taken down) - Automated animation cutscene generator for Kingdom Hearts 2 custom character models.
 
 ##### Dragon Quest
 
@@ -1494,6 +1531,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [ExMateria-ISO-Patcher](https://github.com/timbermania/ExMateria-ISO-Patcher) - Patcher for Final Fantasy Tactics (PSX) disc images that replaces music slots through a guided TUI or a TOML recipe, with deterministic byte-identical output, and extracts the disc file tree for the rest of the ExMateria tools.
 - [ExMateria-DAW-Plugin](https://github.com/timbermania/ExMateria-DAW-Plugin) - VST3 plugin that loads Final Fantasy Tactics (PSX) `WAVESET.WD` and `.SMD` files from the disc to play and edit its music in a DAW through PSX SPU emulation. See also [ExMateria-SPU-Core](https://github.com/timbermania/ExMateria-SPU-Core), the portable C++20 SPU/SMD sequencer library it builds on.
 - [FFTAUtils](https://github.com/spiiin/FFTAUtils) - Utilities for hacking the Final Fantasy Tactics Advance (GBA) ROM: a map editor/viewer, an arrange-data decoder, height-map and arrange-map renderers, a map-parameter printer, and Python helpers including conversion of arrange data for CadEditor.
+- [heretic](https://github.com/adamrt/heretic) (taken down; [Wayback copy](https://web.archive.org/web/20260307211154/https://github.com/adamrt/heretic)) - Final Fantasy Tactics toolkit for modding.
 
 ##### Musashi: Samurai Legend
 
@@ -1528,15 +1566,20 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [file-formats (xivdev)](https://github.com/xivdev/file-formats) - 010 Editor templates, ImHex patterns, and FlatBuffer schemas documenting FFXIV file formats.
 - [Meddle](https://github.com/PassiveModding/Meddle) - Dalamud plugin providing a GUI for exporting full FFXIV character models (multiple meshes at once) for use in external 3D tools; see also its companion [MeddleTools](https://github.com/PassiveModding/MeddleTools) Blender add-on.
 - [Icarus](https://github.com/redstrate/Icarus) - Auto-generated high-level Rust API for FFXIV Excel data, built on EXDSchema and Physis.
-- [Kawari](https://github.com/redstrate/Kawari) (archived) - Modern unofficial FFXIV server emulator (patch 7.x+), from the author of Physis and Novus.
+- [Kawari](https://github.com/redstrate/Kawari) - Modern unofficial FFXIV server emulator (patch 7.x+), from the author of Physis and Novus.
 - [Auracite](https://github.com/redstrate/Auracite) - Dalamud plugin that archives an FFXIV character into a portable, machine-readable JSON format, importable by other tools such as Kawari.
 - [ZiPatchLib](https://github.com/pmgr/ZiPatchLib) - C# library for parsing and applying Final Fantasy XIV: A Realm Reborn `.patch` update files (the ZiPatch format).
 - [Ouroboros](https://github.com/PassiveModding/Ouroboros) - Extraction/rebuilding tool and HLSL decompiler pipeline for Final Fantasy XIV's ShPk shader package format, covering character, hair, and iris shaders.
+- [Alpha](https://github.com/NotNite/Alpha) - Toolkit for FFXIV modding and datamining with an Excel sheet browser (EXDSchema and SaintCoinach definitions, filtering with C# scripting) and a SqPack filesystem browser.
 
 ##### Tactics Ogre: Let Us Cling Together
 
 - [Gibbed.LetUsClingTogether](https://github.com/gibbed/Gibbed.LetUsClingTogether) - File packing and unpacking tool for Tactics Ogre: Let Us Cling Together (.pac archives) supporting asset extraction on PSP and Reborn versions.
 - [Gibbed.EFX](https://github.com/gibbed/Gibbed.EFX) - Tools and code for use with EFX files found in Final Fantasy XII and Tactics Ogre.
+
+##### Tactics Ogre: Reborn
+
+- [tacticsogre-datamining](https://github.com/Asvel/tacticsogre-datamining) - ImHex patterns, a game data deobfuscator, a text decoder and screenplay instruction notes for Tactics Ogre: Reborn.
 
 ##### Tactics Ogre: The Knight of Lodis
 
@@ -1548,12 +1591,12 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 ##### Bravely Default
 
-- [BDFE.ARC.Tool](https://github.com/Ekey/BDFE.ARC.Tool) (archived) - Tool for extracting archives from the mobile game Bravely Default: Fairy's Effect.
+- [BDFE.ARC.Tool](https://github.com/Ekey/BDFE.ARC.Tool) - Tool for extracting archives from the mobile game Bravely Default: Fairy's Effect.
 - [BravelyDefault2](https://github.com/turtle-insect/BravelyDefault2) - Save data editor for Bravely Default 2 (Switch); recommends the same author's GvasViewer.
 
 ##### Romancing SaGa
 
-- [RS.BIN.Tool](https://github.com/Ekey/RS.BIN.Tool) (archived) - Tool for extracting and repacking BIN archives from the Romancing SaGa series.
+- [RS.BIN.Tool](https://github.com/Ekey/RS.BIN.Tool) - Tool for extracting and repacking BIN archives from the Romancing SaGa series.
 - [RS2_snes](https://github.com/turtle-insect/RS2_snes) - Save data editor for Romancing SaGa 2 (SNES).
   - Same author's Switch editors: [RS2_NS](https://github.com/turtle-insect/RS2_NS) (Romancing SaGa 2) and [RS3](https://github.com/turtle-insect/RS3) (Romancing SaGa 3).
 
@@ -1596,6 +1639,8 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 ##### PARANORMASIGHT
 
 - [open-hazy](https://github.com/AlphaKretin/open-hazy) - C++ reimplementation of the "Hazy" script engine of the PARANORMASIGHT games by Square Enix; convert the assets from your own copy with the included tools (formats documented in `docs/formats.md`) and the engine runs the result.
+- [paranormasprite](https://github.com/AlphaKretin/paranormasprite) - Python desktop viewer and exporter for character portraits from PARANORMASIGHT: The Seven Mysteries of Honjo and The Mermaid's Curse.
+- [pns-datamine](https://github.com/AlphaKretin/pns-datamine) - Python scripts for the Unity bundles of the PARANORMASIGHT games, including stripping the junk data before the UnityFS header and sprite extraction (UnityPy).
 
 #### Strategic Simulations (SSI)
 
@@ -1632,7 +1677,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [unp4k](https://github.com/dolkensp/unp4k) - Tool suite to open, decrypt and extract Star Citizen `.p4k` archives, including unforge for DataForge files.
 - [SCExporter](https://github.com/Kjasi/SCExporter) - Blender tools for exporting Star Citizen models.
 - [StarBreaker](https://github.com/diogotr7/StarBreaker) - Reverse engineering and analyzing Star Citizen's game files (P4k, DataCore, chf, etc.).
-- [DataCapture](https://github.com/starcitizendotguide/DataCapture) (archived) - Captures meta-data packets from Star Citizen for statistics.
+- [DataCapture](https://github.com/starcitizendotguide/DataCapture) - Captures meta-data packets from Star Citizen for statistics.
 
 #### Trese Brothers (Star Traders: Frontiers)
 
@@ -1649,6 +1694,10 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 #### Star Trek: Voyager - Across the Unknown
 
 - [stvoy-save-editor](https://github.com/ianneub/stvoy-save-editor) - Python toolkit for Star Trek: Voyager - Across the Unknown saves, reverse-engineered from the proprietary bit-packed binary (C3Serialize/FunIO, not GVAS) `.sav` format; shows chunk structure and edits resources and hull integrity.
+
+#### Star Wars: Bounty Hunter
+
+- [SWBH Art Tools](https://github.com/milehighguy-dev/swbh-art-tools) - Blender extension for Star Wars: Bounty Hunter that imports BIN models, ATS actors/characters (with animations) and LVT levels from extracted game data, plus an experimental source-backed BIN exporter that writes edits back against the original files.
 
 #### Chucklefish (Starbound)
 
@@ -1668,7 +1717,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 #### Starbreeze Studios
 
 - [sbengine](https://github.com/hogsy/sbengine) - Source code for Starbreeze Studios' in-house engine (1996–2012), November 2006 snapshot. Used in The Chronicles of Riddick: Escape from Butcher Bay, The Darkness, and other Starbreeze titles.
-- [DieselBundleViewer](https://github.com/Luffyyy/DieselBundleViewer) (archived) - Viewer for the Diesel Engine bundle format shared across PAYDAY: The Heist, PAYDAY 2, and RAID: World War II, with search/sort, grid view, and on-the-fly WEM-to-WAV playback/conversion. No longer maintained.
+- [DieselBundleViewer](https://github.com/Luffyyy/DieselBundleViewer) - Viewer for the Diesel Engine bundle format shared across PAYDAY: The Heist, PAYDAY 2, and RAID: World War II, with search/sort, grid view, and on-the-fly WEM-to-WAV playback/conversion. No longer maintained.
 - [Diesel-Bundle-Modder](https://github.com/Luffyyy/Diesel-Bundle-Modder) - Modding tool for Diesel Engine bundle files, complementing DieselBundleViewer above.
 - [DieselEngineFormats](https://github.com/Luffyyy/DieselEngineFormats) - Library for reading and writing Diesel Engine file formats. Actively maintained fork of [simon-wh/DieselEngineFormats](https://github.com/simon-wh/DieselEngineFormats).
 - [DieselToolbox](https://github.com/Luffyyy/DieselToolbox) - Diesel Engine asset browser. Actively maintained fork of [simon-wh/DieselToolbox](https://github.com/simon-wh/DieselToolbox).
@@ -1718,7 +1767,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 #### MIST Games (Stella Maiden: Girls of the Stars)
 
-- [SM.PKG.Tool](https://github.com/Ekey/SM.PKG.Tool) (archived) - Tool for extracting PKG archives from the mobile game Stella Maiden: Girls of the Stars (스텔라 메이든).
+- [SM.PKG.Tool](https://github.com/Ekey/SM.PKG.Tool) - Tool for extracting PKG archives from the mobile game Stella Maiden: Girls of the Stars (스텔라 메이든).
 
 #### Stern Pinball
 
@@ -1746,6 +1795,10 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 - [sosawl-font-data-edit](https://github.com/Giza/sosawl-font-data-edit) - Tool for extracting and repacking the font parameter `.bin` files in Story of Seasons: A Wonderful Life.
 - [SOSSE](https://github.com/RainThunder/SOSSE) - C# save editor for Story of Seasons, working on decrypted save files extracted with homebrew or SaveDataFiler.
+
+#### Street Legal Racing: Redline
+
+- [io_invo_scx](https://github.com/nonamesex/io_invo_scx) - Blender 3.6 add-on that imports Street Legal Racing: Redline SCX/SCY models (v3 and v4) with materials, `.tex` textures, normals, UVs and vertex colors.
 
 #### Guard Crush Games / Lizardcube (Streets of Rage 4)
 
@@ -1808,7 +1861,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 
 #### Distinctive Software (Stunts)
 
-- [restunts2](https://github.com/dstien/restunts2) (archived) - Reverse engineering and modernization effort for Stunts (1990, DOS), using Ghidra analysis and Open Watcom to port the original executable to portable C while preserving behavior; supports building fully-ported or hybrid original/ported executables.
+- [restunts2](https://github.com/dstien/restunts2) - Reverse engineering and modernization effort for Stunts (1990, DOS), using Ghidra analysis and Open Watcom to port the original executable to portable C while preserving behavior; supports building fully-ported or hybrid original/ported executables.
 
 #### Sudden Attack
 
@@ -1852,7 +1905,7 @@ See also: [Hedgehog Engine](engines.md#hedgehog-engine) under Engines, including
 - [gltf-Supercell-IO](https://github.com/Daniil-SV/gltf-Supercell-IO) - glTF Blender IO plugin for import/export Supercell Odin (.glb) files. Supports Blender 5.0+ and Android/iOS games.
 - [SupercellFlash](https://github.com/sc-workshop/SupercellFlash) - C++ library for loading and processing Supercell 2D (.sc) assets.
 - [SupercellTexture](https://github.com/sc-workshop/SupercellTexture) - C++ library for reading, writing, and compressing Supercell games' packed texture formats.
-- [X-coder](https://github.com/lilmuff2/X-coder) (archived) - Tool to decode and encode SC files from Supercell games. Decodes SC to PNG and encodes PNG to SC. Supports Clash Royale, Brawl Stars, and other Supercell games. Supports Zstandard and LZMA compression, ZKTX format, and batch processing.
+- [X-coder](https://github.com/lilmuff2/X-coder) - Tool to decode and encode SC files from Supercell games. Decodes SC to PNG and encodes PNG to SC. Supports Clash Royale, Brawl Stars, and other Supercell games. Supports Zstandard and LZMA compression, ZKTX format, and batch processing.
 - [scw-tool](https://github.com/danila-schelkov/scw-tool) - CLI tool for converting Supercell 3D model formats (*.scw) to COLLADA and other formats.
 - [SC Editor](https://github.com/danila-schelkov/sc-editor) - Viewer and editor for Supercell SC proprietary graphics file format.
 - [SC Tools](https://github.com/jeanbmar/sc-tools) - Unpacker, editor, and player for 2D animations and objects in Supercell games' SC file format.
