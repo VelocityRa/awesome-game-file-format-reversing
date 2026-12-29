@@ -732,7 +732,7 @@
 - [amiga_hunk_loader](https://github.com/lab313ru/amiga_hunk_loader) - Amiga Hunk executable loader for IDA Pro. See also [ghidra_amiga_ldr](https://github.com/lab313ru/ghidra_amiga_ldr), the equivalent loader for Ghidra, and [amigadbg](https://github.com/lab313ru/amigadbg), an AmigaOS debugger plugin for IDA Pro built to work with the Amitools emulator suite.
 - [psx_loader](https://github.com/lab313ru/psx_loader) - PlayStation 1 executable loader for IDA (Python), companion to ghidra_psx_ldr above. See also [psxida](https://github.com/lab313ru/psxida), an IDA debugger plugin for PSX emulators (PCSX-R).
 - [ghidranite](https://github.com/jac3km4/ghidranite) - Ammonite (Scala) scripting support for Ghidra.
-- [ghidra-65816](https://github.com/mstan/ghidra-65816) - WDC 65816 (SNES CPU) processor module for Ghidra.
+- [ghidra-65816](https://github.com/kaayzouee/ghidra-65816) - WDC 65816 (SNES CPU) processor module for Ghidra, with an optional LoROM/HiROM ROM loader.
 - [ghidra-snes](https://github.com/joshleaves/ghidra-snes) - Ghidra extension for loading SNES ROMs, mapping LoROM/HiROM/ExHiROM/SA-1/GSU/CX-4/DSP/OBC1/S-DD1/SPC7110 cartridges into the SNES CPU address space, paired with a SNES-oriented 65816 processor language; extends ghidra-65816.
 - [GhidraNes](https://github.com/kylewlacy/GhidraNes) - Ghidra extension for loading and disassembling iNES 1.0 NES ROMs, with support for numerous common mappers (NROM, MMC1/SxROM, UxROM, CNROM, CPROM, MMC4/FxROM, AxROM, BNROM, Bandai FCG boards, Sunsoft 3/4, Konami VRC3, and others).
 - [IDA_plugin_3ds](https://github.com/mailwl/IDA_plugin_3ds) - IDA plugin for loading decrypted Nintendo 3DS ROMs.
